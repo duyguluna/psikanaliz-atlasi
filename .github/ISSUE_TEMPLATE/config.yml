@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: E-posta ile bildir
+    url: mailto:duygubgun@gmail.com
+    about: GitHub hesabınız yoksa ya da bildirim herkese açık olmasın istiyorsanız.

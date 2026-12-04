@@ -1,0 +1,29 @@
+name: Düzeltme önerisi
+description: Yanlış tarih, ilişki, kurum ya da eksik bilgi bildirin.
+title: "[Düzeltme] "
+labels: ["düzeltme"]
+body:
+  - type: markdown
+    attributes:
+      value: "Teşekkürler. Atlasa yalnız kaynağa dayanan bilgi girer; mümkünse kaynağı da yazın."
+  - type: input
+    id: kayit
+    attributes:
+      label: Kayıt
+      description: Kişi, kurum, metin ya da olayın adı; mümkünse sayfa adresi (ör. ...?v=ego&k=freud-sigmund).
+    validations:
+      required: true
+  - type: textarea
+    id: sorun
+    attributes:
+      label: Ne yanlış ya da eksik?
+      placeholder: "Atlasta 1926 yazıyor; doğrusu 1927."
+    validations:
+      required: true
+  - type: textarea
+    id: kaynak
+    attributes:
+      label: Kaynak
+      description: Kitap (yazar, yıl, sayfa), makale ya da güvenilir bir web sayfası.
+    validations:
+      required: false

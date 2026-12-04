@@ -1,0 +1,21 @@
+name: Kaldırma ya da kişisel bilgi talebi
+description: Yaşayan bir kişiyle ilgili bilginin düzeltilmesi ya da kaldırılması.
+title: "[Kaldırma] "
+labels: ["kaldırma"]
+body:
+  - type: markdown
+    attributes:
+      value: "Bu form herkese açıktır. Kişisel bilgi paylaşmak istemiyorsanız e-posta ile yazın: duygubgun@gmail.com"
+  - type: input
+    id: kayit
+    attributes:
+      label: Kayıt
+    validations:
+      required: true
+  - type: textarea
+    id: talep
+    attributes:
+      label: Talep
+      description: Neyin kaldırılmasını ya da değiştirilmesini istiyorsunuz?
+    validations:
+      required: true

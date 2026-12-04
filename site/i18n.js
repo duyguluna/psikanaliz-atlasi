@@ -78,6 +78,7 @@ if (LANG === 'en') {
   document.documentElement.lang = 'en';
   document.addEventListener('DOMContentLoaded', () => {
     document.title = EN[document.title] || document.title;
+    const md = document.querySelector('meta[name="description"]'); if (md) md.content = 'People, institutions, texts and connections in the history of psychoanalysis, 1880–2026: a sourced data atlas with its limits stated.';
     document.querySelectorAll('a[href^="yontem.html"]').forEach(a => a.setAttribute('href', a.getAttribute('href').replace('yontem.html', 'yontem.en.html')));
     trTree(document.body);
     new MutationObserver(ms => ms.forEach(m => {

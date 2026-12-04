@@ -167,7 +167,7 @@ function buildElements() {
     bandTop[b] = top; BANDH[b] = h;
     els.push({data:{id:'band:'+b}, classes:'band' + (bi%2 ? ' alt' : '') + (op ? '' : ' shut')});
     [[XP(EA)-250, top], [XP(EB)+40, top + h]].forEach(([x,y],j) => els.push({data:{id:`anc:${b}:${j}`, parent:'band:'+b}, position:{x, y}, classes:'anchor'}));
-    els.push({data:{id:'bl:'+b, band:b, label:`${op ? '▾' : '▸'}  ${T(b)}  ·  ${count[b] ? count[b] + ' kişi' : 'kurumlar'}`, parent:'band:'+b}, position:{x:XP(EA)-244, y:top + HEAD/2}, classes:'bandlabel'});
+    els.push({data:{id:'bl:'+b, band:b, label:`${op ? '▾' : '▸'}  ${T(b)}  ·  ${count[b] ? count[b] + ' ' + T('kişi') : T('kurumlar')}`, parent:'band:'+b}, position:{x:XP(EA)-244, y:top + HEAD/2}, classes:'bandlabel'});
     top += h + BANDGAP;
   });
   all.forEach(x => {
@@ -221,7 +221,7 @@ function buildElements() {
     if (y <= YCUT && y >= EA && y <= EB) els.push({data:{id:'tick:'+y, label:String(y)}, position:{x:XP(y), y:-22}, classes:'tick'});
   });
   // 1880–1900 aralığı sıkıştırılmış çizilir (XP): eksende kırık işareti
-  if (ERA !== 6 && ERA !== 7 && EA < 1900 && YCUT > 1890) els.push({data:{id:'axbrk', label:'≈ sıkıştırılmış ≈'}, position:{x:XP(1890), y:-22}, classes:'axbrk'});
+  if (ERA !== 6 && ERA !== 7 && EA < 1900 && YCUT > 1890) els.push({data:{id:'axbrk', label:T('≈ sıkıştırılmış ≈')}, position:{x:XP(1890), y:-22}, classes:'axbrk'});
   // İlişkiler
   const used = {};
   D.baglantilar.forEach(b => {

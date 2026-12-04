@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Bu atlası kullanırsanız lütfen şöyle atıf yapın."
+title: "Psikanaliz Tarihi Atlası"
+type: dataset
+authors:
+  - family-names: "Gun"
+    given-names: "Duygu"
+license: CC-BY-4.0
+url: "https://duyguluna.github.io/psikanaliz-atlasi/"
+repository-code: "https://github.com/duyguluna/psikanaliz-atlasi"
+version: "0.8.4-onizleme"
+date-released: "2026-12-04"
+keywords: [psikanaliz, "psikanaliz tarihi", psychoanalysis, "history of psychoanalysis"]

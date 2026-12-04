@@ -36,3 +36,15 @@
     };
   }
 })();
+
+// Ziyaret sayacı (GoatCounter, çerezsiz; localhost'ta saymaz). Sayfa yenilenmeden görünüm/kişi değişince
+// adres replaceState ile güncellenir; yalnız v ve k değişince, 2 sn sonra tek sayım yapılır (kaydırıcı vb. sayılmaz).
+(() => {
+  const anahtar = () => { const q = new URLSearchParams(location.search); return location.pathname + '?v=' + (q.get('v') || 'home') + (q.get('k') ? '&k=' + q.get('k') : ''); };
+  let son = anahtar(), zaman = 0;
+  const rs = history.replaceState.bind(history);
+  history.replaceState = function (...a) {
+    rs(...a); clearTimeout(zaman);
+    zaman = setTimeout(() => { const k = anahtar(); if (k !== son && window.goatcounter && window.goatcounter.count) { son = k; window.goatcounter.count({path: k}); } }, 2000);
+  };
+})();

@@ -1,0 +1,10 @@
+{
+  "title": "Psikanaliz Tarihi Atlası",
+  "upload_type": "dataset",
+  "description": "<p>Psikanaliz tarihini 1880'den 2026'ya kişiler, kurumlar, metinler, olaylar ve aralarındaki bağlantılarla gösteren kaynaklı, etkileşimli bir veri atlası. Her kayıt ikincil kaynaklara bağlıdır; güven düzeyi, tartışmalı bilgiler ve kapsam sınırları açıkça işaretlenmiştir. Depo; etkileşimli siteyi, JSON veri dosyasını, CSV dışa aktarımlarını ve veri sözlüğünü içerir.</p><p>Site: https://duyguluna.github.io/psikanaliz-atlasi/</p>",
+  "creators": [{"name": "Gun, Duygu"}],
+  "license": "cc-by-4.0",
+  "language": "tur",
+  "keywords": ["psikanaliz", "psikanaliz tarihi", "psychoanalysis", "history of psychoanalysis", "prosopografi", "ağ verisi", "Türkiye"],
+  "related_identifiers": [{"identifier": "https://duyguluna.github.io/psikanaliz-atlasi/", "relation": "isDocumentedBy", "resource_type": "other"}]
+}

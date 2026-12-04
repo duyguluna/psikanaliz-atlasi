@@ -39,6 +39,9 @@ const EN = {
   'Münih':'Munich', 'Budapeşte':'Budapest', 'Londra':'London', 'Moskova':'Moscow', 'Lahey':'The Hague', 'Prag':'Prague', 'Roma':'Rome',
 };
 const T = s => (LANG === 'en' && (EN[s] || trStr(s))) || s;
+// Tarih gösterimi: İngilizce kipte 'YYYY-MM-DD' → '6 May 1856', 'YYYY-MM' → 'May 1856'; Türkçe kipte olduğu gibi
+const AYLAR = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+const fmtTarih = s => { if (LANG !== 'en' || !s) return s || ''; const m = String(s).match(/^(~?)(\d{4})-(\d\d)(?:-(\d\d))?$/); if (!m) return s; const ay = AYLAR[+m[3] - 1]; if (!ay) return s; return m[1] + (m[4] ? (+m[4]) + ' ' : '') + ay + ' ' + m[2]; };
 const L = (o, f) => (LANG === 'en' && o && o[f + '_en']) || (o && o[f]) || '';
 
 // Statik HTML ve görünümlerin DOM'a yazdığı metinler. Sıra: (1) tam eşleşme EN, (2) sayılar '#' yapılınca ENP

@@ -684,7 +684,7 @@ function select(id, fromHist) {
   const evs = D.olaylar.filter(o => o.katilimcilar.includes(id));
   let h = histBar() + `<button class="egolink" onclick="openEgo('${id}')">Kişi ağında aç →</button><h2>${k.ad}</h2>`;
   h += k._t==='kisi'
-    ? `<div class="life">${(k.dogum||'?').slice(0,10)} – ${(k.olum||'?').slice(0,10)}${k.dogumYeri?' · '+k.dogumYeri:''}${k.olumYeri?' → '+k.olumYeri:''}</div>`
+    ? `<div class="life">${fmtTarih((k.dogum||'?').slice(0,10))} – ${fmtTarih((k.olum||'?').slice(0,10))}${k.dogumYeri?' · '+k.dogumYeri:''}${k.olumYeri?' → '+k.olumYeri:''}</div>`
     : `<div class="life">${k.sehir} · ${range(k.kurulus, k.kapanis)}</div>`;
   if (k.merkezler && k.merkezler.length > 1) h += `<div class="life">${k.merkezler.map(m => m.kisa ? `(${m.sehir} ${m.baslangic||''}${m.bitis && m.bitis!==m.baslangic ? '–'+m.bitis : ''}, kısa)` : `${m.sehir} ${m.baslangic||''}`).join(' → ')}</div>`;
   h += `<p>${L(k,'ozet')}</p>` + katkiHTML(k);

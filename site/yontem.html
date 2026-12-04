@@ -11,7 +11,11 @@
 <meta property="og:description" content="Psikanaliz Tarihi Atlası’nın kaynak politikası, güven etiketleri, kapsamı, bilinen sınırları ve değişiklik günlüğü.">
 <meta property="og:url" content="https://duyguluna.github.io/psikanaliz-atlasi/site/yontem.html">
 <meta property="og:locale" content="tr_TR">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://duyguluna.github.io/psikanaliz-atlasi/site/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Psikanaliz Tarihi Atlası: Freud çevresinin zaman kadranı">
+<meta name="twitter:card" content="summary_large_image">
 <script>try { document.documentElement.dataset.theme = localStorage.getItem('atlasTheme') === 'dark' ? 'dark' : 'light'; } catch (e) {}</script>
 <link href="vendor/fonts/fonts.css" rel="stylesheet">
 <link rel="stylesheet" href="theme.css">
@@ -116,7 +120,7 @@
 <h2>Yaşayan kişiler</h2>
 <p>Yaşayan kişiler için yalnızca yayımlanmış mesleki bilgi (görev, kurum üyeliği, yayın, kuruculuk) yer alır; sağlık, aile, siyasi görüş ya da özel yaşam bilgisi alınmaz. Bir kişi kaydının değiştirilmesini ya da kaldırılmasını isterse, kayıt gerekçe aranmadan gözden geçirilir (aşağıdaki iletişim kanalı).</p>
 
-<h2>Sürüm ve değişiklik günlüğü</h2>
+<h2 id="gunluk">Sürüm ve değişiklik günlüğü</h2>
 <ul>
 <li><b>0.8.4-onizleme (2026-12-04).</b> Ölüm tarihi girilmemiş, yani yaşıyor görünen kişiler tarandı (Wikidata + Vikipedi dışı anma yazıları): 15 kişinin öldüğü teyit edilip işlendi (ör. Loewenstein 1976, Haynal 2019, Britton 2025, Levenson 2026); İzzeddin Şadan için ölüm “1970’ler” (Soyubol). Düzeltme ve kaldırma talepleri için GitHub formu eklendi. Erişilebilirlik: açık temada soluk yazı ve vurgu rengi WCAG AA karşıtlık düzeyine koyulaştırıldı; başlık sırası ve form denetim adları düzeltildi.</li>
 <li><b>0.8.3-onizleme (2026-12-04).</b> Yayın öncesi bağlantı taraması: 695 dış bağlantının 661’i açıldı, 22’si otomatik erişimi engelliyor (sayfa yerinde); 2 ölü bağlantı arşiv kopyasıyla değiştirildi, arşivi olmayan 2 ölü bağlantının künyesine not düşüldü. Yaşayan kişi politikası gereği 3 kişide tam doğum tarihi yerine yalnız yıl gösteriliyor.</li>
@@ -129,7 +133,16 @@
 
 <h2>Ziyaret sayımı</h2>
 <p>Sitenin kaç kez ziyaret edildiğini görmek için <a href="https://www.goatcounter.com/">GoatCounter</a> kullanılır. Çerez kullanmaz, IP adresini saklamaz ve ziyaretçiyi tanımlamaz; yalnızca hangi görünümün ya da kişi sayfasının açıldığını, yönlendiren siteyi, tarayıcı türünü, ekran boyutunu ve ülkeyi toplu olarak sayar. Tarayıcınızda izleme engelleyici varsa sayım hiç yapılmaz.</p>
-<h2>Atıf</h2>
+<h2 id="veri">Veriyi indirin</h2>
+<p>Atlasın bütün kayıtları açık veridir (<a href="https://creativecommons.org/licenses/by/4.0/deed.tr">CC BY 4.0</a>): kaynak göstererek kullanabilir, değiştirebilir ve yeniden yayımlayabilirsiniz. Sitede gördüğünüz her şey bu dosyalardan üretilir.</p>
+<ul>
+<li><a href="../data/atlas.json" download><b>atlas.json</b></a> (3,1 MB): tek dosyada bütün kayıtlar, kaynakça ve sürüm bilgisi.</li>
+<li>CSV (tablolar): <a href="../data/export/kisiler.csv" download>kişiler</a>, <a href="../data/export/kurumlar.csv" download>kurumlar</a>, <a href="../data/export/baglantilar.csv" download>bağlantılar</a>, <a href="../data/export/olaylar.csv" download>olaylar</a>, <a href="../data/export/metinler.csv" download>metinler</a>, <a href="../data/export/kaynakca.csv" download>kaynakça</a>.</li>
+<li><a href="https://github.com/duyguluna/psikanaliz-atlasi/blob/main/data/export/veri-sozlugu.md">Veri sözlüğü</a>: alanların ve kodların anlamı.</li>
+<li><a href="https://github.com/duyguluna/psikanaliz-atlasi">GitHub deposu</a>: bütün dosyalar, sürüm geçmişi ve düzeltme bildirimleri.</li>
+</ul>
+
+<h2 id="atif-baslik">Atıf</h2>
 <div class="kutu" id="atif">Gun, Duygu. Psikanaliz Tarihi Atlası, sürüm 0.8.4-onizleme (2026-12-04). Zenodo. https://doi.org/10.5281/zenodo.24842813</div>
 <p>DOI <a href="https://doi.org/10.5281/zenodo.24842813">10.5281/zenodo.24842813</a> her zaman en son sürüme gider; her sürümün kendi DOI’si ve arşivlenmiş kopyası <a href="https://zenodo.org/records/24842814">Zenodo’da</a> durur.</p>
 

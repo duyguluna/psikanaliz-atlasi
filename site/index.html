@@ -11,7 +11,11 @@
 <meta property="og:description" content="1880’den 2026’ya psikanaliz tarihinin kişileri, kurumları, metinleri ve bağlantıları; kaynaklı, sınırları açık bir veri atlası.">
 <meta property="og:url" content="https://duyguluna.github.io/psikanaliz-atlasi/site/index.html">
 <meta property="og:locale" content="tr_TR">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://duyguluna.github.io/psikanaliz-atlasi/site/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Psikanaliz Tarihi Atlası: Freud çevresinin zaman kadranı">
+<meta name="twitter:card" content="summary_large_image">
 <script>try { document.documentElement.dataset.theme = (localStorage.getItem('atlasTheme') === 'dark' || new URLSearchParams(location.search).get('theme') === 'dark') ? 'dark' : 'light'; } catch (e) {}</script>
 <link href="vendor/fonts/fonts.css" rel="stylesheet">
 <script src="vendor/cytoscape-3.30.2.min.js"></script>
@@ -143,6 +147,7 @@
   .tl-item.key .tl-date { color:var(--accent); font-weight:600; }
   .tl-item { display:grid; grid-template-columns:90px 1fr; gap:20px; padding:16px 0; border-top:1px solid var(--line2); }
   .tl-date { font-variant-numeric:tabular-nums; color:var(--muted); font-size:13px; padding-top:2px; }
+  .tl-date small { display:block; font-size:11.5px; margin-top:1px; }
   .tl-kind { font-size:11px; text-transform:uppercase; letter-spacing:.8px; color:var(--accent); margin-bottom:3px; }
   .tl-t { font-size:15px; font-weight:500; }
   .tl-s { font-size:13px; color:var(--text3); margin-top:4px; line-height:1.5; }
@@ -192,8 +197,9 @@
 <body>
 <noscript><p style="padding:24px;font:16px sans-serif">Bu atlas etkileşimli bir sayfadır ve JavaScript gerektirir. Veri düz dosya olarak da indirilebilir: data/export/*.csv, data/atlas.json.</p></noscript>
 <div class="top">
-  <div class="brand">Psikanaliz Tarihi Atlası<span id="sub"></span></div>
+  <div class="brand">Psikanaliz Tarihi Atlası<a id="sub" href="yontem.html#gunluk" title="Sürüm ve değişiklik günlüğü"></a></div>
   <div class="seg"><button id="vNet" class="on" title="Ülkelere göre şeritlenmiş zaman haritası">Ülke şeritleri</button><button id="vTl" title="Olay, metin ve kuruluşların tarih sırasıyla listesi">Kronoloji</button></div>
+  <nav class="toplinks" aria-label="Atlas hakkında"><a href="yontem.html">Yöntem</a><a href="yontem.html#veri" class="tl-veri">Veri ve atıf</a></nav>
   <button id="theme" class="themebtn" title="Koyu tema">☾</button>
 </div>
 <div id="cy"></div>

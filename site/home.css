@@ -6,7 +6,7 @@
 .rv.in { opacity:1; transform:none; }
 
 /* 1. KAHRAMAN */
-.hm-hero { display:grid; grid-template-columns:minmax(0,5fr) minmax(0,6fr); gap:56px; align-items:center; min-height:calc(100vh - 64px - 120px); padding:clamp(20px,4vh,48px) 0 40px; }
+.hm-hero { display:grid; grid-template-columns:minmax(0,5fr) minmax(0,6fr); gap:56px; align-items:center; min-height:calc(100vh - 64px - 170px); padding:clamp(16px,3vh,40px) 0 24px; }
 .hm-kicker { font:500 12px var(--font); letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
 .hm-copy h1 { font:600 clamp(40px,4.6vw,64px)/1.05 var(--font); letter-spacing:-.04em; margin:20px 0 20px; color:var(--ink); }
 .hm-lead { max-width:440px; font-size:16px; line-height:1.65; color:var(--text3); margin:0 0 28px; }
@@ -24,7 +24,7 @@
 .hm-start button.rnd { background:transparent; color:var(--muted); }
 .hm-copy > * { animation:rise .7s var(--ease) both; } .hm-copy h1 { animation-delay:.05s; } .hm-copy .hm-lead { animation-delay:.1s; } .hm-copy .hm-search { animation-delay:.15s; } .hm-copy .hm-start { animation-delay:.2s; }
 .hm-vis { animation:rise .9s var(--ease) .1s both; min-width:0; }
-.hm-md { position:relative; width:100%; aspect-ratio:1.12; max-height:560px; }
+.hm-md { position:relative; width:100%; aspect-ratio:1.12; max-height:min(560px, 60vh); }
 .hm-md canvas { position:absolute; inset:0; width:100%; height:100%; display:block; }
 .md-tip { position:absolute; left:0; bottom:0; background:var(--card); border-radius:12px; box-shadow:var(--ring), var(--sh); padding:12px 16px; font-size:12px; line-height:1.5; min-width:190px; opacity:0; transform:translateY(6px); transition:opacity .2s, transform .2s var(--ease); pointer-events:none; }
 .md-tip.on { opacity:1; transform:none; }
@@ -85,3 +85,29 @@
 .md-tip b { font-family:var(--serif); font-size:16px; font-weight:600; }
 .hm-route .ttl b { font-family:var(--serif); font-size:20px; font-weight:600; }
 .hm-strip b { font-family:var(--serif); font-weight:500; }
+
+/* Veri ve atıf kutuları (duyuru öncesi, 2026-12-04) */
+.hm-data { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin-top:32px; }
+.hm-data > div { background:var(--card); border:1px solid var(--faint); border-radius:14px; padding:20px 22px; display:flex; flex-direction:column; align-items:flex-start; gap:6px; }
+.hm-data span { font:500 12px var(--font); letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+.hm-data p { font-size:13.5px; line-height:1.6; color:var(--text3); margin:2px 0 6px; overflow-wrap:anywhere; }
+.hm-data a, .hm-data button { font:500 13.5px var(--font); color:var(--accent); text-decoration:none; background:none; border:0; padding:3px 0; cursor:pointer; }
+.hm-data a:hover, .hm-data button:hover { text-decoration:underline; }
+@media (max-width:900px) { .hm-data { grid-template-columns:1fr; } }
+
+/* Görünüm rehberi */
+.hm-views { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; }
+.hm-view { text-decoration:none; display:flex; flex-direction:column; align-items:flex-start; gap:6px; text-align:left; font:inherit; color:var(--ink); background:var(--card); border:1px solid var(--faint); border-radius:14px; padding:18px 20px 20px; cursor:pointer; transition:border-color .2s, transform .2s var(--ease); }
+.hm-view:hover { border-color:var(--line3, #c9c9c9); transform:translateY(-2px); }
+.hm-view span { font:500 11px var(--font); letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+.hm-view b { font:600 20px/1.2 var(--serif, Newsreader, serif); letter-spacing:-.01em; }
+.hm-view em { font-style:normal; font-size:13px; line-height:1.55; color:var(--text3); }
+.hm-views-sec { padding-top:72px; }
+@media (max-width:1100px) { .hm-views { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (max-width:560px) { .hm-views { grid-template-columns:1fr; } }
+
+/* kadran lejantı */
+.hm-leg { display:flex; flex-wrap:wrap; justify-content:center; gap:4px 14px; margin-top:8px; font-size:11.5px; color:var(--muted); }
+.hm-leg span { display:inline-flex; align-items:center; gap:5px; } .hm-leg i { width:14px; height:2px; border-radius:1px; display:inline-block; }
+.hm-leg .nt { flex-basis:100%; justify-content:center; }
+.hm-foot a { color:inherit; text-decoration:none; }

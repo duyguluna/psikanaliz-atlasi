@@ -25,7 +25,7 @@
 .sy-lab.n { font-weight:400; font-size:10.5px; opacity:.8; }
 .sy-cross { font:500 12px var(--font); border:1px solid var(--faint); background:var(--card); color:var(--muted); border-radius:999px; padding:3px 10px; cursor:pointer; margin-left:4px; }
 .sy-cross.on, .sy-cross:hover { color:var(--ink); border-color:var(--line3); }
-.sy-e { fill:none; stroke:var(--ui, #4a5470); stroke-opacity:.13; stroke-width:1.2; transition:stroke-opacity .15s; }
+.sy-e { fill:none; stroke-linejoin:round; stroke:var(--ui, #4a5470); stroke-opacity:.13; stroke-width:1.2; transition:stroke-opacity .15s; }
 .sy-e.near { stroke-opacity:.34; stroke-width:1.5; }
 .sy-e.hoc { stroke-dasharray:6 4; }
 .sy-e.back { stroke-dasharray:1.5 4; stroke-linecap:round; stroke-opacity:.5; stroke:var(--accent); }

@@ -156,20 +156,25 @@
       const cs = citiesAt(y); gCity.innerHTML = '';
       cs.sort((a, b) => b.people.length - a.people.length);
       // etiket çakışması: büyükten küçüğe yerleşir; sağda yer yoksa sola, o da yoksa etiket yazılmaz (adı daire başlığında durur)
-      const boxes = cs.map(c => { const [x, yy] = pt(c.ll), n = c.people.length, r = c.approx ? 5 + 2.6 * Math.sqrt(n) : 4 + 3 * Math.sqrt(n); return [x - r, yy - r, x + r, yy + r]; });
-      const hit = b => boxes.some(o => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1]);
-      const labAt = (x, yy, r, c, n) => { const tw = (c.key.length + String(n).length + 1) * 6.3; let b = [x + r + 3, yy - 7, x + r + 3 + tw, yy + 6];
-        if (!hit(b)) { boxes.push(b); return `<text x="${(x + r + 3).toFixed(1)}" y="${(yy + 3.5).toFixed(1)}">${esc(c.key)} <tspan>${n}</tspan></text>`; }
+      const boxes = cs.map(c => { const [x, yy] = pt(c.ll), n = c.people.length, r = c.approx ? 5 + 2.6 * Math.sqrt(n) : 3.5 + 2.5 * Math.sqrt(n); return [x - r, yy - r, x + r, yy + r]; });
+      // en kalabalık 6 şehir (Viyana, Berlin, Londra…) dairelerin üstüne de yazılabilir; yalnız başka etiketlerle çakışmamalı
+      const LB = [], PRI = c => cs.indexOf(c) < 6;
+      const hit = (b, pri) => (pri ? LB : boxes).some(o => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1]);
+      const labAt = (x, yy, r, c, n) => { const tw = (c.key.length + String(n).length + 1) * 6.3, pri = PRI(c); let b = [x + r + 3, yy - 7, x + r + 3 + tw, yy + 6];
+        if (!hit(b, pri)) { boxes.push(b); LB.push(b); return `<text x="${(x + r + 3).toFixed(1)}" y="${(yy + 3.5).toFixed(1)}">${esc(c.key)} <tspan>${n}</tspan></text>`; }
         b = [x - r - 3 - tw, yy - 7, x - r - 3, yy + 6];
-        if (!hit(b)) { boxes.push(b); return `<text text-anchor="end" x="${(x - r - 3).toFixed(1)}" y="${(yy + 3.5).toFixed(1)}">${esc(c.key)} <tspan>${n}</tspan></text>`; }
+        if (!hit(b, pri)) { boxes.push(b); LB.push(b); return `<text text-anchor="end" x="${(x - r - 3).toFixed(1)}" y="${(yy + 3.5).toFixed(1)}">${esc(c.key)} <tspan>${n}</tspan></text>`; }
         return ''; };
+      const labs = [];
       cs.forEach((c, ci) => {
-        const [x, yy] = pt(c.ll), n = c.people.length, r = c.approx ? 5 + 2.6 * Math.sqrt(n) : 4 + 3 * Math.sqrt(n);
+        const [x, yy] = pt(c.ll), n = c.people.length, r = c.approx ? 5 + 2.6 * Math.sqrt(n) : 3.5 + 2.5 * Math.sqrt(n);
         const g = document.createElementNS(NS, 'g'); g.setAttribute('class', 'gc-city' + (c.approx ? ' ap' : '') + (selCity === c.key ? ' sel' : '')); g.dataset.k = c.key;
-        g.innerHTML = `<title>${esc(c.key)}${c.approx ? ' (ülke düzeyi, yaklaşık)' : ''}: ${n} kişi</title><circle cx="${x.toFixed(1)}" cy="${yy.toFixed(1)}" r="${r.toFixed(1)}"/>` + ((n >= 3 || selCity === c.key) && !c.approx ? (() => { const me = boxes.splice(ci, 1, [0, 0, 0, 0])[0]; const l = labAt(x, yy, r, c, n); boxes[ci] = me; return l; })() : '');
+        g.innerHTML = `<title>${esc(c.key)}${c.approx ? ' (ülke düzeyi, yaklaşık)' : ''}: ${n} kişi</title><circle cx="${x.toFixed(1)}" cy="${yy.toFixed(1)}" r="${r.toFixed(1)}"/>`;
+        if ((n >= 3 || selCity === c.key) && !c.approx) { const me = boxes.splice(ci, 1, [0, 0, 0, 0])[0]; const l = labAt(x, yy, r, c, n); boxes[ci] = me; if (l) labs.push(l); }   // etiketler tüm dairelerin üstünde, ayrı katmanda
         g.onclick = () => { selCity = selCity === c.key ? null : c.key; lastY = null; frame(true); };
         gCity.appendChild(g);
       });
+      root.querySelector('#gcLabs').innerHTML = labs.join('');   // hareketli noktaların da üstünde
       side(y, cs);
       const lab = root.querySelector('#gcYear'); lab.textContent = y;
       root.querySelector('#gcSl').value = y;
@@ -248,7 +253,7 @@
     root.innerHTML = `<div class="gc-top"><div class="gc-reg">${Object.entries(REG).map(([k, v]) => `<button data-r="${k}">${v.ad}</button>`).join('')}</div>
       <label class="gc-tr"><input type="checkbox" id="gcTr"> Eski yayları soluk bırak</label>
       <div class="gc-sp">Hız <select id="gcSpd" aria-label="Oynatma hızı"><option value="2">yavaş</option><option value="4" selected>orta</option><option value="9">hızlı</option></select></div></div>
-      <div class="gc-main"><div id="gcMap"><svg id="gcSvg" role="img" aria-label="Göç haritası"><g id="gcLand"></g><g id="gcArcs"></g><g id="gcCity"></g><g id="gcHeads"></g></svg></div>
+      <div class="gc-main"><div id="gcMap"><svg id="gcSvg" role="img" aria-label="Göç haritası"><g id="gcLand"></g><g id="gcArcs"></g><g id="gcCity"></g><g id="gcHeads"></g><g id="gcLabs" class="gc-city gc-labs"></g></svg></div>
       <aside id="gcSide"></aside></div>
       <div class="gc-ctl"><button id="gcPlay" title="Oynat / durdur (boşluk)">▶</button><div id="gcYear" class="gc-yr">1933</div>
       <div class="gc-sl"><input type="range" id="gcSl" aria-label="Yıl" min="${Y_MIN}" max="${Y_MAX}" value="1933" step="1">${spark()}</div></div>

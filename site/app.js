@@ -59,7 +59,7 @@ function trSet() {
   return _trSet = all;
 }
 // Açılır-kapanır ülke bantları: dönem başına açık bantlar. 1880–1914 sade olduğu için hepsi açık; sonraki dönemlerde hepsi kapalı başlar.
-const OPEN = {0: null, 1: new Set(), 2: new Set(), 3: new Set(), 4: new Set(), 5: null, 6: null, 7: null};   // null = hepsi açık
+const OPEN = {0: null, 1: null, 2: new Set(), 3: new Set(), 4: new Set(), 5: null, 6: null, 7: null};   // null = hepsi açık
 const isOpen = b => OPEN[ERA] === null || OPEN[ERA].has(b);
 const XP = y => ERA === 7 ? 40 + (y - 2000) * 70   // 2000–2026: dönem içi yıllar 70 px
   : ERA === 6   // Türkiye görünümü: seyrek yıllar sıkıştırılır (1925 öncesi 5, 1925–1990 arası 18, sonrası 70 px/yıl)
@@ -203,8 +203,14 @@ function buildElements() {
         const yan = x.ayr && x.ayr <= g.s;
         els.push({data:{id:`l:${x.id}:${i}`, ent:x.id, source:sId, target:eId}, classes:'life ' + kindC + tierC + (yan?' yan':'')});
       }
-      (x.trips || []).filter(t => t.s >= g.s && t.s < Math.max(g.e, g.s + 1) && t.s >= EA && t.s <= EB).forEach((t, j) => {
-        els.push({data:{id:`tr:${x.id}:${i}:${j}`, ent:x.id, label:`↗ ${T(t.sehir)} ${t.e > t.s ? t.s + '–' + String(t.e).slice(2) : t.s}`, parent:par}, position:{x:XP(t.s), y:g.y}, classes:'trip'});
+      // birbirine yakın kısa kalışlar (<70 px) tek etikette birleşir, etiketler üst üste binmez
+      const tg = [];
+      (x.trips || []).filter(t => t.s >= g.s && t.s < Math.max(g.e, g.s + 1) && t.s >= EA && t.s <= EB).sort((a, b) => a.s - b.s).forEach(t => {
+        const lb = `${T(t.sehir)} ${t.e > t.s ? t.s + '–' + String(t.e).slice(2) : t.s}`, last = tg[tg.length - 1];
+        if (last && XP(t.s) - XP(last.s) < 70) last.l.push(lb); else tg.push({s: t.s, l: [lb]});
+      });
+      tg.forEach((t, j) => {
+        els.push({data:{id:`tr:${x.id}:${i}:${j}`, ent:x.id, label:`↗ ${t.l.join(' · ')}`, parent:par}, position:{x:XP(t.s), y:g.y}, classes:'trip'});
       });
       addMove();
     });
@@ -305,7 +311,7 @@ const STYLE = [
 function init(data) {
   D = data;
   D.baglantilar.forEach(b => { DEG[b.kaynak] = (DEG[b.kaynak]||0) + 1; DEG[b.hedef] = (DEG[b.hedef]||0) + 1; });
-  document.getElementById('sub').textContent = `${D.meta.kapsam || 'Pilot'} · v${D.meta.surum}`;
+  { const s = document.getElementById('sub'), v = String(D.meta.surum || ''); s.textContent = (v.includes('onizleme') ? 'önizleme ' : 'sürüm ') + v.replace(/-onizleme$/, ''); s.title = `Sürüm ${v} · ${D.meta.kapsam || ''} · değişiklik günlüğü`; }
   D.kisiler.forEach(k => byId[k.id] = {...k, _t:'kisi'});
   D.kurumlar.forEach(k => byId[k.id] = {...k, _t:'kurum'});
   const yearEl = document.getElementById('year');
@@ -396,11 +402,10 @@ function init(data) {
   document.getElementById('yearLabel').textContent = YCUT;
   applyFilters(); renderTimeline();
   const q = new URLSearchParams(location.search);
-  const e0 = ERAS[+q.get('era')] ? +q.get('era') : 0;
-  if (q.get('ac')) OPEN[e0] = new Set(q.get('ac').split(','));   // ör. ?era=1&ac=Avusturya,Almanya
+  const e0 = q.get('era') !== null && ERAS[+q.get('era')] ? +q.get('era') : 1;   // varsayılan 1914–1933 (en dolu dönem)
   if (q.get('g') === 'ekol') GROUP = 'ekol';
   if (DLIM[q.get('d')]) DETAIL = q.get('d');
-  if (q.get('ac')) OPEN[e0] = new Set(q.get('ac').split(','));
+  if (q.get('ac')) OPEN[e0] = new Set(q.get('ac').split(','));   // ör. ?era=1&ac=Avusturya,Almanya
   paintGroup();
   setEra(e0, true);
   if (q.get('k') && byId[q.get('k')]) goTo(q.get('k'));
@@ -519,7 +524,7 @@ function toggleBand(b, forceOpen) {
 function setGroup(g) {
   if (g === GROUP) return;
   GROUP = g;
-  Object.keys(OPEN).forEach(i => OPEN[i] = (i == 0 || i == 5 || i == 6) ? null : new Set());   // başlangıç düzeni: 1880–1914, Tümü ve Türkiye açık, ötekiler kapalı
+  Object.keys(OPEN).forEach(i => OPEN[i] = (i == 0 || i == 1 || i == 5 || i == 6) ? null : new Set());   // başlangıç düzeni: 1880–1914, 1914–1933, Tümü ve Türkiye açık, ötekiler kapalı
   paintGroup(); rebuild(false); syncUrl();
 }
 const paintGroup = () => {
@@ -733,7 +738,7 @@ function renderTimeline() {
   const dec = i => Math.floor((parseInt(String(i.t)) || 0) / 10) * 10, dn = {}; vis.forEach(i => dn[dec(i)] = (dn[dec(i)] || 0) + 1);
   let lastD = null;
   const jump = `<div class="tl-jump">${Object.keys(dn).sort().map(d => `<a onclick="document.getElementById('tl${d}').scrollIntoView({behavior:'smooth'})">${d}</a>`).join('')}</div>`;
-  document.getElementById('tlList').innerHTML = bar.replace('</div>', jump + '</div>') + vis.map(i => { const d = dec(i), hd = d !== lastD ? `<h3 class="tl-dec" id="tl${d}">${d}'ler <small>${dn[d]} kayıt</small></h3>` : ''; lastD = d; return hd + `<div class="tl-item${i.tur === 'bolunme' || i.tur === 'siyasi' ? ' key' : ''}"><div class="tl-date">${String(i.t).slice(0,7)}</div><div><div class="tl-kind">${i.kind}${i.sub ? ' · ' + i.sub : ''}</div><div class="tl-t">${i.ad}</div>${i.ozet?`<div class="tl-s">${i.ozet}</div>`:''}</div></div>`; }).join('');
+  document.getElementById('tlList').innerHTML = bar.replace('</div>', jump + '</div>') + vis.map(i => { const d = dec(i), hd = d !== lastD ? `<h3 class="tl-dec" id="tl${d}">${d}'ler <small>${dn[d]} kayıt</small></h3>` : ''; lastD = d; return hd + `<div class="tl-item${i.tur === 'bolunme' || i.tur === 'siyasi' ? ' key' : ''}"><div class="tl-date">${tlTarih(i.t)}</div><div><div class="tl-kind">${i.kind}${i.sub ? ' · ' + i.sub : ''}</div><div class="tl-t">${i.ad}</div>${i.ozet?`<div class="tl-s">${i.ozet}</div>`:''}</div></div>`; }).join('');
 }
 window.tlToggle = k => { TLF[k] = !TLF[k]; renderTimeline(); };
 
@@ -748,3 +753,5 @@ function view(v) {
 
 // Haritadaki karttan Kişi ağı görünümüne geç (ego.js)
 function openEgo(id) { if (window.egoGo) { view('ego'); egoGo(id); } }
+// Kronoloji tarihi: '1885-10' → '1885' + alt satırda 'Ekim'
+function tlTarih(t) { const m = /^(\d{4})-(\d{2})/.exec(String(t)); const AY = ['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık']; return m && AY[+m[2] - 1] ? `${m[1]}<small>${AY[+m[2] - 1]}</small>` : String(t).slice(0, 4); }

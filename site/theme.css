@@ -139,3 +139,19 @@ input[type=range]::-webkit-slider-thumb:hover { transform:scale(1.2); }
 .katki .kv { font-size:11.5px; color:var(--text3); background:var(--soft); border-radius:999px; padding:2px 9px; }
 .katki .kt-s { font-size:11px; color:var(--muted); margin-top:6px; } .katki .kt-s a { color:inherit; }
 #drInfo .katki { padding:8px 10px; margin:8px 0; } #drInfo .katki .kt-t { font-size:12.5px; }
+
+/* üst çubuk: sürüm etiketi + Yöntem / Veri bağlantıları (duyuru öncesi, 2026-12-04) */
+.brand #sub { display:inline-block; vertical-align:3px; margin-left:10px; font:500 11px/1 var(--font, Inter, sans-serif); letter-spacing:.02em; color:var(--muted); border:1px solid var(--faint); border-radius:999px; padding:4px 8px; text-decoration:none; }
+.brand #sub:hover { color:var(--ink); border-color:var(--line3, #c9c9c9); }
+.toplinks { display:flex; gap:2px; margin-left:-10px; }
+.toplinks a { font:500 13px var(--font, Inter, sans-serif); color:var(--muted); text-decoration:none; padding:7px 10px; border-radius:999px; white-space:nowrap; }
+.toplinks a:hover { color:var(--ink); background:var(--soft); }
+@media (max-width:1320px) { .brand #sub { display:none; } }
+@media (max-width:1180px) { .toplinks .tl-veri { display:none; } }
+@media (max-width:900px) { .toplinks { display:none; } }
+
+/* Ülke şeritleri: kapalı 'Nasıl okunur?' kutusu arama kutusuna benzemesin → küçük hap düğme */
+.legend:not([open]) { width:auto; border-radius:999px; box-shadow:none; background:var(--soft); }
+.legend:not([open]) summary { padding:7px 14px; font-size:13px; color:var(--text3); gap:8px; }
+.legend:not([open]) summary::after { content:'ⓘ'; }
+.legend:not([open]):hover summary { color:var(--ink); }

@@ -73,6 +73,12 @@
     const N = ids.map((id, i) => { const y = fy(id), grp = perY[y], k = grp.indexOf(id), b = nbs[id].find(x => yr(x.baslangic) === y) || nbs[id][0];
       return {id, yil: y, b, k: i, a: ang(y + (k + .5) / grp.length), r: Math.min(9, 3.2 + Math.sqrt(DEG[id] || 1) * 1.15), col: eCol(EKOL[id]), tur: b.tur, hv: 0, x: 0, y: 0}; });
     const byDeg = [...N].sort((a, b) => (DEG[b.id] || 0) - (DEG[a.id] || 0));
+    { // lejant: kadranda geçen ilişki türleri (çizgi rengi) + nokta/büyüklük açıklaması
+      const say = {}; N.forEach(n => { say[n.tur] = (say[n.tur] || 0) + 1; });
+      const lg = document.createElement('div'); lg.className = 'hm-leg';
+      lg.innerHTML = Object.keys(say).sort((a, b) => say[b] - say[a]).map(t => `<span><i style="background:${(typeof REL !== 'undefined' && REL[t] && REL[t].renk) || '#bbb'}"></i>${(typeof REL !== 'undefined' && REL[t] && REL[t].ad) || t}</span>`).join('') + '<span class="nt">nokta rengi: ekol · büyüklük: bağlantı sayısı</span>';
+      box.after(lg);
+    }
     let W = 0, H = 0, DPR = 1, hover = null, vis = true, t0 = null;
     const size = () => { const r = cv.getBoundingClientRect(); W = r.width; H = r.height; DPR = Math.min(2, devicePixelRatio || 1); cv.width = Math.round(W * DPR); cv.height = Math.round(H * DPR); if (W) draw(performance.now()); };
     const dk = () => document.documentElement.dataset.theme === 'dark', hexRgb = h => { const v = parseInt(h.slice(1), 16); return [v >> 16 & 255, v >> 8 & 255, v & 255]; };
@@ -155,6 +161,11 @@
 
       <section class="hm-strip rv">${[[nK, 'kişi'], [nKu, 'kurum'], [nB, 'bağlantı'], [nO, 'olay'], [nM, 'metin']].map(([n, l]) => `<div><b>${n}</b><span>${l}</span></div>`).join('')}</section>
 
+      <section class="hm-sec hm-views-sec">
+        <div class="hm-h rv"><span>Görünümler</span><h2>Aynı veriye yedi bakış</h2><p>Her görünüm başka bir soruya yanıt verir. Bir kişinin sayfasındaki düğmelerle aynı kişiyi radyal ağda ya da soy ağacında da açabilirsiniz.</p></div>
+        <div class="hm-views"><button class="hm-view rv" data-v="ego"><span>Kişi</span><b>Kişi ağı</b><em>Bir analistin hayatı: kimden öğrendi, kime aktardı, nerelerde yaşadı, ne yazdı.</em></button><button class="hm-view rv" data-v="daire"><span>Kişi</span><b>Radyal ağ</b><em>Bir kişinin çevresi tek bakışta: kimlerle, hangi ilişkiyle, hangi yıldan beri.</em></button><button class="hm-view rv" data-v="soy"><span>Kişi</span><b>Soy ağacı</b><em>Analiz ve hocalık zinciri kuşaklar boyunca kimden kime uzanıyor.</em></button><button class="hm-view rv" data-v="net"><span>Zaman</span><b>Ülke şeritleri</b><em>Kim hangi ülkede, ne zaman çalıştı; bağlar sınırları nasıl aştı.</em></button><button class="hm-view rv" data-v="yil"><span>Zaman</span><b>Yıllar</b><em>Seçtiğiniz yılda neler oldu: kuruluşlar, göçler, yeni bağlar, doğumlar.</em></button><button class="hm-view rv" data-v="tl"><span>Zaman</span><b>Kronoloji</b><em>Olaylar, metinler ve kuruluşlar tarih sırasıyla, onyıl onyıl.</em></button><button class="hm-view rv" data-v="goc"><span>Mekân</span><b>Göç</b><em>Şehirden şehre yer değiştirmeler haritada; 1933 sonrası sürgün yolları.</em></button><a class="hm-view rv" href="yontem.html"><span>Kaynak</span><b>Yöntem ve sınırlar</b><em>Veri nasıl kuruldu, “doğrulandı” ne demek, neler eksik.</em></a></div>
+      </section>
+
       <section class="hm-sec">
         <div class="hm-h rv"><span>Rotalar</span><h2>Bir yolculuk seçin</h2><p>İki ismi birbirine bağlayan en kısa kayıtlı yol; her adım gerçek bir hocalık, analiz, işbirliği ya da etki bağıdır.</p></div>
         <div class="hm-routes">${routes.map(r => `<button class="hm-route rv" data-a="${r.a}" data-b="${r.b}"><span class="ttl"><b>${esc(short(byId[r.a].ad))} → ${esc(short(byId[r.b].ad))}</b><em>${r.p.length - 1} adım</em></span><span class="ch">${r.p.map((id, i) => `<span class="st${i === 0 || i === r.p.length - 1 ? ' e' : ''}"><i style="background:${eCol(EKOL[id])}"></i><u>${esc(short(byId[id].ad))}</u></span>`).join('<s></s>')}</span><span class="go">Yolu göster <i>→</i></span></button>`).join('')}</div>
@@ -171,6 +182,11 @@
         <div class="hm-h rv"><span>Veri ve kaynaklar</span><h2>Neye dayanıyor</h2></div>
         <div class="hm-era rv"><div class="bar">${eraN.map((n, i) => `<u style="flex:${Math.max(n, 1)}"><i style="opacity:${.25 + i * .15}"></i></u>`).join('')}</div><div class="lb">${eras.map(([, , l], i) => `<span style="flex:${Math.max(eraN[i], 1)}"><b>${eraN[i]}</b> ${l}</span>`).join('')}</div></div>
         <p class="hm-note rv">Çubuk, kişilerin atlasta ilk kayıt dönemine göre dağılımıdır. Sürüm ${esc(meta.surum || '')}. Kayıtların neredeyse tamamı en az bir ikincil kaynak sayfasında kontrol edilmiştir; bu, birincil kaynakla sayfa düzeyinde doğrulama değildir. Durum ve güven bilgisi her kaydın kartında görünür. <a href="yontem.html">Yöntem ve sınırlar</a></p>
+        <div class="hm-data rv">
+          <div><span>Veriyi indirin</span><p>Bütün kayıtlar açık veridir (CC BY 4.0).</p><a href="../data/atlas.json" download>atlas.json</a><a href="yontem.html#veri">CSV tabloları ve veri sözlüğü</a></div>
+          <div><span>Atıf</span><p>${esc(meta.atif || '')}</p>${meta.doi ? `<a href="https://doi.org/${esc(meta.doi)}">DOI ${esc(meta.doi)}</a>` : ''}<button type="button" class="hm-cp" data-t="${esc(meta.atif || '')}">Atıfı kopyala</button></div>
+          <div><span>Hata mı gördünüz?</span><p>Yanlış bir tarih, eksik bir ilişki ya da kaldırılmasını istediğiniz bir kayıt için yazın.</p><a href="https://github.com/duyguluna/psikanaliz-atlasi/issues/new/choose">Düzeltme formu</a><a href="mailto:duygubgun@gmail.com">duygubgun@gmail.com</a></div>
+        </div>
       </section>
 
       <footer class="hm-foot"><span>Psikanaliz Tarihi Atlası</span><a data-v="tl">Kronoloji</a><a data-v="yil">Yıllar</a><a data-v="net">Ülke şeritleri</a><a data-v="ego">Kişi ağı</a><a data-v="goc">Göç</a><a data-v="soy">Soy ağacı</a><a href="yontem.html">Yöntem ve sınırlar</a></footer>
@@ -178,7 +194,8 @@
     document.body.appendChild(root);
 
     const go = v => window.view(v), open = id => { if (window.openDaire) window.openDaire(id); else go('daire'); };
-    root.querySelectorAll('.hm-foot a[data-v]').forEach(a => a.onclick = () => go(a.dataset.v));
+    root.querySelectorAll('.hm-foot a[data-v], .hm-view[data-v]').forEach(a => a.onclick = () => go(a.dataset.v));
+    root.querySelectorAll('.hm-cp').forEach(b => b.onclick = () => { const t0 = b.textContent; (navigator.clipboard ? navigator.clipboard.writeText(b.dataset.t) : Promise.reject()).then(() => { b.textContent = 'Kopyalandı ✓'; }, () => { b.textContent = 'Kopyalanamadı'; }).finally(() => setTimeout(() => { b.textContent = t0; }, 1800)); });
     root.querySelectorAll('.hm-route').forEach(b => b.onclick = () => { go('ego'); if (window.egoPathAB) window.egoPathAB(b.dataset.a, b.dataset.b); });
     root.querySelectorAll('.hm-start button').forEach(b => b.onclick = () => {
       if (b.dataset.rnd) { const pool = D.kisiler.filter(k => (DEG[k.id] || 0) >= 6); open(pool[Math.floor(Math.random() * pool.length)].id); } else open(b.dataset.id);

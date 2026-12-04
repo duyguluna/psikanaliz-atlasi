@@ -69,7 +69,7 @@
     const shown = nb.slice(0, CAP); REST = nb.slice(CAP).map(n => Object.assign(n, {from: id}));
     const tot = shown.length;
     // sayfayı doldurur: halkalar elips (genişlik ve yükseklik ayrı), daireler sahneye göre ölçeklenir
-    const few = tot <= FEW, RY = Math.max(130, H / 2 - (NARROW ? 46 : 54)), RX = Math.max(150, W / 2 - (NARROW ? 66 : 112));
+    const few = tot <= FEW, RY = Math.max(130, H / 2 - (NARROW ? 46 : 54)), RX = Math.max(150, W / 2 - (NARROW ? 66 : 150));   // sağ/sol uçtaki etiketler panele yaslanmasın
     const ry2 = RY, rx2 = NARROW ? RX : Math.min(RX, RY * 1.9), k1 = few ? .8 : .6, rx1 = rx2 * k1, ry1 = ry2 * k1;
     const cr = Math.max(46, Math.min(108, Math.min(rx1, ry1) * .55)), sc = Math.max(1, Math.min(1.7, Math.min(rx2, ry2) / 250));
     const per = (a, b) => Math.PI * (3 * (a + b) - Math.sqrt((3 * a + b) * (a + 3 * b)));
@@ -608,14 +608,14 @@
       const ex = c.ex, sp = Math.max(0, c.sp), O = c.O, P = (R, a) => proj(B, O.x + Math.cos(a) * R * ex * sp, O.y, O.z + Math.sin(a) * R * sp);
     });
     // bağlar
-    const ecr = t => dk ? h2r(COL[t]) : mixc(h2r(COL[t]), [0, 0, 0], .22);   // açık zeminde pastel çizgiler soluk kalıyordu
+    const ecr = t => dk ? h2r(COL[t]) : mixc(h2r(COL[t]), [0, 0, 0], .3);   // açık zeminde pastel çizgiler soluk kalıyordu
     const ec = t => rgba(ecr(t), 1);
     EDGES.forEach(e => {
       if (e.da < .01) return; let a = e.a, b = e.b; if (b.role === 'c' && a.role !== 'c') { const t = a; a = b; b = t; }   // a: merkeze yakın uç
       const dx = b.sx - a.sx, dy = b.sy - a.sy, d = Math.hypot(dx, dy) || 1, ux = dx / d, uy = dy / d, ss = (a.ss + b.ss) / 2;
       const x0 = a.sx + ux * a.r * a.ss, y0 = a.sy + uy * a.r * a.ss, x1 = b.sx - ux * b.r * b.ss, y1 = b.sy - uy * b.r * b.ss, cx = (x0 + x1) / 2 - uy * d * .07, cy = (y0 + y1) / 2 + ux * d * .07;   // hepsi aynı yöne hafifçe kıvrılır
-      const rgb = ecr(e.tur), lg = g.createLinearGradient(x0, y0, x1, y1); lg.addColorStop(0, rgba(rgb, .3)); lg.addColorStop(.55, rgba(rgb, .8)); lg.addColorStop(1, rgba(rgb, 1));
-      g.globalAlpha = e.da; g.strokeStyle = lg; g.lineWidth = Math.max(.7, (e.w * .42 + e.hv * 1.1) * ss); g.lineCap = 'round'; g.setLineDash(DASH[e.tur] ? DASH[e.tur].split(' ').map(x => x * ss) : []);
+      const rgb = ecr(e.tur), lg = g.createLinearGradient(x0, y0, x1, y1); lg.addColorStop(0, rgba(rgb, dk ? .3 : .45)); lg.addColorStop(.55, rgba(rgb, .85)); lg.addColorStop(1, rgba(rgb, 1));
+      g.globalAlpha = e.da; g.strokeStyle = lg; g.lineWidth = Math.max(.85, (e.w * .42 + e.hv * 1.1) * ss); g.lineCap = 'round'; g.setLineDash(DASH[e.tur] ? DASH[e.tur].split(' ').map(x => x * ss) : []);
       g.beginPath(); g.moveTo(x0, y0); g.quadraticCurveTo(cx, cy, x1, y1); g.stroke();
     });
     g.setLineDash([]);

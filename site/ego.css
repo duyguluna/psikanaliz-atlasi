@@ -167,3 +167,6 @@
 .eg-act:focus-visible, .eg-more:focus-visible, .eg-fold > summary:focus-visible { outline:2px solid var(--ui); outline-offset:2px; }
 
 .eg-mt { font-size:11px; color:var(--muted); border:1px solid var(--faint); border-radius:999px; padding:0 7px; margin-left:6px; white-space:nowrap; }
+
+/* Kişi ağı: Katkısı kutusu özetle aynı okuma genişliğinde */
+#ego .katki { max-width:760px; }

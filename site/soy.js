@@ -88,10 +88,19 @@
     ls.forEach((l, i) => { const ys = layers[l].map(y), y0 = Math.min(...ys) - 14, y1 = Math.max(...ys) + NH + 14, n = layers[l].length;
       s += `<rect class="sy-band${i % 2 ? ' alt' : ''}${l === 0 ? ' cur' : ''}" x="8" y="${y0}" width="${W - 16}" height="${y1 - y0}" rx="12"/><text class="sy-lab" x="20" y="${y0 + 20}">${l === 0 ? 'seçilen' : l < 0 ? `${-l}. kuşak yukarı` : `${l}. kuşak aşağı`}</text>${l ? `<text class="sy-lab n" x="20" y="${y0 + 34}">${n} kişi</text>` : ''}`; });
     let nCross = 0;
+    // ileri bağlar kurum şeması gibi çizilir: ebeveynden dik iniş → kuşak bandının üstündeki yatay hat → çocuğa dik iniş.
+    // Aynı kuşağa inen ebeveynlerin yatay hatları birkaç piksel kaydırılır (hatlar üst üste binmesin).
+    const bandTop = {}; ls.forEach(l => { bandTop[l] = Math.min(...layers[l].map(y)) - 14; });
+    const slot = {}; ls.forEach(l => { const ps = [...new Set(E.filter(e => g[e.t] === l && g[e.s] < l).map(e => e.s))].sort((a, b) => cx[a] - cx[b]); ps.forEach((p, k) => { slot[p + '|' + l] = k % 6; }); });
+    const elbow = (x1, y1, x2, y2, by) => {
+      if (Math.abs(x2 - x1) < 1) return `M${x1.toFixed(1)} ${y1} V${y2}`;
+      const sx = x2 > x1 ? 1 : -1, r = Math.min(7, Math.abs(x2 - x1) / 2);
+      return `M${x1.toFixed(1)} ${y1} V${(by - r).toFixed(1)} Q${x1.toFixed(1)} ${by.toFixed(1)} ${(x1 + sx * r).toFixed(1)} ${by.toFixed(1)} H${(x2 - sx * r).toFixed(1)} Q${x2.toFixed(1)} ${by.toFixed(1)} ${x2.toFixed(1)} ${(by + r).toFixed(1)} V${y2}`;
+    };
     E.forEach((e, i) => {
       if (g[e.s] >= g[e.t] && !cross) { nCross++; return; }   // aynı/ters kuşak bağları varsayılan gizli
       const x1 = cx[e.s], y1 = y(e.s) + NH, x2 = cx[e.t], y2 = y(e.t), fw = g[e.s] < g[e.t];
-      const d = fw ? `M${x1.toFixed(1)} ${y1} C${x1.toFixed(1)} ${y1 + 38} ${x2.toFixed(1)} ${y2 - 38} ${x2.toFixed(1)} ${y2}`
+      const d = fw ? elbow(x1, y1, x2, y2, bandTop[g[e.t]] - 8 - (slot[e.s + '|' + g[e.t]] || 0) * 6)
         : `M${(x1 + w[e.s] / 2).toFixed(1)} ${y(e.s) + NH / 2} C${(x1 + w[e.s] / 2 + 40).toFixed(1)} ${y(e.s) + NH / 2 - 30} ${(x2 + w[e.t] / 2 + 40).toFixed(1)} ${y(e.t) + NH / 2 + 30} ${(x2 + w[e.t] / 2).toFixed(1)} ${y(e.t) + NH / 2}`;
       const tt = [...e.turler].map(t => t === 'analiz' ? 'analiz' : 'hocalık').join(' + ');
       const near = e.s === cur || e.t === cur;

@@ -1,0 +1,73 @@
+/* Yıllar görünümü (yil.js) */
+#yil { position:fixed; inset:64px 0 0 0; display:none; background:var(--bg); z-index:3; overflow:auto; }
+#yil.on { display:block; }
+.yl-wrap { max-width:1180px; margin:0 auto; padding:18px 32px 80px; }
+.yl-tabs { display:inline-flex; background:var(--soft); border-radius:999px; padding:3px; margin-bottom:16px; }
+.yl-tabs button { font:500 13px var(--font); border:0; background:none; padding:6px 16px; border-radius:999px; color:var(--muted); cursor:pointer; }
+.yl-tabs button.on { background:var(--card); color:var(--ink); box-shadow:0 1px 2px rgba(0,0,0,.08); }
+.yl-ctl { display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:10px; }
+.yl-ctl > button { font:500 14px var(--font); border:0; background:var(--soft); color:var(--ink); min-width:38px; height:34px; border-radius:999px; cursor:pointer; padding:0 12px; }
+.yl-ctl > button:hover { background:var(--faint); }
+#ylPlay { background:var(--ink); color:var(--bg); width:44px; }
+.yl-yr { font:650 34px var(--font); letter-spacing:-1px; font-variant-numeric:tabular-nums; min-width:92px; text-align:center; }
+.yl-ctl input[type=range] { flex:1; min-width:180px; accent-color:var(--accent); }
+.yl-sk { font-size:12px; color:var(--muted); display:flex; align-items:center; gap:5px; cursor:pointer; }
+.yl-sparkwrap { margin:0 0 14px; }
+#ylSpark { width:100%; height:52px; display:block; cursor:pointer; touch-action:none; }
+#ylSpark .sb { fill:var(--line3); }
+#ylSpark .sb.on { fill:var(--accent); }
+#ylSpark text { fill:var(--muted); font:400 10px var(--font); }
+.yl-ax { position:relative; height:16px; }
+.yl-ax span { position:absolute; transform:translateX(-50%); font-size:10px; color:var(--muted); }
+.yl-sparknote { color:var(--muted); font-size:11px; margin-top:4px; }
+.yl-grid { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:16px; align-items:start; }
+@media (max-width:900px) { .yl-grid { grid-template-columns:1fr; } .yl-wrap { padding:14px 14px 80px; } .yl-yr { font-size:26px; min-width:70px; } #yil .yl-sec details summary { padding:10px 0; } #yil .yl-c summary { min-height:32px; } }
+.yl-card { background:var(--card); border-radius:14px; padding:18px 20px; box-shadow:0 1px 10px rgba(0,0,0,.05); }
+.yl-card h3 { margin:0 0 10px; font-size:16px; letter-spacing:-.2px; font-weight:650; }
+.yl-sec { margin:0 0 14px; }
+.yl-sec h4 { margin:0 0 6px; font:600 11px var(--font); text-transform:uppercase; letter-spacing:.6px; color:var(--muted); }
+.yl-sec h4 i { font-style:normal; background:var(--soft); border-radius:999px; padding:1px 7px; margin-left:4px; }
+.yl-it { font-size:13px; line-height:1.45; padding:4px 0; border-top:1px solid var(--line2); }
+.yl-it:first-of-type { border-top:0; }
+.yl-it.dim { opacity:.55; }
+.yl-it .m, .yl-note, .yl-wh .m { color:var(--muted); font-size:12px; }
+.m { color:var(--muted); font-size:12px; }
+.yl-l { cursor:pointer; text-decoration:underline; text-decoration-color:transparent; text-underline-offset:2px; transition:text-decoration-color .15s, color .15s; }
+.yl-l:hover { color:var(--accent); text-decoration-color:currentColor; }
+.yl-l:hover { color:var(--accent); text-decoration-color:var(--accent); }
+.yl-chips { font-size:13px; line-height:1.7; }
+.yl-sec details summary { cursor:pointer; color:var(--muted); font-size:12px; padding:4px 0; }
+.yl-empty { color:var(--muted); font-size:13px; line-height:1.5; padding:8px 0; }
+.yl-wh { font-size:13px; margin-bottom:10px; }
+.yl-c { border-top:1px solid var(--line2); }
+.yl-c summary { display:grid; grid-template-columns:110px 1fr 28px; gap:10px; align-items:center; padding:7px 0; cursor:pointer; font-size:13px; list-style:none; }
+.yl-c summary::-webkit-details-marker { display:none; }
+.yl-c .bar { height:8px; background:var(--soft); border-radius:4px; overflow:hidden; }
+.yl-c .bar i { display:block; height:100%; background:var(--accent); opacity:.75; border-radius:4px; }
+.yl-c .ct { text-align:right; font-variant-numeric:tabular-nums; color:var(--muted); font-size:12px; }
+.yl-c .yl-chips { padding:0 0 10px; }
+.yl-note { line-height:1.5; margin-top:12px; }
+.yl-note.wide { max-width:900px; margin-top:16px; }
+.yl-modes { display:flex; background:var(--soft); border-radius:999px; padding:3px; }
+.yl-ctl .yl-modes button { font:500 13px var(--font); border:0; background:none; padding:6px 14px; border-radius:999px; color:var(--muted); cursor:pointer; min-width:0; height:auto; }
+.yl-ctl .yl-modes button.on { background:var(--card); color:var(--ink); box-shadow:0 1px 2px rgba(0,0,0,.08); }
+.yl-hint { color:var(--muted); font-size:12px; }
+#ylChart { position:relative; background:var(--card); border-radius:14px; padding:8px 4px 0; box-shadow:0 1px 10px rgba(0,0,0,.05); }
+#ylChart svg { display:block; max-width:100%; height:auto; }
+#ylChart .gl { stroke:var(--line2); stroke-width:1; }
+#ylChart .gl.v { stroke:var(--line2); }
+#ylChart .ax { fill:var(--muted); font:400 11px var(--font); }
+#ylChart .ly { stroke:var(--card); stroke-width:.6; cursor:pointer; transition:opacity .12s; }
+#ylChart .ly.dim { opacity:.35; }
+#ylGuide { stroke:var(--ink); stroke-width:1; stroke-dasharray:3 3; opacity:.5; pointer-events:none; }
+#ylTip { position:absolute; background:var(--card); border:1px solid var(--faint); border-radius:10px; box-shadow:0 4px 18px rgba(0,0,0,.12); padding:8px 11px; font-size:12px; pointer-events:none; min-width:200px; z-index:5; }
+#ylTip > div { display:flex; align-items:center; gap:6px; padding:1px 0; }
+#ylTip > div span { margin-left:auto; font-variant-numeric:tabular-nums; padding-left:12px; }
+#ylTip > div.hl { font-weight:600; }
+#ylTip i { width:8px; height:8px; border-radius:2px; flex:none; }
+#ylTip .m { margin-top:4px; }
+#ylLegend { display:flex; flex-wrap:wrap; gap:6px 14px; margin-top:12px; font-size:12px; }
+#ylLegend .lgi { display:inline-flex; align-items:center; gap:6px; cursor:pointer; color:var(--text2); }
+#ylLegend .lgi:hover { color:var(--ink); }
+#ylLegend .lgi i { width:10px; height:10px; border-radius:3px; }
+#ylLegend em { font-style:normal; color:var(--muted); font-size:11px; }

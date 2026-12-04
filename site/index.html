@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Psikanaliz Tarihi Atlası</title>
+<meta name="description" content="1880’den 2026’ya psikanaliz tarihinin kişileri, kurumları, metinleri ve bağlantıları; kaynaklı, sınırları açık bir veri atlası.">
+<script>try { document.documentElement.dataset.theme = (localStorage.getItem('atlasTheme') === 'dark' || new URLSearchParams(location.search).get('theme') === 'dark') ? 'dark' : 'light'; } catch (e) {}</script>
+<link href="vendor/fonts/fonts.css" rel="stylesheet">
+<script src="vendor/cytoscape-3.30.2.min.js"></script>
+<style>
+  :root {
+    --bg:#fafafa; --ink:#111; --muted:#8a8a8a; --faint:#e6e6e6; --card:#fff;
+    --accent:#D55E00; --soft:#efefef; --text2:#333; --text3:#555; --line2:#f2f2f2; --line3:#d0d0d0; --tagbg:#f4f4f4; --font:'Inter', system-ui, -apple-system, sans-serif;
+  }
+  * { box-sizing:border-box; }
+  html, body { margin:0; height:100%; }
+  body { font-family:var(--font); background:var(--bg); color:var(--ink); -webkit-font-smoothing:antialiased; overflow:hidden; }
+
+  .top { position:fixed; top:0; left:0; right:0; height:64px; display:flex; align-items:center; padding:0 28px; gap:24px; z-index:5; pointer-events:none; }
+  .top > * { pointer-events:auto; }
+  .brand { font-weight:600; font-size:15px; letter-spacing:-.2px; }
+  .brand span { color:var(--muted); font-weight:400; margin-left:8px; }
+  .seg { margin-left:auto; display:flex; background:var(--soft); border-radius:999px; padding:3px; }
+  .seg button { font:500 13px var(--font); border:0; background:none; padding:6px 14px; border-radius:999px; color:var(--muted); cursor:pointer; }
+  .seg button.on { background:var(--card); color:var(--ink); box-shadow:0 1px 2px rgba(0,0,0,.08); }
+
+  #cy { position:fixed; top:var(--ctop,100px); right:150px; bottom:12px; left:16px; transition:left .2s; }
+  body.lgopen #cy { left:330px; }
+  #timeline { position:fixed; inset:64px 0 0 0; overflow:auto; display:none; }
+
+  .chips { position:fixed; top:68px; left:28px; display:flex; flex-wrap:wrap; gap:6px; z-index:4; max-width:calc(100vw - 56px); }
+  .chip { font:500 12px var(--font); border:1px solid var(--faint); background:var(--card); color:var(--muted); padding:5px 11px; border-radius:999px; cursor:pointer; display:flex; align-items:center; gap:6px; transition:all .15s; }
+  .chip i { width:7px; height:7px; border-radius:50%; background:var(--c); opacity:.35; }
+  .chip.on { color:var(--ink); border-color:var(--line3); }
+  .chip.on i { opacity:1; }
+
+  .chipbreak { flex-basis:100%; height:0; }
+  .eras { display:flex; gap:4px; }
+  .grp { display:flex; gap:4px; margin-left:8px; padding-left:10px; border-left:1px solid var(--faint); }
+  .grp button { font:500 12px var(--font); border:0; background:var(--soft); color:var(--muted); padding:5px 11px; border-radius:999px; cursor:pointer; } .grp button.on { background:var(--ink); color:var(--bg); }
+  .eras + .eras { margin-left:8px; padding-left:10px; border-left:1px solid var(--faint); }
+  #zoomCtl { position:fixed; right:24px; bottom:24px; z-index:5; display:flex; flex-direction:column; border-radius:12px; background:var(--card); box-shadow:0 2px 16px rgba(0,0,0,.08); overflow:hidden; transition:right .2s; }
+  .card.open ~ #zoomCtl { right:388px; }
+  #zoomCtl button { width:36px; height:34px; border:0; background:none; color:var(--ink); font:500 17px var(--font); cursor:pointer; }
+  #zoomCtl button:hover { background:var(--soft); }
+  #zoomCtl button + button { border-top:1px solid var(--faint); }
+  @media (max-width: 900px) { #zoomCtl { right:14px; bottom:14px; } .card.open ~ #zoomCtl { right:14px; } }
+  #bandNav { position:fixed; right:24px; top:calc(var(--ctop,108px) + 44px); z-index:5; display:flex; flex-direction:column; gap:3px; max-height:calc(100vh - var(--ctop,108px) - 70px); overflow:auto; padding:8px; border-radius:14px; background:var(--card); box-shadow:0 2px 16px rgba(0,0,0,.06); transition:right .2s; }
+  .card.open ~ #bandNav { right:388px; }
+  #bandNav .bn-t { font:600 10px var(--font); color:var(--muted); text-transform:uppercase; letter-spacing:.6px; padding:0 6px 2px; }
+  #bandNav button { font:500 12px var(--font); text-align:left; border:0; background:none; color:var(--muted); padding:4px 8px; border-radius:8px; cursor:pointer; white-space:nowrap; }
+  #bandNav button i { font-style:normal; opacity:.6; margin-left:4px; font-size:11px; }
+  #bandNav button:hover { background:var(--soft); color:var(--ink); }
+  #bandNav button.on { background:var(--ink); color:var(--bg); }
+  @media (max-width: 900px) { #bandNav { display:none; } #cy { right:16px; } }
+  .search { position:fixed; left:340px; top:calc(var(--ctop,108px) + 4px); width:340px; z-index:7; }
+  .search .qrow { position:relative; z-index:1; }
+  .qrow { display:flex; gap:6px; }
+  .qrow button { font:500 12px var(--font); border:0; background:var(--soft); color:var(--muted); padding:0 12px; border-radius:999px; cursor:pointer; white-space:nowrap; }
+  .qrow button:hover { color:var(--ink); }
+  .search input { flex:1; min-width:0; width:100%; font:13px var(--font); padding:7px 12px; border:1px solid var(--faint); border-radius:999px; background:var(--card); outline:none; }
+  .search input:focus { border-color:#bbb; }
+  #qres { display:none; position:absolute; top:calc(100% + 6px); left:0; right:0; background:var(--card); border-radius:12px; box-shadow:0 8px 30px rgba(0,0,0,.1); overflow:hidden; font-size:13px; max-height:60vh; overflow-y:auto; }
+  #qres .qi, #qres .qn { padding:8px 14px; }
+  #qres .qi { cursor:pointer; }
+  #qres .qi:hover { background:var(--tagbg); color:var(--accent); }
+  #qres .qn { color:var(--muted); }
+  .eras button { font:500 12px var(--font); border:0; background:var(--soft); color:var(--muted); padding:5px 11px; border-radius:999px; cursor:pointer; transition:all .15s; }
+  .eras button:hover { color:var(--ink); }
+  .eras button.on { background:var(--ink); color:var(--bg); }
+  @media (max-width:1500px) { .eras { gap:3px; } .eras button, .grp button { padding:5px 8px; font-size:11.5px; } .grp { margin-left:4px; padding-left:6px; } .eras + .eras { margin-left:4px; padding-left:6px; } }
+
+  .years { position:fixed; left:700px; right:auto; top:calc(var(--ctop,108px) + 4px); background:var(--soft); border-radius:999px; padding:3px 16px; display:flex; align-items:center; gap:16px; z-index:4; }
+  
+  @media (max-width:1300px) { .years small { display:none; } .years input { width:90px; } }
+  @media (max-width:1100px) { .years small { display:none; } .brand span { display:none; } }
+  .vopt { position:relative; }
+  .vopt summary { list-style:none; cursor:pointer; font:500 12px var(--font); color:var(--muted); background:var(--soft); border-radius:999px; padding:5px 12px; user-select:none; }
+  .vopt summary::-webkit-details-marker { display:none; }
+  .vopt[open] summary, .vopt summary:hover { color:var(--ink); }
+  .vopt .vbody { position:absolute; top:calc(100% + 6px); left:0; z-index:9; background:var(--card); border-radius:12px; box-shadow:0 6px 24px rgba(0,0,0,.12); padding:10px 12px; display:flex; flex-direction:column; gap:4px; min-width:220px; }
+  .vopt .vbody .grp, .vopt .vbody .eras { margin:0 0 6px; padding:0; border:0; }
+  .vopt.rels .vbody { flex-direction:row; flex-wrap:wrap; width:340px; gap:6px; }
+  .vopt.rels summary b { font-weight:600; color:var(--ink); margin-left:2px; }
+  .chips > .vopt.rels { margin-right:6px; }
+  .vopt .vlbl { font:600 10px var(--font); color:var(--muted); text-transform:uppercase; letter-spacing:.6px; }
+  .years b { font-weight:600; font-size:15px; font-variant-numeric:tabular-nums; width:52px; }
+  .years small { color:var(--muted); font-size:12px; }
+  input[type=range] { -webkit-appearance:none; appearance:none; width:min(18vw,260px); height:2px; background:var(--faint); outline:none; }
+  input[type=range]::-webkit-slider-thumb { -webkit-appearance:none; width:14px; height:14px; border-radius:50%; background:var(--ink); cursor:pointer; }
+
+  .card { position:fixed; top:80px; right:24px; bottom:24px; width:340px; background:var(--card); border-radius:16px; box-shadow:0 8px 40px rgba(0,0,0,.08); padding:26px; overflow:auto; z-index:6; transform:translateX(380px); opacity:0; transition:transform .25s ease, opacity .25s ease; }
+  .card.open { transform:none; opacity:1; }
+  .card .x { position:absolute; top:14px; right:16px; border:0; background:none; font-size:20px; color:var(--muted); cursor:pointer; }
+  .card h2 { font-size:22px; font-weight:600; letter-spacing:-.4px; margin:0 0 6px; }
+  .card .life { color:var(--muted); font-size:13px; }
+  .card p { font-size:14px; line-height:1.6; color:var(--text2); }
+  .card h4 { font-size:11px; font-weight:500; text-transform:uppercase; letter-spacing:.8px; color:var(--muted); margin:22px 0 8px; }
+  .row { display:flex; gap:10px; align-items:baseline; padding:7px 0; border-top:1px solid var(--line2); font-size:14px; cursor:pointer; }
+  .row:hover .nm { color:var(--accent); }
+  .row .dot { width:7px; height:7px; border-radius:50%; flex:none; transform:translateY(-1px); }
+  .row .sub { color:var(--muted); font-size:12px; margin-left:auto; white-space:nowrap; }
+  .hbar { display:flex; align-items:center; gap:4px; margin:-8px 28px 12px 0; font-size:12px; color:var(--muted); min-height:24px; }
+  .hbar button { border:1px solid var(--faint); background:none; color:var(--ink); width:24px; height:24px; border-radius:6px; font-size:15px; line-height:1; cursor:pointer; flex:none; }
+  .hbar button:disabled { opacity:.3; cursor:default; }
+  .hbar .crumbs { margin-left:6px; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; }
+  .hbar .crumbs a { cursor:pointer; } .hbar .crumbs a:hover { color:var(--accent); } .hbar .crumbs b { color:var(--ink); font-weight:500; }
+  .rgrp { font-size:12px; font-weight:600; margin:14px 0 2px; display:flex; align-items:center; gap:6px; }
+  .rgrp i { font-style:normal; color:var(--muted); font-weight:400; }
+  .rgrp .dot { width:8px; height:8px; border-radius:50%; }
+  .tag { display:inline-block; font-size:11px; color:var(--muted); background:var(--tagbg); padding:2px 8px; border-radius:6px; margin-right:4px; }
+  .tag.ok { color:#007a5a; background:#e3f4ee; }
+  .tag.warn { color:#a35200; background:#fbefe2; }
+  .src { font-size:12px; color:var(--muted); line-height:1.5; }
+  .src a { color:inherit; }
+
+  .tl { max-width:820px; margin:24px auto 120px; padding:0 28px; }
+  .tl-dec { font-family:Newsreader, 'Iowan Old Style', Georgia, serif; font-size:26px; font-weight:600; letter-spacing:-.3px; margin:36px 0 4px; padding-top:8px; display:flex; align-items:baseline; gap:10px; scroll-margin-top:60px; }
+  @media (max-width:700px) {
+    .chips > .eras { flex:1 1 100%; flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none; order:2; }
+    .chips > .vopt { order:1; }
+    .chips > .eras::-webkit-scrollbar { display:none; }
+    .chips > .eras button { white-space:nowrap; flex:none; }
+    .tl { padding:0 16px; }
+    .tl-item { grid-template-columns:58px 1fr; gap:12px; }
+    .tl-date { font-size:12px; }
+    .tl-dec { font-size:22px; }
+  }
+  .tl-jump { flex-basis:100%; display:flex; flex-wrap:wrap; gap:2px; margin-top:2px; }
+  .tl-jump a { font:500 11.5px var(--font); color:var(--muted); padding:3px 7px; border-radius:6px; cursor:pointer; font-variant-numeric:tabular-nums; }
+  .tl-jump a:hover { color:var(--ink); background:var(--soft); }
+  .tl-dec small { font:400 12px var(--font); color:var(--muted); letter-spacing:0; }
+  .tl-item.key { border-top-color:var(--accent); }
+  .tl-item.key .tl-t { font-weight:600; }
+  .tl-item.key .tl-date { color:var(--accent); font-weight:600; }
+  .tl-item { display:grid; grid-template-columns:90px 1fr; gap:20px; padding:16px 0; border-top:1px solid var(--line2); }
+  .tl-date { font-variant-numeric:tabular-nums; color:var(--muted); font-size:13px; padding-top:2px; }
+  .tl-kind { font-size:11px; text-transform:uppercase; letter-spacing:.8px; color:var(--accent); margin-bottom:3px; }
+  .tl-t { font-size:15px; font-weight:500; }
+  .tl-s { font-size:13px; color:var(--text3); margin-top:4px; line-height:1.5; }
+  .tl-f { position:sticky; top:0; z-index:2; background:var(--bg); display:flex; flex-wrap:wrap; align-items:center; gap:6px; padding:12px 0; }
+  .tl-f button { font:500 12px var(--font); border:1px solid var(--faint); background:var(--card); color:var(--muted); padding:5px 11px; border-radius:999px; cursor:pointer; }
+  .tl-f button.on { color:var(--ink); border-color:var(--ink); }
+  .tl-f button i { font-style:normal; opacity:.6; margin-left:3px; }
+  .tl-f .sep { width:1px; height:18px; background:var(--faint); margin:0 4px; }
+  .tl-f small { margin-left:auto; color:var(--muted); font-size:12px; }
+
+  .legend { position:fixed; left:24px; top:var(--ctop,108px); bottom:24px; width:300px; overflow:auto; background:var(--card); border-radius:14px; box-shadow:0 2px 16px rgba(0,0,0,.06); z-index:4; font-size:13px; }
+  .legend:not([open]) { bottom:auto; }
+  .legend summary { list-style:none; cursor:pointer; padding:12px 16px; font-weight:500; display:flex; justify-content:space-between; position:sticky; top:0; background:var(--card); }
+  .legend summary::-webkit-details-marker { display:none; }
+  .legend summary::after { content:'+'; color:var(--muted); }
+  .legend[open] summary::after { content:'−'; }
+  .legend .body { padding:0 16px 14px; }
+  .lg { display:grid; grid-template-columns:44px 1fr; gap:10px; align-items:center; padding:5px 0; }
+  .lg b { font-weight:500; display:block; }
+  .lg span { color:var(--muted); font-size:12px; line-height:1.4; }
+  .legend h5 { font-size:11px; font-weight:500; text-transform:uppercase; letter-spacing:.8px; color:var(--muted); margin:12px 0 4px; }
+  .legend p { color:var(--text3); font-size:12px; line-height:1.5; margin:4px 0; }
+
+  .themebtn { font:15px/1 var(--font); border:0; background:var(--soft); color:var(--muted); width:34px; height:34px; border-radius:50%; cursor:pointer; margin-left:-12px; }
+  .themebtn:hover { color:var(--ink); }
+  [data-theme=dark] { color-scheme:dark; --bg:#111113; --ink:#e8e8e8; --muted:#8a8a90; --faint:#2c2c30; --card:#1c1c20; --soft:#26262a; --text2:#cfcfd3; --text3:#b0b0b5; --line2:#2a2a2e; --line3:#46464c; --tagbg:#2a2a2e; }
+  [data-theme=dark] .seg button.on { background:#3a3a40; }
+  [data-theme=dark] .card, [data-theme=dark] .legend, [data-theme=dark] #qres { box-shadow:0 8px 40px rgba(0,0,0,.5); }
+  [data-theme=dark] .tag.ok { color:#5fd3a8; background:#12332a; }
+  [data-theme=dark] .tag.warn { color:#f0a560; background:#3a2a14; }
+  [data-theme=dark] .legend svg [stroke="#555"], [data-theme=dark] .legend svg [stroke="#1a1a1a"] { stroke:#e8e8e8; }
+  [data-theme=dark] .legend svg [fill="#555"], [data-theme=dark] .legend svg [fill="#1a1a1a"] { fill:#e8e8e8; }
+  [data-theme=dark] .legend svg [fill="#fff"] { fill:#1c1c20; }
+  [data-theme=dark] .legend svg [stroke="#d4d4d4"] { stroke:#55555c; }
+  .egolink { float:right; margin:2px 28px 0 0; font:500 12px var(--font); border:1px solid var(--faint); background:var(--card); color:var(--ink); border-radius:999px; padding:5px 12px; cursor:pointer; }
+  .egolink:hover { border-color:var(--ink); }
+</style>
+<style>.lang{margin-left:12px;font:12px/1 var(--font,system-ui);color:#666;text-decoration:none;border:1px solid #ddd;border-radius:4px;padding:4px 7px}.lang:hover{color:#000}</style>
+<link rel="stylesheet" href="ego.css">
+<link rel="stylesheet" href="yil.css">
+<link rel="stylesheet" href="daire.css">
+<link rel="stylesheet" href="goc.css">
+<link rel="stylesheet" href="soy.css">
+<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="home.css">
+</head>
+<body>
+<noscript><p style="padding:24px;font:16px sans-serif">Bu atlas etkileşimli bir sayfadır ve JavaScript gerektirir. Veri düz dosya olarak da indirilebilir: data/export/*.csv, data/atlas.json.</p></noscript>
+<div class="top">
+  <div class="brand">Psikanaliz Tarihi Atlası<span id="sub"></span></div>
+  <div class="seg"><button id="vNet" class="on" title="Ülkelere göre şeritlenmiş zaman haritası">Ülke şeritleri</button><button id="vTl" title="Olay, metin ve kuruluşların tarih sırasıyla listesi">Kronoloji</button></div>
+  <button id="theme" class="themebtn" title="Koyu tema">☾</button>
+</div>
+<div id="cy"></div>
+<div id="timeline"><div class="tl" id="tlList"></div></div>
+<div class="chips" id="chips"></div>
+<div class="search" id="searchBox"><div class="qrow"><input id="q" type="search" aria-label="Kişi ara" placeholder="Kişi ara…" autocomplete="off" spellcheck="false"><button id="qcopy" title="Bu görünümün bağlantısını kopyala">🔗 Bağlantı</button></div><div id="qres"></div></div>
+<div class="years" id="yearsBar"><b id="yearLabel">2000</b><input type="range" id="year" aria-label="Yıl" min="1880" max="2000" value="2000"><small>yılına kadar</small></div>
+<details class="legend" id="legend">
+  <summary>Nasıl okunur?</summary>
+  <div class="body">
+    <div id="helpMap"><h5>Ülke şeritleri</h5>
+    <p><b>Her yatay çizgi bir kişidir.</b> Çizgi, kişinin psikanaliz tarihine girdiği yılda başlar (atlastaki ilk kayıtlı ilişkisi ya da olayı). Ölümle biter, ucundaki kısa dikey çentik ölümü gösterir.</p>
+    <p><b>Adın boyutu önemini gösterir.</b> Büyük ve kalın yazılan adlar atlasın omurgasıdır (çok sayıda ilişkisi olanlar ve elle seçilmiş çekirdek); küçük yazılanlar çevresel adlardır. Boyut, bir kişinin tarihsel değerinin hükmü değil, atlastaki ilişki sayısına dayalı bir okuma yardımıdır.</p>
+    <p><b>Soldan sağa zaman.</b> 1900 öncesi sıkıştırılmıştır, çünkü bu dönemde az kişi var.</p>
+    <p><b>Gri bantlar ülkelerdir.</b> Bant adına tıklayınca bant açılır ya da kapanır; kapalı bantta kişiler gizlenir, adı ve kişi sayısı görünür. Kişi, o dönemde ağırlıkla çalıştığı ülkenin bandında yer alır. Göç eden kişinin çizgisi yeni ülkenin bandına geçer. Üstteki dönem düğmeleri (1880–1914, 1914–1933, 1933–1945, 1945–1970, 1970–2000, Tümü) haritada yalnızca o dönemi gösterir; site açılışta 1880–1914 ile başlar. <b>Türkiye (1880–2026)</b> düğmesi ayrı bir görünümdür: tüm yılları kapsar, yalnızca Türkiye'de çalışan kişi ve kurumları (Türkiye bandı) ve doğrudan bağlantılı dış kişileri gösterir; Türkiye bandı başka dönemlerde çizilmez.</p>
+    <p><b>Dikey renkli bağlantılar ilişkilerdir.</b> İlişkinin başladığı yılda iki kişinin çizgisini birleştirir.</p></div>
+    <div id="lgEkol"></div>
+    <h5>Çizgiler</h5>
+    <div id="lgLines"></div>
+    <h5>Çizgi biçimi</h5>
+    <div class="lg"><svg width="44" height="8"><line x1="2" y1="4" x2="42" y2="4" stroke="#555" stroke-width="2"/></svg><div><b>Düz</b><span>Kaynaklarda kesin</span></div></div>
+    <div class="lg"><svg width="44" height="8"><line x1="2" y1="4" x2="42" y2="4" stroke="#555" stroke-width="2" stroke-dasharray="1.5 3" stroke-linecap="round"/></svg><div><b>Noktalı</b><span>Tartışmalı: kaynaklar çelişiyor ya da tanım belirsiz</span></div></div>
+    <div class="lg"><svg width="44" height="8"><path d="M2 4 H34" stroke="#555" stroke-width="2"/><path d="M32 0 L42 4 L32 8 Z" fill="#555"/></svg><div><b>Ok</b><span>Yön: analist → analizan, hoca → öğrenci</span></div></div>
+    <h5>Noktalar</h5>
+    <div class="lg"><svg width="44" height="14"><circle cx="22" cy="7" r="4.5" fill="#1a1a1a"/></svg><div><b>Dolu nokta</b><span>Yaşam tarihleri kaynakla doğrulandı</span></div></div>
+    <div class="lg"><svg width="44" height="14"><circle cx="22" cy="7" r="4.5" fill="#fff" stroke="#1a1a1a" stroke-width="1.5"/></svg><div><b>İçi boş nokta</b><span>Kayıt henüz doğrulanmadı (taslak)</span></div></div>
+    <div class="lg"><svg width="44" height="14"><line x1="4" y1="7" x2="30" y2="7" stroke="#d4d4d4" stroke-width="2.4"/><rect x="30" y="2" width="2" height="10" fill="#9a9a9a"/></svg><div><b>Çentik</b><span>Ölüm</span></div></div>
+  </div>
+</details>
+<aside class="card" id="card"><button class="x" onclick="closeCard()">×</button><div id="cardBody"></div></aside>
+
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+<script src="ego.js"></script>
+<script src="yil.js"></script>
+<script src="daire.js"></script>
+<script src="goc.js"></script>
+<script src="soy.js"></script>
+<script src="home.js"></script>
+<script src="theme.js"></script>
+</body>
+</html>

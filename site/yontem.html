@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yöntem ve sınırlar — Psikanaliz Tarihi Atlası</title>
+<script>try { document.documentElement.dataset.theme = localStorage.getItem('atlasTheme') === 'dark' ? 'dark' : 'light'; } catch (e) {}</script>
+<link href="vendor/fonts/fonts.css" rel="stylesheet">
+<link rel="stylesheet" href="theme.css">
+<style>
+  body { margin:0; background:var(--bg); color:var(--text2); font:400 16px/1.7 'Inter',system-ui,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:48px 24px 96px; }
+  a { color:var(--accent); } .geri { font-size:14px; }
+  h1 { font:500 clamp(34px,5vw,48px)/1.08 'Newsreader',Georgia,serif; letter-spacing:-.02em; color:var(--ink); margin:18px 0 8px; }
+  h2 { font:500 25px/1.25 'Newsreader',Georgia,serif; color:var(--ink); margin:44px 0 8px; letter-spacing:-.005em; }
+  h3 { font:600 15px/1.4 'Inter',sans-serif; color:var(--ink); margin:22px 0 4px; }
+  .lead { color:var(--text3); font-size:17px; margin:0 0 8px; }
+  table { border-collapse:collapse; width:100%; font-size:14px; margin:12px 0; } th,td { text-align:left; padding:7px 10px; border-bottom:1px solid var(--faint); } th { color:var(--muted); font-weight:500; }
+  td.n { text-align:right; font-variant-numeric:tabular-nums; }
+  code { background:var(--soft); padding:1px 6px; border-radius:5px; font-size:14px; }
+  .kutu { background:var(--card); border:1px solid var(--faint); border-radius:12px; padding:14px 18px; margin:14px 0; font-size:15px; }
+  ul { padding-left:20px; } li { margin:4px 0; }
+</style>
+</head>
+<body>
+<main>
+<a class="geri" href="index.html">← Atlasa dön</a>
+<h1>Yöntem ve sınırlar</h1>
+<p class="lead" id="surum">Sürüm yükleniyor…</p>
+
+<h2>Bu atlas nedir, nedir değil</h2>
+<p>1880'den 2026'ya psikanaliz tarihindeki kişileri, kurumları, metinleri, olayları ve aralarındaki bağlantıları (analiz, hocalık, süpervizyon, tedavi, işbirliği, aile, kopuş, etki, çeviri, üyelik, kuruculuk) gösteren <b>seçici</b> bir veri atlasıdır. Psikanalizin tam bir listesi, bir biyografi sözlüğü ya da bir değerlendirme değildir. Kimin “önemli” olduğu kararı atlasın kaynaklarının ve derlemecinin seçimidir.</p>
+
+<h2>Veri nasıl kuruldu</h2>
+<ul>
+<li>Kayıtlar dalgalar hâlinde, ikincil kaynaklardan kuruldu: International Dictionary of Psychoanalysis (IDP), Gale biyografi kayıtları, psychoanalytikerinnen.de, kurumların kendi tarihçe sayfaları, PubMed, yayıncı kayıtları. Vikipedi başlangıçta yalnızca başka kaynaklara ulaşmak için ipucu olarak kullanıldı; ancak bazı kayıtlar için Vikipedi dışı bir kaynak bulunamadı. Bu kayıtlar sitede <b>“Yalnız Vikipedi”</b> diye işaretlidir ve güvenleri en çok “orta”dır (<span id="yalnizVik">sayı yükleniyor</span>); 2000 sonrası bölüm, derleyenin araştırma notlarından yola çıkar.</li>
+<li>Her kayıt bir <code>kaynakça</code> girdisine ve (varsa) bir web adresine bağlıdır. Kaynaksız kayıt yayımlanmaz.</li>
+<li>Kayıtlar kuruldukları sırada ve sonradan, kaynak sayfaları gerçekten açılarak kontrol edildi (2026-11 ve 2026-12 turları). Bu turlarda bulunan hatalar düzeltildi; kaynakla teyit edilemeyen bağlantılar çıkarıldı ya da “tartışmalı” işaretlendi.</li>
+</ul>
+
+<h2 id="guven">“Doğrulandı” ne demek</h2>
+<div class="kutu">Kaydın ana iddiası (doğum/ölüm yılı, kuruluş tarihi, kurum ya da ilişki) <b>en az bir ikincil kaynak sayfasında</b> açılıp kontrol edildi. Bu, birincil belgelerle ya da kitapların sayfa numaralarıyla yapılmış bir doğrulama <b>değildir</b>. Hemen her kayıt “doğrulandı” olduğundan bu etiket tek başına ayırt edici değildir; asıl bilgi, kayıt kartında görünen <a href="#kaynaklar">kaynak sayısı ve kaynak türüdür</a>.</div>
+<table>
+<tr><th>Güven</th><th>Anlamı</th></tr>
+<tr><td>yüksek</td><td>Kaynaklar uyuşuyor ya da resmî kurum kaydı var.</td></tr>
+<tr><td>orta</td><td>Tek kaynak var ya da ayrıntıda küçük farklar var.</td></tr>
+<tr><td>tartışmalı</td><td>Kaynaklar çelişiyor ya da iddia yalnızca kısmen teyit edildi; fark kaydın notunda yazılıdır.</td></tr>
+</table>
+<p>Durum <code>taslak</code>, kaynakla teyit edilemeyen kayıtlar içindir; kayıt kartında görünür.</p>
+<div id="dagilim"></div>
+
+<h2 id="kaynaklar">Kaynaklar: sayı ve tür</h2>
+<p>Her kayıt kartında “N kaynak · türler” göstergesi vardır. <b>Kaynak sayısı</b>, kayıt için açılıp kontrol edilen ayrı kaynakların sayısıdır (aynı adres bir kez sayılır). <b>Kaynak türleri</b> güçlüden zayıfa şöyle sıralanır:</p>
+<table>
+<tr><th>Tür</th><th>Örnek</th></tr>
+<tr><td>birincil kaynak</td><td>Dönemin kendi metni (ör. Freud 1914, Internet Archive'daki ilk baskılar)</td></tr>
+<tr><td>kitap</td><td>Okunan ve sayfası belirtilen kitaplar (sözlükler, tarih çalışmaları)</td></tr>
+<tr><td>akademik yayın</td><td>Hakemli dergi, PubMed, DOI kaydı, tez</td></tr>
+<tr><td>uzman ansiklopedisi</td><td>International Dictionary of Psychoanalysis (IDP), Gale biyografileri, psychoanalytikerinnen.de, psyalpha</td></tr>
+<tr><td>kurum sayfası</td><td>IPA, dernekler, ödül kurumları, müzeler ve üniversitelerin kendi sayfaları</td></tr>
+<tr><td>arşiv/katalog</td><td>Wellcome, BPAS arşivi, kütüphane katalogları, OpenLibrary</td></tr>
+<tr><td>yayınevi</td><td>Kitabın yayınevi sayfası (künye ve yıl için)</td></tr>
+<tr><td>kişisel sayfa/basın</td><td>Kişinin kendi sayfası, gazete haberi, Prabook</td></tr>
+<tr><td>Vikipedi</td><td>Herhangi bir dildeki Vikipedi maddesi</td></tr>
+</table>
+<div id="kaynakDag"></div>
+
+<h2 id="metinler">Metin seçimi</h2>
+<p>Atlas bir kaynakça değildir; metinler, psikanaliz tarihinde bir kavramı, bir ekolü ya da bir tartışmayı başlatan ya da belirgin biçimde değiştiren yayınlar arasından seçilir. Bir metin şu ölçütlerden en az birini karşıladığı için atlastadır: (1) uzman başvuru eserlerinde (IDP, sözlükler) ayrı bir madde olarak ya da yazarın temel eseri olarak anılır; (2) bir kavramın ilk ortaya konduğu yerdir; (3) bir bölünmenin, kurumsal ya da kuramsal bir dönüşümün belgesidir; (4) Türkiye bölümünde, Türkçe psikanaliz yazınının öncü ya da çok okunan eseridir. Her metnin bir <b>türü</b> vardır; Kronoloji'de ve kişi sayfalarında görünür:</p>
+<table>
+<tr><th>Tür</th><th>Anlamı</th></tr>
+<tr><td>kuram</td><td>Kavram ya da kuram ortaya koyan metin</td></tr>
+<tr><td>vaka</td><td>Vaka yazısı (ör. Freud'un beş büyük vakası)</td></tr>
+<tr><td>teknik</td><td>Klinik teknik ve tedavi üzerine</td></tr>
+<tr><td>kültür ve toplum</td><td>Psikanalizin kültüre, dine, topluma, sanata uygulanması</td></tr>
+<tr><td>tarih</td><td>Hareketin tarihi ya da polemik</td></tr>
+<tr><td>başvuru</td><td>Sözlük, el kitabı, tanı kılavuzu, giriş kitabı</td></tr>
+<tr><td>araştırma</td><td>Gözlem ya da ampirik araştırma</td></tr>
+<tr><td>derleme</td><td>Toplu yazılar, kitap dizisi</td></tr>
+<tr><td>deneme/edebî</td><td>Deneme, anı, roman: yazarın psikanaliz dışı ya da geniş okura yönelik eserleri</td></tr>
+<tr><td>çeviri</td><td>Tarihsel önemi olan çeviri</td></tr>
+</table>
+
+<h2 id="kisiler">Kişi bilgileri: katkı ve cinsiyet</h2>
+<ul>
+<li><b>Katkısı.</b> Çekirdek ve atlasta en çok bağı olan kişilerde (<span id="nKatki">…</span>) kişinin psikanalize ne getirdiğini anlatan kısa bir “Katkısı” notu ve ilgili kavramlar vardır. Bunlar kişinin International Dictionary of Psychoanalysis (IDP) maddesinden ya da kaydın kendi kaynaklarından yazıldı; kaynakta geçmeyen kavram eklenmedi. Katkı notu bir değerlendirme değil, kaynağın özetidir.</li>
+<li><b>Cinsiyet.</b> Kadın analistlerin psikanaliz tarihindeki yerini izleyebilmek için eklendi (Kişi ağı listesinde “Kadın analistler” süzgeci). Kaynak sırası: kişinin Vikipedi maddesine bağlı Wikidata kaydı; psychoanalytikerinnen.de (kadın psikanalistler sözlüğü) ya da kişinin kayıtlı kaynağında kişiye ilişkin zamirler; Wikidata'da adı ve mesleği tek kayıtla eşleşenler. İkinci turda (0.8.2) kişinin İngilizce profil ya da anma sayfasındaki zamir (ör. Psike İstanbul, IARPP, üniversite sayfaları) ve ad, meslek ve doğum yılı birlikte eşleşen Wikidata kaydı da kullanıldı. Addan tahmin yapılmadı; kaynakta belirlenemeyen <span id="nCinsBos">…</span> kişide alan boştur. <span id="cinsDag"></span></li>
+</ul>
+
+<h2 id="orneklem">Örneklem denetimi</h2>
+<p><b>Yöntem (2026-12-04).</b> Atlastan sabit tohumla (20261204) 60 kayıt rastgele seçildi: 15 kişi, 20 bağ (analiz, hocalık, süpervizyon, aile, kopuş, üyelik, kuruculuk, işbirliği), 8 kurum, 8 olay, 5 metin, 4 “Katkısı” notu; beş döneme (1880–1918 … 2000–2026) yayıldı, 6'sı Türkiye kaydı. Her kayıttan denetlenebilir iddialar (tarih, yer, ilişki türü ve yılı, kurum, katkıdaki kavramlar) betikle çıkarıldı, kaydın kendi kayıtlı kaynakları indirildi ve her iddia o sayfayla karşılaştırıldı: doğru / kısmen (yıl farkı, kaynak çelişkisi) / yanlış / kaynakta yok / erişilemedi. Erişilemeyen kaynak ve kaynakta geçmeyen ayrıntı hata sayılmadı.</p>
+<p><b>Sonuç.</b> 59 değerlendirilebilir kayıtta yanlış iddia bulunmadı: kayıt düzeyinde hata oranı %0 (%95 Wilson güven aralığı %0–6,1); 181 iddiada %0 (%0–2,1). “Kısmen” hükümleri de sayılırsa kayıt düzeyinde 3/59, %5,1 (%1,7–13,9); iddia düzeyinde 3/181, %1,7 (%0,6–4,8). Kısmen olanlar, kaynaklar arasında bilinen ve kayıt notunda zaten yazılı yıl farklarıdır (Ferenczi “Dil Karmaşası” 1932 sunum / 1933 yayın; Rickman'ın Freud analizi 1919/1920; Pichon-Rivière–Aberastury boşanması 1956/1965). 1 kayıt (Burghölzli) kaynağı açılamadığı için değerlendirilemedi; 3 iddianın yılı kaynakta geçmiyordu.</p>
+<p><b>Bulunan ve düzeltilenler.</b> IPA'nın kendi “Past Congresses” sayfası 2001–2015 arasındaki kongrelerde başkan ve tema sütunlarını bir satır kaydırıyor; atlastaki beş kongre bu yüzden yanlışlıkla “tartışmalı” işaretlenmişti. Atlastaki başkanlar doğru çıktı, işaretler kaldırıldı. Pichon-Rivière–Aberastury bağına 1956 yılının kaynağı (IDP) eklendi. Merkez başlangıç yılı Dalga 6 kişilerinde (71 kişi) “ilk belgelenen yıl”dır, taşınma yılı değildir.</p>
+<p><b>Sınırlar.</b> Denetimi atlası kuran model yaptı ve kayıtlar kendi kaynaklarıyla karşılaştırıldı; bu, kaynağın kendisinin yanlış olup olmadığını ölçmez ve bağımsız bir denetim sayılmaz. Örneklem küçüktür (60 kayıt); üst güven sınırı, hata oranının kayıt düzeyinde %6'ya kadar çıkabileceğini gösterir. Ayrıntı ve betikler: <code>verification/orneklem/rapor.md</code>.</p>
+
+<h2>Bilinen sınırlar</h2>
+<ul>
+<li><b>Seçim yanlılığı.</b> 2000 sonrası bölüm seçili kişi ve kurumlardan oluşur; “Yıllar” grafiğindeki 2000 sonrası yükseliş bu seçimin sonucudur, gerçek bir artış değildir.</li>
+<li><b>Eksik bilgi.</b> <span id="eksikDogum">Bir kısım kişinin</span> doğum yılı bilinmiyor; bir kısım kişi henüz hiçbir bağla bağlanmamış (kaynakların ilişki vermediği adlar). Bağlantı yoksa “ilişki yok” demek değildir.</li>
+<li><b>Coğrafi kapsam.</b> Atlas, psikanalizin ana merkezlerine (Viyana, Berlin, Budapeşte, Londra, Paris, New York, Buenos Aires) ve bilinçli bir tercihle Türkiye'ye ağırlık verir. İtalya, Japonya, Rusya, İskandinavya, İsrail, Kanada, Avustralya ve Hindistan gibi ülkelerin psikanaliz tarihi yalnızca bu merkezlerle bağı olan kişiler üzerinden, sınırlı biçimde yer alır; örneğin Edoardo Weiss, Cesare Musatti, Heisaku Kosawa, Moshe Wulff, Ivan Ermakov ve Théodore Flournoy atlasta yoktur. Haritada boş görünen bölge, orada psikanaliz olmadığı anlamına gelmez.</li>
+<li><b>Atlas dışı kalanlar.</b> Üye ya da aday ad envanterleri kişi olarak alınmadı; kaynağı bulunamayan ya da yalnızca çevresel biçimde geçen adlar (askıdaki bağlantılar) alınmadı.</li>
+<li><b>Henüz yapılmayanlar.</b> Alan uzmanı okuması (özellikle Türkiye bölümü, yaşayan kişiler ve ekol atamaları) yapılmadı. Aşağıdaki örneklem denetimi bağımsız değildir.</li>
+<li><b>Ekol ve “etkin” yıllar.</b> Ekol ataması ve ekol akış grafiği yorum içerir; grafikte bir kişi, ilk bağından ölümüne (ölüm yılı yoksa doğumdan 85 yıl sonrasına) kadar etkin sayılır. Bu bir tahmindir.</li>
+<li><b>İkinci kaynak.</b> Çekirdek kişilerin, büyük derneklerin ve ana olayların çoğunda IDP/Gale/psychoanalytikerinnen.de dışında ikinci bir ikincil kaynak (çoğunlukla Vikipedi) de kontrol edilmiştir; ancak Vikipedi çoğu zaman aynı kaynaklara dayandığı için bu tam bir bağımsızlık sayılmaz. Birincil kaynakla sayfa düzeyinde doğrulama çekirdek için de yapılmamıştır.</li>
+<li>Arayüz yalnızca Türkçedir.</li>
+</ul>
+
+<h2>Yaşayan kişiler</h2>
+<p>Yaşayan kişiler için yalnızca yayımlanmış mesleki bilgi (görev, kurum üyeliği, yayın, kuruculuk) yer alır; sağlık, aile, siyasi görüş ya da özel yaşam bilgisi alınmaz. Bir kişi kaydının değiştirilmesini ya da kaldırılmasını isterse, kayıt gerekçe aranmadan gözden geçirilir (aşağıdaki iletişim kanalı).</p>
+
+<h2>Sürüm ve değişiklik günlüğü</h2>
+<ul>
+<li><b>0.8.2-onizleme (2026-12-04).</b> İçerik derinliği: “Katkısı” notu 57 kişiden 147 kişiye genişletildi (IDP maddelerinden); cinsiyeti kaynakla belirlenen 22 kişi eklendi (boş 43→21); bağsız kişi 13→7 (Kakar, Leader, Akhtar, Shevrin, Varvin, Cassorla bağlandı; iki yeni kurum: Londra'da CFAR, Philadelphia Psikanaliz Merkezi). Kararlar: Widlöcher, Eizirik ve Hanly'nin IPA bağları başkanlık dönemlerine göre düzeltildi (2001–2005, 2005–2009, 2009–2013); Şadan–Weigert eğitim analizi tek uzman kaynağa dayandığı için “orta” güvene indirildi; Türkiye'de psikanaliz eğitiminin 2004 başlangıcı Psike kaydında anıldı, kurumların IPA statü yılları değişmedi.</li>
+<li><b>0.8.1-onizleme (2026-12-04).</b> Örneklem denetimi (60 kayıt; yukarıda): yanlış iddia bulunmadı; IPA kongre sayfasındaki satır kaymasından doğan beş yanlış “tartışmalı” işareti kaldırıldı, bir bağa kaynak eklendi.</li>
+<li>0.8.0-onizleme (2026-12-04). Eksiklerin tamamlanması: 58 yeni kişi, köprü kuşağı (1970–2000), klasik metinler (Freud'un beş vakası, “Bilinçdışı”, Winnicott, 1990'lar), 1965–2000 olayları; yalnız Vikipedi'ye dayanan kayıtların ikinci kaynakla doğrulanması (156 kayıt); kaynak sayısı ve türü göstergesi; metin ve olay türleri; süpervizyon ve aile bağ türleri; çekirdek kişilerde “Katkısı” notu; cinsiyet alanı; arayüzde sekme grupları (Kişi · Zaman · Mekân), “Ülke şeritleri” ve “Kronoloji” adları, yerel yazı tipleri.</li>
+<li>0.7.0-onizleme (2026-12-01). Taslak kayıtların kapatılması (78 → 1), Dalga 6 kaynak sayfalarının yeniden açılması (yanlış kişiye giden iki bağlantı kaldırıldı), Murray hocalık bağlarının yerine Brunswick Square Kliniği eğitim bağları, güven etiketlerinin tekilleştirilmesi, bu sayfa.</li>
+<li>0.6.0-taslak (2026-11): 1880–2026 kapsamı, 320 kişi; kayıtların çoğu henüz taslak ve tek kaynaklıydı.</li>
+</ul>
+
+<h2>Atıf</h2>
+<div class="kutu" id="atif">Psikanaliz Tarihi Atlası, sürüm 0.7.0-onizleme (2026-12-01).</div>
+
+<h2>Düzeltme ve kaldırma bildirimi</h2>
+<p>Hatalı bir tarih, yanlış bir ilişki ya da kaldırılmasını istediğiniz bir kayıt için: <a href="mailto:duygubgun@gmail.com"><b>duygubgun@gmail.com</b></a>. Bildirimde kaydın adını ve (varsa) doğru kaynağı yazmanız işi hızlandırır.</p>
+
+<h2>Lisans</h2>
+<p>Veri (<code>data/</code>): <a href="https://creativecommons.org/licenses/by/4.0/deed.tr">CC BY 4.0</a>. Kod (<code>site/</code>, <code>scripts/</code>): MIT. Kaynak olarak kullanılan sayfaların kendi hakları ve lisansları saklıdır; atlas olguları kaynağıyla birlikte özetler; özet metinleri kaynaklardan yeniden yazılmıştır.</p>
+</main>
+<script>
+fetch('../data/atlas.json').then(r => r.json()).then(d => {
+  const m = d.meta, T = ['kisiler', 'kurumlar', 'metinler', 'olaylar', 'baglantilar'], AD = {kisiler:'Kişi', kurumlar:'Kurum', metinler:'Metin', olaylar:'Olay', baglantilar:'Bağlantı'};
+  document.getElementById('surum').textContent = `Sürüm ${m.surum} · son güncelleme ${m.sonGuncelleme || '—'} · kapsam ${m.kapsam}`;
+  let h = '<table><tr><th>Kayıt türü</th><th class="n">Toplam</th><th class="n">Doğrulandı</th><th class="n">Taslak</th><th class="n">güven: yüksek</th><th class="n">orta</th><th class="n">tartışmalı</th></tr>';
+  T.forEach(t => { const a = d[t], c = f => a.filter(f).length; h += `<tr><td>${AD[t]}</td><td class="n">${a.length}</td><td class="n">${c(x => x.durum === 'dogrulandi')}</td><td class="n">${c(x => x.durum === 'taslak')}</td><td class="n">${c(x => x.guven === 'yuksek')}</td><td class="n">${c(x => x.guven === 'orta')}</td><td class="n">${c(x => x.guven === 'tartismali')}</td></tr>`; });
+  document.getElementById('dagilim').innerHTML = h + '</table>';
+  const ks = ['1', '2', '3+'], yv = x => (x.kaynakTurleri || []).length === 1 && x.kaynakTurleri[0] === 'vikipedi';
+  let g = '<table><tr><th>Kayıt türü</th><th class="n">1 kaynak</th><th class="n">2 kaynak</th><th class="n">3+ kaynak</th><th class="n">yalnız Vikipedi</th><th class="n">uzman/akademik/birincil kaynaklı</th></tr>';
+  let yvT = 0;
+  T.forEach(t => { const a = d[t], c = f => a.filter(f).length, n = x => x.kaynakSayisi || 0; yvT += c(yv);
+    g += `<tr><td>${AD[t]}</td><td class="n">${c(x => n(x) === 1)}</td><td class="n">${c(x => n(x) === 2)}</td><td class="n">${c(x => n(x) >= 3)}</td><td class="n">${c(yv)}</td><td class="n">${c(x => (x.kaynakTurleri || []).some(k => ['birincil', 'kitap', 'akademik', 'ansiklopedi'].includes(k)))}</td></tr>`; });
+  document.getElementById('kaynakDag').innerHTML = g + '</table>';
+  const top = T.reduce((a, t) => a + d[t].length, 0); document.getElementById('yalnizVik').textContent = `${yvT} / ${top} kayıt`;
+  const yok = d.kisiler.filter(k => !k.dogum).length; document.getElementById('eksikDogum').textContent = `${yok} kişinin`;
+  if (m.atif) document.getElementById('atif').textContent = m.atif;
+  const nk = d.kisiler.filter(k => k.katki).length; document.getElementById('nKatki').textContent = `${nk} kişi`;
+  const kad = d.kisiler.filter(k => k.cinsiyet === 'kadin').length, erk = d.kisiler.filter(k => k.cinsiyet === 'erkek').length;
+  document.getElementById('nCinsBos').textContent = d.kisiler.length - kad - erk;
+  const ilk = {}; d.baglantilar.forEach(b => { const y = parseInt(b.baslangic); if (y) [b.kaynak, b.hedef].forEach(i => { if (!ilk[i] || y < ilk[i]) ilk[i] = y; }); });
+  const D2 = [[1880, 1919], [1920, 1944], [1945, 1969], [1970, 1999], [2000, 2026]].map(([a, b]) => { const L = d.kisiler.filter(k => ilk[k.id] >= a && ilk[k.id] <= b && k.cinsiyet); return `${a}–${b}: %${L.length ? Math.round(100 * L.filter(k => k.cinsiyet === 'kadin').length / L.length) : 0}`; });
+  document.getElementById('cinsDag').textContent = `Atlasta ${kad} kadın, ${erk} erkek kişi var. Atlasa ilk bağıyla girdiği döneme göre kadınların payı: ${D2.join(' · ')}.`;
+
+});
+</script>
+</body>
+</html>

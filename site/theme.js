@@ -48,3 +48,22 @@
     zaman = setTimeout(() => { const k = anahtar(); if (k !== son && window.goatcounter && window.goatcounter.count) { son = k; window.goatcounter.count({path: k}); } }, 2000);
   };
 })();
+
+// Sekme başlığı görünüme ve kişiye göre (ör. 'Melanie Klein · Psikanaliz Tarihi Atlası'); adres değiştikçe güncellenir.
+(() => {
+  const EN = typeof LANG !== 'undefined' && LANG === 'en';
+  const SITE = EN ? 'Atlas of the History of Psychoanalysis' : 'Psikanaliz Tarihi Atlası';
+  const VB = {net: 'vNet', tl: 'vTl', ego: 'vEgo', daire: 'vDaire', yil: 'vYil', goc: 'vGoc', soy: 'vSoy'};
+  const yaz = () => {
+    const q = new URLSearchParams(location.search), v = q.get('v') || 'home', k = q.get('k');
+    let ad = '';
+    try { const r = k && typeof D !== 'undefined' && D && (D.kisiler.find(x => x.id === k) || D.kurumlar.find(x => x.id === k)); if (r) ad = r.ad; } catch (e) {}
+    const b = VB[v] && document.getElementById(VB[v]), vad = b ? b.textContent.trim() : '';
+    const t = ad ? ad + ' · ' + SITE : (vad && v !== 'home' ? vad + ' · ' + SITE : SITE);
+    if (document.title !== t) document.title = t;
+  };
+  const rs = history.replaceState.bind(history);
+  history.replaceState = function (...a) { const r = rs(...a); setTimeout(yaz, 0); return r; };
+  addEventListener('popstate', yaz);
+  let n = 0; const iv = setInterval(() => { if (typeof D !== 'undefined' && D || ++n > 100) { clearInterval(iv); yaz(); } }, 200);
+})();

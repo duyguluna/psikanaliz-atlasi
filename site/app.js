@@ -80,7 +80,7 @@ let BANDTOP = {}, BANDH = {}, BANDLIST = [], BANDCNT = {}, AXIS_SY = null, MOVES
 let DETAIL = 'az', LOD = -1; const DLIM = {az:2, orta:3, tum:4};   // Ayrıntı: kaç kademeye kadar kişi çizilsin; LOD: zum düzeyine göre sadeleşme (0 uzak, 1 orta, 2 yakın)
 let ERA = 0, EA = ERAS[0][1], EB = ERAS[0][2];   // açılışta yalnızca seçili dönem çizilir
 
-Promise.all([fetch('../data/atlas.json').then(r => r.json()), fetch('../data/ekol.json').then(r => r.json()).catch(() => ({}))]).then(([d, e]) => { EKOL = e; init(d); });
+Promise.all([fetch('../data/atlas.json').then(r => { if (!r.ok) throw new Error('atlas.json ' + r.status); return r.json(); }), fetch('../data/ekol.json').then(r => r.json()).catch(() => ({}))]).then(([d, e]) => { EKOL = e; init(d); if (window.atlasHazir) atlasHazir(); }).catch(err => { if (window.atlasHata) atlasHata(err); else throw err; });
 
 function firstYear(id) {
   const ys = D.baglantilar.filter(b => (b.kaynak===id || b.hedef===id) && b.tur !== 'aile').map(b => yr(b.baslangic)).filter(Boolean);

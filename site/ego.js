@@ -239,7 +239,7 @@
       return {city, n: arr.length, html: `<div class="eg-grp"><div class="gt">${esc(city)} <em>${arr.length} kişi</em></div><div class="eg-chips">${arr.slice(0, 12).map(chip).join('')}</div>${arr.length > 12 ? `<details class="eg-more"><summary>${arr.length - 12} kişi daha</summary><div class="eg-chips">${arr.slice(12).map(chip).join('')}</div></details>` : ''}</div>`};
     }).sort((x, y) => y.n - x.n);
     if (!sec.length) return '';
-    return `<div class="eg-sec"><h3>Çağdaşlar <span>aynı şehirde en az 3 yıl kesişen kişiler · merkez şehir kayıtlarına göre, tanıştıkları anlamına gelmez</span></h3>${sec.map(x => x.html).join('')}</div>`;
+    return `<div class="eg-sec"><h2>Çağdaşlar <span>aynı şehirde en az 3 yıl kesişen kişiler · merkez şehir kayıtlarına göre, tanıştıkları anlamına gelmez</span></h2>${sec.map(x => x.html).join('')}</div>`;
   }
 
 
@@ -264,7 +264,7 @@
     if (!up.length && !down.length) return '';
     const chip = (e, side) => `<div class="eg-chip" style="--c:${ekolColor(e.o.id)}" onclick="egoGo('${esc(e.o.id)}')" title="${esc(e.via.join(', '))} üzerinden"><b>${esc(e.o.ad)}</b><small>${esc(side === 'L' ? '' : '')}${esc(e.via.slice(0, 2).join(', ') + (e.via.length > 2 ? ' +' + (e.via.length - 2) : ''))} üzerinden</small></div>`;
     const grp = (T, arr, side) => !arr.length ? '' : `<div class="eg-grp"><div class="gt">${T} <em>${arr.length}</em></div><div class="eg-chips">${arr.slice(0, 12).map(e => chip(e, side)).join('')}</div>${arr.length > 12 ? `<details class="eg-more"><summary>${arr.length - 12} kişi daha</summary><div class="eg-chips">${arr.slice(12).map(e => chip(e, side)).join('')}</div></details>` : ''}</div>`;
-    return `<div class="eg-sec"><h3>İki kuşak <span>hocanın hocası / öğrencinin öğrencisi · analist, hoca ve hekim bağlarından türetilir</span></h3>${grp('İki kuşak önce', up, 'L')}${grp('İki kuşak sonra', down, 'R')}</div>`;
+    return `<div class="eg-sec"><h2>İki kuşak <span>hocanın hocası / öğrencinin öğrencisi · analist, hoca ve hekim bağlarından türetilir</span></h2>${grp('İki kuşak önce', up, 'L')}${grp('İki kuşak sonra', down, 'R')}</div>`;
   }
 
   // ---- Ekol sayfası: üyeler, doğum yılı dağılımı, diğer ekollerle bağlar, kurumlar (hepsi kayıtlardan türetilir) ----
@@ -294,11 +294,11 @@
     const top = [...mem].sort((a, b) => deg(b) - deg(a) || a.ad.localeCompare(b.ad, 'tr')).slice(0, 8);
     const byBirth = [...mem].sort((a, b) => (yOf(a.dogum) || 9999) - (yOf(b.dogum) || 9999));
     let h = `<div class="wrap"><div class="eg-nav"><button onclick="egoGoBack()" title="Kişi sayfasına dön">‹</button><span><b>Ekol</b></span></div><div class="eg-head"><div class="eg-acts"><button class="eg-act" onclick="egoCopy(this)">🔗 Bağlantıyı kopyala</button></div><h1>${esc(name)}</h1><div class="life">${mem.length} kişi${births.length ? ' · doğum yılları ' + Math.min(...births) + '–' + Math.max(...births) : ''} · kendi içinde ${inner} bağ</div><p class="eg-note">Ekol ataması bu atlasa özgü bir gruplamadır (kurum üyeliği ve bağlantılardan türetildi; her kişi tek ekole bağlı). Kişilerin kendi okul tanımlarıyla birebir örtüşmeyebilir.</p></div>`;
-    h += `<div class="eg-sec"><h3>Doğum yılı dağılımı <span>onar yıllık</span></h3><div class="eg-bars">${bars}</div></div>`;
-    h += `<div class="eg-sec"><h3>En bağlantılı üyeler</h3><div class="eg-chips">${top.map(chip).join('')}</div></div>`;
-    if (extRows) h += `<div class="eg-sec"><h3>Öteki ekollerle bağlar <span>soy (analiz, hocalık, tedavi), kopuş, etki, işbirliği · tıkla, o ekole git</span></h3>${extRows}</div>`;
-    if (orgRows) h += `<div class="eg-sec"><h3>Kurumlar <span>üyelik ya da kuruculuk bağı olan en çok 12 kurum</span></h3>${orgRows}</div>`;
-    h += `<div class="eg-sec"><h3>Tüm üyeler <span>doğum yılına göre</span></h3><div class="eg-chips">${byBirth.map(chip).join('')}</div></div></div>`;
+    h += `<div class="eg-sec"><h2>Doğum yılı dağılımı <span>onar yıllık</span></h2><div class="eg-bars">${bars}</div></div>`;
+    h += `<div class="eg-sec"><h2>En bağlantılı üyeler</h2><div class="eg-chips">${top.map(chip).join('')}</div></div>`;
+    if (extRows) h += `<div class="eg-sec"><h2>Öteki ekollerle bağlar <span>soy (analiz, hocalık, tedavi), kopuş, etki, işbirliği · tıkla, o ekole git</span></h2>${extRows}</div>`;
+    if (orgRows) h += `<div class="eg-sec"><h2>Kurumlar <span>üyelik ya da kuruculuk bağı olan en çok 12 kurum</span></h2>${orgRows}</div>`;
+    h += `<div class="eg-sec"><h2>Tüm üyeler <span>doğum yılına göre</span></h2><div class="eg-chips">${byBirth.map(chip).join('')}</div></div></div>`;
     return h;
   }
   let lastKisi = null;
@@ -325,16 +325,16 @@
     h += srcTags(k);
     if (k.ayrilis) h += `<span class="tag">IPA çizgisinden ayrılış: ${esc(k.ayrilis)}</span>`;
     h += '</div>';
-    if (!isOrg) h += `<div class="eg-sec"><h3>Hoca – öğrenci çevresi <span>soldan sağa: kimden geldi → kime aktardı · ada tıkla, merkeze gelsin</span></h3>${svgOf(cur)}</div>`;
+    if (!isOrg) h += `<div class="eg-sec"><h2>Hoca – öğrenci çevresi <span>soldan sağa: kimden geldi → kime aktardı · ada tıkla, merkeze gelsin</span></h2>${svgOf(cur)}</div>`;
     if (!isOrg) h += twoGen(cur);
     h += lifeStrip(cur);
     const sb = sideBonds(cur);
-    if (sb) h += `<div class="eg-sec"><h3>${isOrg ? 'Kurucular ve üyeler' : 'Diğer bağlar'}</h3>${sb}</div>`;
+    if (sb) h += `<div class="eg-sec"><h2>${isOrg ? 'Kurucular ve üyeler' : 'Diğer bağlar'}</h2>${sb}</div>`;
     else if (isOrg) h += '<div class="eg-sec"><div class="eg-empty">Bu kurum için kayıtlı üye ya da kurucu bağı yok.</div></div>';
     h += contemporaries(cur);
-    if (works.length) h += '<div class="eg-sec"><h3>Metinler</h3>' + works.map(m => `<div class="eg-row"><span>${esc(L(m, 'baslik'))}${m.tur && MTUR[m.tur] ? ` <small class="eg-mt">${esc(MTUR[m.tur])}</small>` : ''}</span><span>${esc(m.yil)}</span></div>`).join('') + '</div>';
-    if (evs.length) h += '<div class="eg-sec"><h3>Olaylar</h3>' + evs.map(o => `<div class="eg-row"><span>${esc(L(o, 'ad'))}</span><span>${esc(String(o.tarih).slice(0, 4))}</span></div>`).join('') + '</div>';
-    h += `<div class="eg-sec"><h3>Kaynaklar</h3><div class="eg-src">${(k.kaynaklar || []).map(s => esc(kunye(s))).join('<br>')}${k.webKaynaklar ? ((k.kaynaklar && k.kaynaklar.length) ? '<br>' : '') + k.webKaynaklar.map(w => `<a href="${esc(w.url)}" target="_blank" rel="noopener noreferrer">${esc(w.ad)}</a>`).join('<br>') : ''}</div></div></div>`;
+    if (works.length) h += '<div class="eg-sec"><h2>Metinler</h2>' + works.map(m => `<div class="eg-row"><span>${esc(L(m, 'baslik'))}${m.tur && MTUR[m.tur] ? ` <small class="eg-mt">${esc(MTUR[m.tur])}</small>` : ''}</span><span>${esc(m.yil)}</span></div>`).join('') + '</div>';
+    if (evs.length) h += '<div class="eg-sec"><h2>Olaylar</h2>' + evs.map(o => `<div class="eg-row"><span>${esc(L(o, 'ad'))}</span><span>${esc(String(o.tarih).slice(0, 4))}</span></div>`).join('') + '</div>';
+    h += `<div class="eg-sec"><h2>Kaynaklar</h2><div class="eg-src">${(k.kaynaklar || []).map(s => esc(kunye(s))).join('<br>')}${k.webKaynaklar ? ((k.kaynaklar && k.kaynaklar.length) ? '<br>' : '') + k.webKaynaklar.map(w => `<a href="${esc(w.url)}" target="_blank" rel="noopener noreferrer">${esc(w.ad)}</a>`).join('<br>') : ''}</div></div></div>`;
     document.getElementById('egoMain').innerHTML = h;
   }
 
@@ -380,7 +380,7 @@
   const personChip = id => { const o = byId[id]; return `<div class="eg-chip pn" style="--c:${o._t === 'kurum' ? '#999' : ekolColor(id)}" onclick="egoGo('${esc(id)}')"><b>${esc(o.ad)}</b><small>${esc(span(o))}</small></div>`; };
   function pathHtml(r, title) {
     const rk = t => ['kurucu', 'uyelik'].includes(t) ? 'kurum' : t;
-    let h = `<div class="eg-sec"><h3>${title} <span>${r.steps.length} adım</span></h3><div class="eg-path">${personChip(r.steps[0].from)}`;
+    let h = `<div class="eg-sec"><h2>${title} <span>${r.steps.length} adım</span></h2><div class="eg-path">${personChip(r.steps[0].from)}`;
     r.steps.forEach(st => {
       const c = (REL[rk(st.b.tur)] || {}).renk || '#999', yr = st.b.baslangic ? range(st.b.baslangic, st.b.bitis) : '';
       h += `<div class="pc" style="--c:${c}" title="${esc(st.b.not || '')}"><span class="lb">${esc(stepLabel(st))}</span><span class="ln"></span><small>${esc(yr)}${st.b.guven === 'tartismali' ? ' · tartışmalı' : ''}</small></div>${personChip(st.to)}`;

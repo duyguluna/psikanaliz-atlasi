@@ -247,11 +247,11 @@
     root = document.createElement('div'); root.id = 'goc';
     root.innerHTML = `<div class="gc-top"><div class="gc-reg">${Object.entries(REG).map(([k, v]) => `<button data-r="${k}">${v.ad}</button>`).join('')}</div>
       <label class="gc-tr"><input type="checkbox" id="gcTr"> Eski yayları soluk bırak</label>
-      <div class="gc-sp">Hız <select id="gcSpd"><option value="2">yavaş</option><option value="4" selected>orta</option><option value="9">hızlı</option></select></div></div>
+      <div class="gc-sp">Hız <select id="gcSpd" aria-label="Oynatma hızı"><option value="2">yavaş</option><option value="4" selected>orta</option><option value="9">hızlı</option></select></div></div>
       <div class="gc-main"><div id="gcMap"><svg id="gcSvg" role="img" aria-label="Göç haritası"><g id="gcLand"></g><g id="gcArcs"></g><g id="gcCity"></g><g id="gcHeads"></g></svg></div>
       <aside id="gcSide"></aside></div>
       <div class="gc-ctl"><button id="gcPlay" title="Oynat / durdur (boşluk)">▶</button><div id="gcYear" class="gc-yr">1933</div>
-      <div class="gc-sl"><input type="range" id="gcSl" min="${Y_MIN}" max="${Y_MAX}" value="1933" step="1">${spark()}</div></div>
+      <div class="gc-sl"><input type="range" id="gcSl" aria-label="Yıl" min="${Y_MIN}" max="${Y_MAX}" value="1933" step="1">${spark()}</div></div>
       <div class="gc-foot">Yaylar, bir kişinin atlastaki ardışık iki merkezi arasındaki yer değiştirmedir; renk kişinin ekolüdür (renksiz gri: ekolü atanmamış). Kesikli daire: yalnız ülkesi bilinen kişiler. Kıyı çizgileri günümüzün sınırlarıdır.</div>`;
     document.body.appendChild(root);
     svg = root.querySelector('#gcSvg'); gLand = svg.querySelector('#gcLand'); gArcs = svg.querySelector('#gcArcs'); gCity = svg.querySelector('#gcCity'); gHeads = svg.querySelector('#gcHeads');

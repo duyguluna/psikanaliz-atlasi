@@ -81,6 +81,7 @@
 /* ciddi ton: başlıklarda serif */
 :root { --serif:Newsreader, 'Iowan Old Style', Georgia, 'Times New Roman', serif; }
 .hm-copy h1 { font-family:var(--serif); font-weight:500; letter-spacing:-.025em; font-size:clamp(44px,5.2vw,72px); line-height:1.02; }
+@media (max-width:480px) { html[lang="en"] .hm-copy h1 { font-size:34px; } }
 .hm-h h2 { font-family:var(--serif); font-weight:500; letter-spacing:-.015em; font-size:clamp(26px,2.5vw,34px); }
 .md-tip b { font-family:var(--serif); font-size:16px; font-weight:600; }
 .hm-route .ttl b { font-family:var(--serif); font-size:20px; font-weight:600; }

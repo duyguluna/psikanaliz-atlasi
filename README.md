@@ -3,6 +3,7 @@
 Freud'dan bugüne psikanaliz tarihini kişiler, kurumlar, metinler, olaylar ve aralarındaki bağlantılarla gösteren kaynaklı, etkileşimli bir atlas.
 
 - Site: https://duyguluna.github.io/psikanaliz-atlasi/
+- DOI: [10.5281/zenodo.24842813](https://doi.org/10.5281/zenodo.24842813) · atıf: Gun, Duygu. Psikanaliz Tarihi Atlası. Zenodo.
 - Veri: `data/atlas.json`, CSV dışa aktarım `data/export/` (veri sözlüğü: `data/export/veri-sozlugu.md`)
 - Yöntem, kaynak politikası ve sınırlar: `site/yontem.html`
 - Lisans: veri CC BY 4.0, kod MIT (`LICENSE.md`)

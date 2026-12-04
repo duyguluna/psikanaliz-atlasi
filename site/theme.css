@@ -2,9 +2,9 @@
    İlkeler: sıcak kırık beyaz zemin (çok hafif pastel ışık), yüzeyler düz beyaz + ince çizgi + çok hafif gölge (bulanıklık/parıltı yok),
    tek yumuşak vurgu rengi, sakin ve kısa hareketler (yaylanma yok). */
 :root {
-  --bg:#f6f6f7; --ink:#1b1e25; --muted:#8a8d97; --faint:rgba(20,24,32,.09); --card:#ffffff; --soft:rgba(20,24,32,.05);
+  --bg:#f6f6f7; --ink:#1b1e25; --muted:#62656f; --faint:rgba(20,24,32,.09); --card:#ffffff; --soft:rgba(20,24,32,.05);
   --text2:#343843; --text3:#5d616c; --line2:rgba(20,24,32,.06); --line3:rgba(20,24,32,.17); --tagbg:rgba(20,24,32,.05);
-  --accent:#b8775a; --rim:#ffffff;
+  --accent:#94583c; --rim:#ffffff;
   --ui:#4a5470; --ui-soft:rgba(20,24,32,.07); --ui-ink:#1b1e25; --grad:#1b1e25;
   --glass:#ffffff; --glass2:#ffffff; --glass-edge:rgba(20,24,32,.08);
   --ring:0 0 0 1px rgba(20,24,32,.08);

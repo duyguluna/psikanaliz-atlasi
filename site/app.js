@@ -642,7 +642,7 @@ function srcTags(k) {
   if (t.length === 1 && t[0] === 'vikipedi') h += '<span class="tag warn" title="Bu kaydı Vikipedi dışı bir kaynakla doğrulayamadık">Yalnız Vikipedi</span>';
   if (k.guven === 'tartismali') {
     // Neden tartışmalı: notta 'Çelişki'/'Karar'/'tartışmalı' geçen ilk cümle; yoksa genel açıklama
-    const cs = String(k.not || '').split(/(?<=[.!?])\s+/).find(c => /çeliş|tartışmalı|Karar \(|kaynaklarda/i.test(c));
+    const cs = (String(k.not || '').match(/[^.!?]+(?:[.!?]+|$)/g) || []).map(c => c.trim()).find(c => /çeliş|tartışmalı|Karar \(|kaynaklarda/i.test(c));
     const why = cs ? (cs.length > 260 ? cs.slice(0, 257) + '…' : cs) : 'Kaynaklar bu kaydın bir ayrıntısında (tarih, yer ya da ilişki türü) ayrışıyor.';
     h += `<a class="tag warn" href="yontem.html#guven" title="${_e('Neden tartışmalı: ' + why)}">Tartışmalı ⓘ</a>`;
   }

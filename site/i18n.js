@@ -92,7 +92,7 @@ if (LANG === 'en') {
 function enVeri(D) {
   if (LANG !== 'en') return;
   const sw = (r, f) => { if (r[f + '_en']) { r[f + '_tr'] = r[f]; r[f] = r[f + '_en']; } };
-  D.kisiler.forEach(k => { ['ozet', 'katki', 'not', 'dogumYeri', 'olumYeri', 'roller', 'kavramlar'].forEach(f => sw(k, f)); });
+  D.kisiler.forEach(k => { ['ad', 'ozet', 'katki', 'not', 'dogumYeri', 'olumYeri', 'roller', 'kavramlar'].forEach(f => sw(k, f)); });
   D.kurumlar.forEach(k => ['ad', 'ozet', 'not'].forEach(f => sw(k, f)));
   D.olaylar.forEach(k => ['ad', 'ozet', 'not'].forEach(f => sw(k, f)));
   D.metinler.forEach(k => ['baslik', 'ozet', 'not'].forEach(f => sw(k, f)));

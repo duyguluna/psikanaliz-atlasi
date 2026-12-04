@@ -151,7 +151,7 @@
       <section class="hm-hero">
         <div class="hm-copy">
           <div class="hm-kicker">Etkileşimli tarih atlası · 1880–2026</div>
-          <h1>Psikanaliz<br>Tarihi Atlası</h1>
+          <h1>${LANG === 'en' ? 'Atlas of the<br>History of Psychoanalysis' : 'Psikanaliz<br>Tarihi Atlası'}</h1>
           <p class="hm-lead">Psikanalizin kişilerini, kurumlarını ve aralarındaki hocalık, analiz, işbirliği ve kopuş bağlarını zaman ve mekân içinde inceleyin.</p>
           <div class="hm-search"><input id="hmQ" type="search" aria-label="Kişi ya da kurum ara" placeholder="Bir kişi ya da kurum ara…" autocomplete="off" spellcheck="false"><div id="hmRes"></div></div>
           <div class="hm-start"><span>Bir isimle başlayın</span><div>${START.filter(([id]) => byId[id]).map(([id, ad]) => `<button data-id="${id}">${esc(ad)}</button>`).join('')}<button data-rnd="1" class="rnd">↻ Rastgele</button></div></div>
@@ -189,7 +189,7 @@
         </div>
       </section>
 
-      <footer class="hm-foot"><span>Psikanaliz Tarihi Atlası</span><a data-v="tl">Kronoloji</a><a data-v="yil">Yıllar</a><a data-v="net">Ülke şeritleri</a><a data-v="ego">Kişi ağı</a><a data-v="goc">Göç</a><a data-v="soy">Soy ağacı</a><a href="yontem.html">Yöntem ve sınırlar</a></footer>
+      <footer class="hm-foot"><span>Psikanaliz Tarihi Atlası</span><a href="#" lang="${LANG === 'en' ? 'tr' : 'en'}" onclick="langToggle();return false">${LANG === 'en' ? 'Türkçe' : 'English'}</a><a data-v="tl">Kronoloji</a><a data-v="yil">Yıllar</a><a data-v="net">Ülke şeritleri</a><a data-v="ego">Kişi ağı</a><a data-v="goc">Göç</a><a data-v="soy">Soy ağacı</a><a href="yontem.html">Yöntem ve sınırlar</a></footer>
     </div>`;
     document.body.appendChild(root);
 

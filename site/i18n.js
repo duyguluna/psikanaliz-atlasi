@@ -1,5 +1,18 @@
 // İngilizce yüzey: ?lang=en. Türkçe varsayılan. Arayüz metinleri burada; veri metinleri için *_en alanları (yoksa Türkçe gösterilir).
-const LANG = new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'tr';
+const LANG = (() => { const q = new URLSearchParams(location.search).get('lang'); let l = q || ''; try { if (q) localStorage.setItem('atlasLang', q); else l = localStorage.getItem('atlasLang') || ''; } catch (e) {} return l === 'en' ? 'en' : 'tr'; })();
+// İngilizce kipte adres değişimlerinde lang=en korunur (görünümler history ile ?v=… yazar)
+if (LANG === 'en') ['pushState', 'replaceState'].forEach(f => { const o = history[f].bind(history); history[f] = (st, t, u) => { if (typeof u === 'string' && !/[?&]lang=/.test(u)) { const [p, h] = u.split('#'); u = p + (p.includes('?') ? '&' : '?') + 'lang=en' + (h !== undefined ? '#' + h : ''); } return o(st, t, u); }; });
+function langToggle() {
+  const u = new URL(location.href); u.searchParams.set('lang', LANG === 'en' ? 'tr' : 'en');
+  try { localStorage.setItem('atlasLang', LANG === 'en' ? 'tr' : 'en'); } catch (e) {}
+  location.href = u.pathname.replace(/yontem(\.en)?\.html$/, LANG === 'en' ? 'yontem.html' : 'yontem.en.html') + u.search + u.hash;
+}
+document.addEventListener('DOMContentLoaded', () => {
+  const nav = document.querySelector('.toplinks'); if (!nav) return;
+  const a = document.createElement('a'); a.href = '#'; a.className = 'langsw'; a.lang = LANG === 'en' ? 'tr' : 'en';
+  a.textContent = LANG === 'en' ? 'Türkçe' : 'English'; a.title = LANG === 'en' ? 'Türkçe sürüm' : 'English version';
+  a.onclick = e => { e.preventDefault(); langToggle(); }; nav.appendChild(a);
+});
 const EN = {
   // arayüz
   'Psikanaliz Tarihi Atlası':'Atlas of the History of Psychoanalysis', 'Ağ':'Network', 'Zaman çizelgesi':'Timeline',
@@ -25,18 +38,39 @@ const EN = {
   'Rusya':'Russia', 'ABD':'USA', 'Uluslararası':'International', 'Diğer':'Other', 'Viyana':'Vienna', 'Zürih':'Zurich', 'Cenevre':'Geneva',
   'Münih':'Munich', 'Budapeşte':'Budapest', 'Londra':'London', 'Moskova':'Moscow', 'Lahey':'The Hague', 'Prag':'Prague', 'Roma':'Rome',
 };
-const T = s => (LANG === 'en' && EN[s]) || s;
+const T = s => (LANG === 'en' && (EN[s] || trStr(s))) || s;
 const L = (o, f) => (LANG === 'en' && o && o[f + '_en']) || (o && o[f]) || '';
 
-// Statik HTML ve app.js'in DOM'a yazdığı metinler: metin düğümlerini çevir (tam eşleşme ya da "etiket · ..." / "etiket: ..." öneki).
+// Statik HTML ve görünümlerin DOM'a yazdığı metinler. Sıra: (1) tam eşleşme EN, (2) sayılar '#' yapılınca ENP
+// (sayılar sırayla geri konur), (3) RX düzenli ifade kuralları, (4) "etiket · ..." / "etiket: ..." öneki.
+// Metinler data/en/ui.json'dan gelir (EN/ENP/RX); i18n.js yüklenince eşzamanlı okunur.
+let ENP = {}, RX = [];
+if (LANG === 'en') try {
+  const x = new XMLHttpRequest(); x.open('GET', '../data/en/ui.json', false); x.send();
+  if (x.status === 200) { const u = JSON.parse(x.responseText); Object.assign(EN, u.EN || {}); ENP = u.ENP || {}; RX = (u.RX || []).map(([a, b]) => [new RegExp(a), b]); }
+} catch (e) {}
+function trStr(s) {
+  if (EN[s]) return EN[s];
+  const nums = s.match(/\d+/g);
+  if (nums) { const k = s.replace(/\d+/g, '#'); if (ENP[k]) { let i = 0; return ENP[k].replace(/#/g, () => nums[i++] ?? '#'); } }
+  for (const [re, to] of RX) if (re.test(s)) return s.replace(re, (...m) => to.replace(/\$(\d)/g, (_, i) => { const v = m[+i] || ''; return EN[v] || trStr2(v); }));
+  const m = s.match(/^(.+?)( · |: | → )(.*)$/);
+  if (m && (EN[m[1]] || EN[m[3]])) return (EN[m[1]] || m[1]) + m[2] + (EN[m[3]] || trStr2(m[3]));
+  return null;
+}
+function trStr2(v) { return (v && v.length < 200 && trStr(v)) || v; }
 function trNode(n) {
   const raw = n.nodeValue, s = raw.trim();
-  if (!s) return;
-  if (EN[s]) { n.nodeValue = raw.replace(s, EN[s]); return; }
-  const m = s.match(/^(.+?)( · |: | → )(.*)$/);
-  if (m && EN[m[1]]) n.nodeValue = raw.replace(m[1], EN[m[1]]);
+  if (!s || s.length > 400) return;
+  const t = trStr(s); if (t && t !== s) n.nodeValue = raw.replace(s, t);
+}
+const ATT = ['title', 'placeholder', 'aria-label', 'alt'];
+function trAttr(el) {
+  if (el.tagName === 'A' && /^yontem\.html/.test(el.getAttribute('href') || '')) el.setAttribute('href', el.getAttribute('href').replace('yontem.html', 'yontem.en.html'));
+  for (const a of ATT) { const v = el.getAttribute && el.getAttribute(a); if (v) { const t = trStr(v.trim()); if (t && t !== v) el.setAttribute(a, t); } }
 }
 function trTree(root) {
+  if (root.nodeType === 1) { trAttr(root); root.querySelectorAll('[title],[placeholder],[aria-label],[alt],a[href^="yontem"]').forEach(trAttr); }
   const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT); let n;
   while ((n = w.nextNode())) trNode(n);
 }
@@ -44,13 +78,26 @@ if (LANG === 'en') {
   document.documentElement.lang = 'en';
   document.addEventListener('DOMContentLoaded', () => {
     document.title = EN[document.title] || document.title;
-    const help = document.getElementById('helpMap');
-    if (help) help.innerHTML = `<h5>Map</h5>
-      <p><b>Each horizontal line is a person.</b> It starts in the year the person enters the history of psychoanalysis (their first recorded relation or event in the atlas) and ends at death, marked by a short vertical tick.</p>
-      <p><b>Time runs left to right.</b> Before 1900 is compressed, since few people appear then.</p>
-      <p><b>Grey bands are countries.</b> A person sits in the band of the country where they mainly worked at that time; when they emigrate, the line moves to the new band. The era buttons (1880–1914, 1914–1933, 1933–1945, 1945–1970, 1970–2000, All) zoom the map to that range.</p>
-      <p><b>Vertical coloured links are relations.</b> They join two people's lines in the year the relation began.</p>`;
+    document.querySelectorAll('a[href^="yontem.html"]').forEach(a => a.setAttribute('href', a.getAttribute('href').replace('yontem.html', 'yontem.en.html')));
     trTree(document.body);
-    new MutationObserver(ms => ms.forEach(m => m.addedNodes.forEach(x => x.nodeType === 3 ? trNode(x) : x.nodeType === 1 && trTree(x)))).observe(document.body, {childList: true, subtree: true});
+    new MutationObserver(ms => ms.forEach(m => {
+      if (m.type === 'characterData') trNode(m.target);
+      else if (m.type === 'attributes') trAttr(m.target);
+      else m.addedNodes.forEach(x => x.nodeType === 3 ? trNode(x) : x.nodeType === 1 && trTree(x));
+    })).observe(document.body, {childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ATT.concat('href')});
   });
+}
+
+// Veri: İngilizce kipte görünen metin alanlarını *_en karşılıklarıyla değiştir (anahtar alanlar — id, sehir, tur — değişmez; şehir adları ekranda EN sözlüğüyle çevrilir).
+function enVeri(D) {
+  if (LANG !== 'en') return;
+  const sw = (r, f) => { if (r[f + '_en']) { r[f + '_tr'] = r[f]; r[f] = r[f + '_en']; } };
+  D.kisiler.forEach(k => { ['ozet', 'katki', 'not', 'dogumYeri', 'olumYeri', 'roller', 'kavramlar'].forEach(f => sw(k, f)); });
+  D.kurumlar.forEach(k => ['ad', 'ozet', 'not'].forEach(f => sw(k, f)));
+  D.olaylar.forEach(k => ['ad', 'ozet', 'not'].forEach(f => sw(k, f)));
+  D.metinler.forEach(k => ['baslik', 'ozet', 'not'].forEach(f => sw(k, f)));
+  D.baglantilar.forEach(k => sw(k, 'not'));
+  ['kisiler', 'kurumlar', 'olaylar', 'metinler', 'baglantilar'].forEach(t => D[t].forEach(r => (r.webKaynaklar || []).forEach(w => sw(w, 'ad'))));
+  (D.kaynakca || []).forEach(k => sw(k, 'kunye'));
+  if (D.meta) ['kapsam', 'atif', 'baslik'].forEach(f => sw(D.meta, f));
 }

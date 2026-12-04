@@ -310,6 +310,7 @@ const STYLE = [
 
 function init(data) {
   D = data;
+  if (typeof enVeri === 'function') enVeri(D);   // ?lang=en: *_en alanları görünen alanların yerine geçer (i18n.js)
   D.baglantilar.forEach(b => { DEG[b.kaynak] = (DEG[b.kaynak]||0) + 1; DEG[b.hedef] = (DEG[b.hedef]||0) + 1; });
   { const s = document.getElementById('sub'), v = String(D.meta.surum || ''); s.textContent = (v.includes('onizleme') ? 'önizleme ' : 'sürüm ') + v.replace(/-onizleme$/, ''); s.title = `Sürüm ${v} · ${D.meta.kapsam || ''} · değişiklik günlüğü`; }
   D.kisiler.forEach(k => byId[k.id] = {...k, _t:'kisi'});
@@ -642,7 +643,7 @@ function srcTags(k) {
   if (t.length === 1 && t[0] === 'vikipedi') h += '<span class="tag warn" title="Bu kaydı Vikipedi dışı bir kaynakla doğrulayamadık">Yalnız Vikipedi</span>';
   if (k.guven === 'tartismali') {
     // Neden tartışmalı: notta 'Çelişki'/'Karar'/'tartışmalı' geçen ilk cümle; yoksa genel açıklama
-    const cs = (String(k.not || '').match(/[^.!?]+(?:[.!?]+|$)/g) || []).map(c => c.trim()).find(c => /çeliş|tartışmalı|Karar \(|kaynaklarda/i.test(c));
+    const cs = (String(k.not || '').match(/[^.!?]+(?:[.!?]+|$)/g) || []).map(c => c.trim()).find(c => /çeliş|tartışmalı|Karar \(|kaynaklarda|conflict|disputed|Editorial decision|some sources|sources (?:give|differ)/i.test(c));
     const why = cs ? (cs.length > 260 ? cs.slice(0, 257) + '…' : cs) : 'Kaynaklar bu kaydın bir ayrıntısında (tarih, yer ya da ilişki türü) ayrışıyor.';
     h += `<a class="tag warn" href="yontem.html#guven" title="${_e('Neden tartışmalı: ' + why)}">Tartışmalı ⓘ</a>`;
   }

@@ -1,10 +1,29 @@
 {
   "title": "Psikanaliz Tarihi Atlası",
   "upload_type": "dataset",
-  "description": "<p>Psikanaliz tarihini 1880'den 2026'ya kişiler, kurumlar, metinler, olaylar ve aralarındaki bağlantılarla gösteren kaynaklı, etkileşimli bir veri atlası. Her kayıt ikincil kaynaklara bağlıdır; güven düzeyi, tartışmalı bilgiler ve kapsam sınırları açıkça işaretlenmiştir. Depo; etkileşimli siteyi, JSON veri dosyasını, CSV dışa aktarımlarını ve veri sözlüğünü içerir.</p><p>Site: https://duyguluna.github.io/psikanaliz-atlasi/</p>",
-  "creators": [{"name": "Gun, Duygu"}],
+  "description": "<p>Psikanaliz tarihini 1880'den 2026'ya kişiler, kurumlar, metinler, olaylar ve aralarındaki bağlantılarla gösteren kaynaklı, etkileşimli bir veri atlası. Her kayıt ikincil kaynaklara bağlıdır; güven düzeyi, tartışmalı bilgiler ve kapsam sınırları açıkça işaretlenmiştir. Depo; etkileşimli siteyi, JSON veri dosyasını, CSV dışa aktarımlarını ve veri sözlüğünü içerir.</p><p>Site: https://duyguluna.github.io/psikanaliz-atlasi/</p><p>English: A sourced, interactive data atlas of the history of psychoanalysis from 1880 to 2026, covering people, institutions, texts, events and the relations between them. Since version 0.8.5 the full atlas is also available in English (site: ?lang=en; English CSV export in data/export/en/). Version 0.8.7 revises the English summaries of the 150 most connected people for style; no new information was added and the Turkish data are unchanged.</p>",
+  "creators": [
+    {
+      "name": "Gun, Duygu"
+    }
+  ],
   "license": "cc-by-4.0",
   "language": "tur",
-  "keywords": ["psikanaliz", "psikanaliz tarihi", "psychoanalysis", "history of psychoanalysis", "prosopografi", "ağ verisi", "Türkiye"],
-  "related_identifiers": [{"identifier": "https://duyguluna.github.io/psikanaliz-atlasi/", "relation": "isDocumentedBy", "resource_type": "other"}]
+  "keywords": [
+    "psikanaliz",
+    "psikanaliz tarihi",
+    "psychoanalysis",
+    "history of psychoanalysis",
+    "prosopografi",
+    "ağ verisi",
+    "Türkiye"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://duyguluna.github.io/psikanaliz-atlasi/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ],
+  "version": "0.8.7-onizleme"
 }

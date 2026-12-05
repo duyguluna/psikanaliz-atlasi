@@ -1,6 +1,6 @@
 # Data dictionary — Atlas of the History of Psychoanalysis (English CSV set)
 
-Version 0.8.9-preview. These files are an English rendering of `data/atlas.json` (UTF-8 with BOM for Excel). Ids are identical to the Turkish files in `data/export/`, so the two sets can be joined. List fields are separated by ` ; `. Licence: CC BY 4.0. Meaning and limits: `site/yontem.en.html`.
+Version 0.9.0-preview. These files are an English rendering of `data/atlas.json` (UTF-8 with BOM for Excel). Ids are identical to the Turkish files in `data/export/`, so the two sets can be joined. List fields are separated by ` ; `. Licence: CC BY 4.0. Meaning and limits: `site/yontem.en.html`.
 
 ## Common fields
 | field | meaning |
@@ -15,7 +15,7 @@ Version 0.8.9-preview. These files are an English rendering of `data/atlas.json`
 | dates | `YYYY`, `YYYY-MM` or `YYYY-MM-DD`; `~` = approximate |
 
 ## people.csv
-`name`, `birth`, `death`, `birth_place`, `death_place`, `roles`, `summary`, `contribution` and `concepts` (from the IDP or the record's sources; `contribution_source`), `centres` (city and start–end years; the start is usually the first documented year in the atlas, not necessarily the year of moving), `gender` and `gender_source`. Living people: only published professional information; no birth dates beyond the year.
+`name`, `birth`, `death`, `birth_place`, `death_place`, `roles`, `summary`, `contribution` and `concepts` (from the IDP or the record's sources; `contribution_source`), `centres` (city and start–end years; the start is usually the first documented year in the atlas, not necessarily the year of moving), `gender` and `gender_source`, `wikidata`, `viaf`, `gnd` (external identifiers: Wikidata item, VIAF and GND authority records; matched by Wikipedia link or by name plus birth/death year, ambiguous cases decided by the editor). Living people: only published professional information; no birth dates beyond the year.
 
 ## institutions.csv
 `name`, `type` (society, institute, journal, clinic, group, school, nursery, publisher), `city`, `founded`, `closed`.

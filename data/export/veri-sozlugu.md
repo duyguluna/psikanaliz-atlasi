@@ -15,7 +15,7 @@ Ana dosya `data/atlas.json` (tüm tablolar, iç içe alanlarla, Türkçe + bazı
 | tarihler | `YYYY`, `YYYY-MM` veya `YYYY-MM-DD`; `~` yaklaşık |
 
 ## kisiler
-`ad`, `dogum`, `olum`, `dogumYeri`, `olumYeri`, `roller` (serbest metin etiketler), `merkezler` (şehir + başlangıç/bitiş yılı; başlangıç çoğunlukla "atlastaki ilk belgelenmiş yıl"dır, taşınma yılı olmayabilir).
+`ad`, `dogum`, `olum`, `dogumYeri`, `olumYeri`, `roller` (serbest metin etiketler), `merkezler` (şehir + başlangıç/bitiş yılı; başlangıç çoğunlukla "atlastaki ilk belgelenmiş yıl"dır, taşınma yılı olmayabilir). `wikidata`, `viaf`, `gnd`: dış kimlikler (Wikidata öğesi, VIAF ve GND otorite kaydı; kaynaktaki Vikipedi maddesiyle ya da ad + doğum/ölüm yılıyla eşleştirildi, belirsizlerde editör kararı).
 
 ## kurumlar
 `ad`, `tur` (dernek, enstitu, dergi, klinik, grup, okul, kres, yayinevi), `sehir`, `kurulus`, `kapanis`.

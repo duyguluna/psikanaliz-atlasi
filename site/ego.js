@@ -334,7 +334,7 @@
     h += contemporaries(cur);
     if (works.length) h += '<div class="eg-sec"><h2>Metinler</h2>' + works.map(m => `<div class="eg-row"><span>${esc(L(m, 'baslik'))}${m.tur && MTUR[m.tur] ? ` <small class="eg-mt">${esc(MTUR[m.tur])}</small>` : ''}</span><span>${esc(m.yil)}</span></div>`).join('') + '</div>';
     if (evs.length) h += '<div class="eg-sec"><h2>Olaylar</h2>' + evs.map(o => `<div class="eg-row"><span>${esc(L(o, 'ad'))}</span><span>${esc(String(o.tarih).slice(0, 4))}</span></div>`).join('') + '</div>';
-    h += `<div class="eg-sec"><h2>Kaynaklar</h2><div class="eg-src">${(k.kaynaklar || []).map(s => esc(kunye(s))).join('<br>')}${k.webKaynaklar ? ((k.kaynaklar && k.kaynaklar.length) ? '<br>' : '') + k.webKaynaklar.map(w => `<a href="${esc(w.url)}" target="_blank" rel="noopener noreferrer">${esc(w.ad)}</a>`).join('<br>') : ''}</div></div></div>`;
+    h += `<div class="eg-sec"><h2>Kaynaklar</h2><div class="eg-src">${(k.kaynaklar || []).map(s => esc(kunye(s))).join('<br>')}${k.webKaynaklar ? ((k.kaynaklar && k.kaynaklar.length) ? '<br>' : '') + k.webKaynaklar.map(w => `<a href="${esc(w.url)}" target="_blank" rel="noopener noreferrer">${esc(w.ad)}</a>`).join('<br>') : ''}</div>${egoIds(k)}</div></div>`;
     document.getElementById('egoMain').innerHTML = h;
   }
 
@@ -412,6 +412,12 @@
   function paintTabs() {
     const k = document.getElementById('egoTabK'), y = document.getElementById('egoTabY'); if (!k) return;
     k.classList.toggle('on', mode === 'kisi'); y.classList.toggle('on', mode === 'yol');
+  }
+  // Dış kimlikler (Aşama 42): Wikidata, VIAF, GND
+  function egoIds(k) {
+    const L = [['wikidata', 'Wikidata', 'https://www.wikidata.org/wiki/'], ['viaf', 'VIAF', 'https://viaf.org/viaf/'], ['gnd', 'GND', 'https://d-nb.info/gnd/']]
+      .filter(x => k[x[0]]).map(x => `${x[1]} <a href="${x[2]}${esc(k[x[0]])}" target="_blank" rel="noopener noreferrer">${esc(k[x[0]])}</a>`);
+    return L.length ? `<div class="eg-src eg-ids">${LANG === 'en' ? 'Identifiers' : 'Kimlikler'}: ${L.join(' · ')}</div>` : '';
   }
   window.egoCopy = btn => {
     const done = () => { const t = btn.textContent; btn.textContent = '✓ Kopyalandı'; setTimeout(() => btn.textContent = t, 1600); };

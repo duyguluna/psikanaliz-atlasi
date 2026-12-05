@@ -655,8 +655,12 @@ function katkiHTML(k, kisa) {
   if (!k || !k.katki) return '';
   const src = /^https?:/.test(k.katkiKaynak || '') ? `<a href="${_e(k.katkiKaynak)}" target="_blank" rel="noopener noreferrer">${/encyclopedia\.com/.test(k.katkiKaynak) ? 'IDP' : 'kaynak'}</a>` : 'kaydın kaynakları';
   const kv = (k.kavramlar || []).map(c => `<span class="kv">${_e(c)}</span>`).join('');
-  return `<div class="katki"><div class="kt-h">Katkısı</div><div class="kt-t">${_e(k.katki)}</div>${kv ? `<div class="kt-kv">${kv}</div>` : ''}${kisa ? '' : `<div class="kt-s">Kaynak: ${src}</div>`}</div>`;
+  const alt = kisa ? '' : KT_ALT.map(([a, b]) => L(k, 'katki_' + a) ? `<div class="kt-b"><div class="kt-bh">${T(b)}</div><div class="kt-t">${ktLink(L(k, 'katki_' + a))}</div></div>` : '').join('');
+  return `<div class="katki${alt ? ' genis' : ''}"><div class="kt-h">${T('Katkısı')}</div><div class="kt-t">${_e(L(k, 'katki'))}</div>${kv ? `<div class="kt-kv">${kv}</div>` : ''}${alt}${kisa ? '' : `<div class="kt-s">${T('Kaynak:')} ${src}</div>`}</div>`;
 }
+// Genişletilmiş katkı (asama39): metindeki {id|Ad} → atlas içi bağlantı (kişi ağında egoGo, yoksa kişi ağı adresi)
+const KT_ALT = [['fikir', 'Ana fikirleri'], ['klinik', 'Klinik ve teknik katkısı'], ['tartisma', 'Tartışmalar ve ayrılıklar'], ['etki', 'Etkisi']];
+const ktLink = t => _e(t).replace(/\{([^|{}]+)\|([^{}]+)\}/g, (m, id, ad) => `<a class="kt-a" href="?v=ego&k=${encodeURIComponent(id)}${LANG === 'en' ? '&lang=en' : ''}" onclick="if(window.egoGo&&document.getElementById('ego')&&document.getElementById('ego').offsetParent){egoGo('${id.replace(/[^\w-]/g, '')}');return false}">${ad}</a>`);
 const kunye = id => (D.kaynakca.find(s=>s.id===id)||{kunye:id}).kunye;
 const range = (a,b) => (a||'?') + (b && String(b) !== String(a) ? '–'+b : '');
 

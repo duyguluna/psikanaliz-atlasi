@@ -147,6 +147,14 @@
     const eras = [[1880, 1914, '1880–1914'], [1914, 1933, '1914–1933'], [1933, 1945, '1933–1945'], [1945, 1970, '1945–1970'], [1970, 2001, '1970–2000'], [2001, 2027, '2000–2026']];
     const eraN = eras.map(([a, b]) => D.kisiler.filter(k => DV.first[k.id] != null && DV.first[k.id] >= a && DV.first[k.id] < b).length);
     const labels = []; ST.bands.slice().sort((a, b) => b.th - a.th).forEach(b => { if (b.th < 15) return; const fx = b.bi / NY * 100, fy = (b.top[b.bi][1] + b.bot[b.bi][1]) / 2 / ST.H * 100; if (labels.every(l => Math.abs(l.fx - fx) > 15 || Math.abs(l.fy - fy) > 11)) labels.push({fx: Math.min(Math.max(fx, 9), 91), fy, n: b.n}); });
+    // Psikanalizin kadınları: yalnız atlas kayıtlarından (cinsiyet: Wikidata ya da kaynaktaki zamir; addan tahmin yok)
+    const KW = D.kisiler.filter(k => k.cinsiyet === 'kadin'), kBil = D.kisiler.filter(k => k.cinsiyet).length;
+    const kDec = []; for (let d = 1850; d <= 1950; d += 10) { const g = D.kisiler.filter(k => k.cinsiyet && Math.floor((yr(k.dogum) || 0) / 10) * 10 === d); kDec.push([d, g.filter(k => k.cinsiyet === 'kadin').length, g.length]); }
+    const kMax = Math.max(...kDec.map(x => x[2]), 1);
+    const kAkt = D.baglantilar.filter(b => ['analiz', 'hocalik', 'supervizyon'].includes(b.tur)), kAktW = kAkt.filter(b => (byId[b.kaynak] || {}).cinsiyet === 'kadin').length;
+    const kKur = {}; D.baglantilar.forEach(b => { if (b.tur === 'kurucu' && (byId[b.kaynak] || {}).cinsiyet === 'kadin' && byId[b.hedef]) { const r = kKur[b.hedef] ||= {id: b.hedef, y: yr(b.baslangic) || yr(byId[b.hedef].kurulus) || 9999, w: []}; r.w.push(b.kaynak); } });
+    const kKurL = Object.values(kKur).sort((a, b) => a.y - b.y).slice(0, 9);
+    const kTop = KW.slice().sort((a, b) => (DEG[b.id] || 0) - (DEG[a.id] || 0)).slice(0, 14);
     root.innerHTML = `<div class="hm-wrap">
       <section class="hm-hero">
         <div class="hm-copy">
@@ -179,6 +187,17 @@
       </section>
 
       <section class="hm-sec">
+        <div class="hm-h rv"><span>Psikanalizin kadınları</span><h2>Atlasta ${KW.length} kadın</h2><p>Cinsiyeti kaynaktan belirlenebilen ${kBil} kişi içindeki payları: <b>%${Math.round(KW.length / kBil * 100)}</b>. Analiz, hocalık ve süpervizyon bağları: toplam ${kAkt.length}, aktaran tarafın kadın olduğu: ${kAktW}. Sayılar atlasın seçimini yansıtır, alanın gerçek dağılımını değil.</p></div>
+        <div class="hm-kd rv">
+          <div class="kd-ch"><div class="kd-t">Doğum onyılına göre kadınlar ve erkekler</div><div class="kd-bars">${kDec.map(([d, w, n]) => `<div title="${d}: ${w} / ${n}"><u style="height:${(n / kMax * 100).toFixed(1)}%"><i style="height:${n ? (w / n * 100).toFixed(1) : 0}%"></i></u><span>${d % 50 ? '' : d}</span></div>`).join('')}</div><div class="kd-lg"><span><i class="w"></i>kadın</span><span><i></i>erkek</span></div></div>
+          <div class="kd-kur"><div class="kd-t">Kurucusu olduğu ilk kurumlar</div>${kKurL.map(r => `<div class="kd-r"><b>${r.y < 9999 ? r.y : ''}</b><span>${esc(byId[r.id].ad)}<em>${r.w.map(i => `<a data-k="${esc(i)}" href="?v=ego&k=${esc(i)}">${esc(byId[i].ad)}</a>`).join(', ')}</em></span></div>`).join('')}</div>
+        </div>
+        <div class="kd-top rv"><div class="kd-t">Atlasta en çok bağı olan kadınlar</div><div>${kTop.map(k => `<a data-k="${esc(k.id)}" href="?v=ego&k=${esc(k.id)}"><i style="background:${eCol(EKOL[k.id])}"></i>${esc(k.ad)}<em>${life(k)}</em></a>`).join('')}</div>
+        <button type="button" class="kd-all">Tüm kadınları kişi ağında listele <i>→</i></button></div>
+        <p class="hm-note rv">Cinsiyet, kişinin Vikipedi maddesine bağlı Wikidata kaydından ya da kaynaktaki zamirlerden alınır; addan tahmin yapılmaz. ${D.kisiler.length - kBil} kişinin cinsiyeti boş. Grafik, doğum yılı kayıtlı kişileri gösterir.</p>
+      </section>
+
+      <section class="hm-sec">
         <div class="hm-h rv"><span>Veri ve kaynaklar</span><h2>Neye dayanıyor</h2></div>
         <div class="hm-era rv"><div class="bar">${eraN.map((n, i) => `<u style="flex:${Math.max(n, 1)}"><i style="opacity:${.25 + i * .15}"></i></u>`).join('')}</div><div class="lb">${eras.map(([, , l], i) => `<span style="flex:${Math.max(eraN[i], 1)}"><b>${eraN[i]}</b> ${l}</span>`).join('')}</div></div>
         <p class="hm-note rv">Çubuk, kişilerin atlasta ilk kayıt dönemine göre dağılımıdır. Sürüm ${esc(meta.surum || '')}. Kayıtların neredeyse tamamı en az bir ikincil kaynak sayfasında kontrol edilmiştir; bu, birincil kaynakla sayfa düzeyinde doğrulama değildir. Durum ve güven bilgisi her kaydın kartında görünür. <a href="yontem.html">Yöntem ve sınırlar</a></p>
@@ -196,6 +215,8 @@
     const go = v => window.view(v), open = id => { if (window.openDaire) window.openDaire(id); else go('daire'); };
     root.querySelectorAll('.hm-foot a[data-v], .hm-view[data-v]').forEach(a => a.onclick = () => go(a.dataset.v));
     root.querySelectorAll('.hm-cp').forEach(b => b.onclick = () => { const t0 = b.textContent; (navigator.clipboard ? navigator.clipboard.writeText(b.dataset.t) : Promise.reject()).then(() => { b.textContent = 'Kopyalandı ✓'; }, () => { b.textContent = 'Kopyalanamadı'; }).finally(() => setTimeout(() => { b.textContent = t0; }, 1800)); });
+    root.querySelectorAll('.hm-kd [data-k], .kd-top [data-k]').forEach(a => a.onclick = e => { e.preventDefault(); go('ego'); if (window.egoGo) window.egoGo(a.dataset.k); });
+    root.querySelector('.kd-all').onclick = () => { go('ego'); if (window.egoFilter) window.egoFilter('__kadin'); };
     root.querySelectorAll('.hm-route').forEach(b => b.onclick = () => { go('ego'); if (window.egoPathAB) window.egoPathAB(b.dataset.a, b.dataset.b); });
     root.querySelectorAll('.hm-start button').forEach(b => b.onclick = () => {
       if (b.dataset.rnd) { const pool = D.kisiler.filter(k => (DEG[k.id] || 0) >= 6); open(pool[Math.floor(Math.random() * pool.length)].id); } else open(b.dataset.id);

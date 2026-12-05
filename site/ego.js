@@ -419,6 +419,7 @@
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(u).then(done, () => { prompt('Bağlantı:', u); });
     else { const ta = document.createElement('textarea'); ta.value = u; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); done(); } catch (_) { prompt('Bağlantı:', u); } ta.remove(); }
   };
+  window.egoFilter = f => { ekolF = f; const s = document.getElementById('egoEkol'); if (s) s.value = f; renderList(); };   // ana sayfa 'Psikanalizin kadınları': ?v=ego&f=kadin
   window.egoPathAB = (a, b) => { mode = 'yol'; pA = a; pB = b; slot = 'A'; paintTabs(); renderPath(); renderList(); };   // ana sayfa rotaları: iki ucu birden ayarla
   window.egoPath = id => { mode = 'yol'; if (id && id !== pA) { pA = id; if (pB === id) pB = null; } slot = pB ? 'A' : 'B'; paintTabs(); renderPath(); renderList(); };
 
@@ -473,6 +474,7 @@
       window.view('ego');
       const yy = (Q0.get('yol') || '').split(',');   // ?v=ego&yol=freud,lacan
       if (byId[yy[0]] && byId[yy[1]]) { pA = yy[0]; pB = yy[1]; window.egoPath(yy[0]); }
+      if (Q0.get('f') === 'kadin') window.egoFilter('__kadin');
     }
   }
   const t = setInterval(() => { if (typeof D !== 'undefined' && D && typeof byId !== 'undefined' && Object.keys(byId).length) { clearInterval(t); setup(); } }, 60);

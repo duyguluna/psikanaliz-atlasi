@@ -319,7 +319,7 @@
     const crumbs = hist.slice(Math.max(0, hpos - 3), hpos + 1).map((h, i, a) => i === a.length - 1 ? `<b>${esc(byId[h].ad)}</b>` : `<a onclick="egoStep(${i - a.length + 1})">${esc(byId[h].ad)}</a>`).join(' › ');
     const works = D.metinler.filter(m => m.yazarlar.includes(cur)), evs = D.olaylar.filter(o => o.katilimcilar.includes(cur));
     let h = `<div class="wrap"><div class="eg-nav"><button onclick="egoStep(-1)" ${hpos > 0 ? '' : 'disabled'} title="Geri">‹</button><button onclick="egoStep(1)" ${hpos < hist.length - 1 ? '' : 'disabled'} title="İleri">›</button><span>${crumbs}</span></div>`;
-    h += `<div class="eg-head"><div class="eg-acts"><button class="eg-act" onclick="egoCopy(this)" title="Bu sayfanın bağlantısını kopyala">🔗 Bağlantıyı kopyala</button><button class="eg-act" onclick="egoPath('${esc(cur)}')" title="Bu kişiden başka bir kişiye giden en kısa zinciri bul">⤳ Yol bul</button><button class="eg-act" onclick="window.openDaire&&openDaire('${esc(cur)}')" title="Bu kişiyi radyal ağda aç">◎ Radyal ağ</button>${isOrg ? '' : `<button class="eg-act" onclick="window.openSoy&&openSoy('${esc(cur)}')" title="Bu kişiyi soy ağacında aç">⑂ Soy ağacı</button><a class="eg-act" href="${LANG === 'en' ? '../en/k/' : '../k/'}${encodeURIComponent(cur)}.html" title="${LANG === 'en' ? 'Static page for this record, to cite and share' : 'Bu kaydın atıf ve paylaşım için durağan sayfası'}">${LANG === 'en' ? '¶ Permanent page' : '¶ Kalıcı sayfa'}</a>`}</div><h1>${esc(k.ad)}</h1><div class="life">${isOrg ? esc(k.sehir || '') + ' · ' + range(k.kurulus, k.kapanis) : `${esc(fmtTarih((k.dogum || '?').slice(0, 10)))} – ${esc(fmtTarih((k.olum || '').slice(0, 10)))}${k.dogumYeri ? ' · ' + esc(k.dogumYeri) : ''}${k.olumYeri ? ' → ' + esc(k.olumYeri) : ''}`}</div>`;
+    h += `<div class="eg-head"><div class="eg-acts"><button class="eg-act" onclick="egoCopy(this)" title="Bu sayfanın bağlantısını kopyala">🔗 Bağlantıyı kopyala</button><button class="eg-act" onclick="egoPath('${esc(cur)}')" title="Bu kişiden başka bir kişiye giden en kısa zinciri bul">⤳ Yol bul</button><button class="eg-act" onclick="window.openDaire&&openDaire('${esc(cur)}')" title="Bu kişiyi radyal ağda aç">◎ Radyal ağ</button>${isOrg ? '' : `<button class="eg-act" onclick="window.openSoy&&openSoy('${esc(cur)}')" title="Bu kişiyi soy ağacında aç">⑂ Soy ağacı</button><a class="eg-act" href="${LANG === 'en' ? '../en/k/' : '../k/'}${encodeURIComponent(cur)}.html" title="${LANG === 'en' ? 'Static page for this record, to cite and share' : 'Bu kaydın atıf ve paylaşım için durağan sayfası'}">${LANG === 'en' ? '¶ Permanent page' : '¶ Kalıcı sayfa'}</a>`}</div>${isOrg ? '' : egoPor(k)}<h1>${esc(k.ad)}</h1><div class="life">${isOrg ? esc(k.sehir || '') + ' · ' + range(k.kurulus, k.kapanis) : `${esc(fmtTarih((k.dogum || '?').slice(0, 10)))} – ${esc(fmtTarih((k.olum || '').slice(0, 10)))}${k.dogumYeri ? ' · ' + esc(k.dogumYeri) : ''}${k.olumYeri ? ' → ' + esc(k.olumYeri) : ''}`}</div>`;
     if (ekolOf(cur)) h += `<a class="ek" style="--c:${ekolColor(cur)}" onclick="egoEkolI(${ekolNames().indexOf(ekolOf(cur))})" title="Ekol sayfasını aç"><i></i>${esc(ekolOf(cur))} →</a>`;
     h += `<p>${esc(L(k, 'ozet'))}</p>` + (typeof katkiHTML === 'function' ? katkiHTML(k) : '');
     h += srcTags(k);
@@ -412,6 +412,13 @@
   function paintTabs() {
     const k = document.getElementById('egoTabK'), y = document.getElementById('egoTabY'); if (!k) return;
     k.classList.toggle('on', mode === 'kisi'); y.classList.toggle('on', mode === 'yol');
+  }
+  // Portre (Aşama 43): Commons, özgür lisans; künye altta, tam yazar title'da. Görsel yoksa baş harf rozeti.
+  function egoPor(k) {
+    const p = k.portre;
+    if (!p) { const b = (k.ad || '?').replace(/\(.*?\)/g, '').trim().split(/\s+/).filter(Boolean); return `<div class="eg-por eg-ini" aria-hidden="true">${esc(((b[0] || '?')[0] + (b.length > 1 ? b[b.length - 1][0] : '')).toUpperCase())}</div>`; }
+    const en = LANG === 'en', y = p.yazar || (en ? 'unknown author' : 'yazarı bilinmiyor');
+    return `<figure class="eg-por"><img src="${esc(p.dosya)}" width="${p.w}" height="${p.h}" alt="${esc(k.ad)}" loading="lazy"><figcaption title="${esc(y + ' · ' + p.lisans + ' · Wikimedia Commons')}"><a href="${esc(p.kaynak)}" target="_blank" rel="noopener noreferrer">${esc(y)}</a> · ${p.lisans_url ? `<a href="${esc(p.lisans_url)}" target="_blank" rel="noopener noreferrer">${esc(p.lisans)}</a>` : esc(p.lisans)}</figcaption></figure>`;
   }
   // Dış kimlikler (Aşama 42): Wikidata, VIAF, GND
   function egoIds(k) {

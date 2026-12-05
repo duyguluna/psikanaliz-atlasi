@@ -171,3 +171,13 @@
 
 /* Kişi ağı: Katkısı kutusu özetle aynı okuma genişliğinde */
 #ego .katki { max-width:760px; }
+/* Portre (Aşama 43): Commons görseli + künye; yoksa baş harf rozeti */
+.eg-head::after { content:""; display:block; clear:both; }
+.eg-por { float:left; width:92px; margin:4px 18px 8px 0; }
+.eg-por img { display:block; width:92px; height:118px; object-fit:cover; object-position:50% 22%; border-radius:6px; background:var(--soft); box-shadow:0 0 0 1px var(--line,#ddd); }
+.eg-por figcaption { font-size:10px; line-height:1.35; color:var(--muted); margin-top:4px; overflow:hidden; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; word-break:break-word; }
+.eg-por figcaption a { color:inherit; }
+.eg-ini { width:64px; height:64px; border-radius:50%; display:flex; align-items:center; justify-content:center; background:var(--soft); color:var(--text3); font:600 22px/1 Newsreader, Georgia, serif; letter-spacing:.02em; box-shadow:0 0 0 1px var(--line,#ddd); }
+@media (max-width:700px) { .eg-por { width:66px; margin-right:12px; } .eg-por img { width:66px; height:86px; } .eg-ini { width:48px; height:48px; font-size:17px; } }
+.eg-por ~ p { overflow:hidden; }   /* özet portrenin yanında düz sütun olarak akar */
+@media (max-width:1400px) { .eg-acts { position:static; flex-wrap:wrap; margin:0 0 12px; } }   /* uzun adlarla çakışmasın */

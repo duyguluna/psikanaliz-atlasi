@@ -69,7 +69,7 @@
 <p>Data: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; code: MIT. The pages and portraits used as sources keep their own rights and licences.</p>
 </main>
 <script>
-fetch('../data/atlas.json').then(r => r.json()).then(d => {
+fetch('../data/atlas.ozet.json').then(r => r.ok ? r : fetch('../data/atlas.json')).then(r => r.json()).then(d => {
   const m = d.meta;
   document.getElementById('sayilar').textContent = `This version (${m.surum.replace('onizleme', 'preview')}) contains ${d.kisiler.length} persons, ${d.kurumlar.length} institutions, ${d.metinler.length} texts, ${d.olaylar.length} events and ${d.baglantilar.length} connections.`;
   if (m.atif_en || m.atif) document.getElementById('atif').textContent = m.atif_en || m.atif;

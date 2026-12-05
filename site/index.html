@@ -22,7 +22,7 @@
 <script>try { document.documentElement.dataset.theme = (localStorage.getItem('atlasTheme') === 'dark' || new URLSearchParams(location.search).get('theme') === 'dark') ? 'dark' : 'light'; } catch (e) {}</script>
 <script src="guvenlik.js"></script>
 <link href="vendor/fonts/fonts.css" rel="stylesheet">
-<script src="vendor/cytoscape-3.30.2.min.js"></script>
+<!-- cytoscape: app.js netKur() harita ilk açıldığında yükler (inceleme C7) -->
 <style>
   :root {
     --bg:#fafafa; --ink:#111; --muted:#8a8a8a; --faint:#e6e6e6; --card:#fff;
@@ -200,7 +200,7 @@
 <link rel="stylesheet" href="home.css">
 </head>
 <body>
-<noscript><p style="padding:24px;font:16px sans-serif">Bu atlas etkileşimli bir sayfadır ve JavaScript gerektirir. Veri düz dosya olarak da indirilebilir: data/export/*.csv, data/atlas.json.</p></noscript>
+<noscript><p style="padding:24px;font:16px sans-serif">Bu atlas etkileşimli bir sayfadır ve JavaScript gerektirir. Veri düz dosya olarak da indirilebilir: data/export/*.csv, data/atlas.json.</p><p lang="en" style="padding:0 24px 24px;font:16px sans-serif">This atlas is an interactive page and requires JavaScript. The data can also be downloaded as plain files: data/export/*.csv, data/atlas.json. Static person pages: <a href="../k/">k/</a>.</p></noscript>
 <div class="top">
   <div class="brand">Psikanaliz Tarihi Atlası<a id="sub" href="yontem.html#gunluk" title="Sürüm ve değişiklik günlüğü"></a></div>
   <div class="seg"><button id="vNet" class="on" title="Ülkelere göre şeritlenmiş zaman haritası">Ülke şeritleri</button><button id="vTl" title="Olay, metin ve kuruluşların tarih sırasıyla listesi">Kronoloji</button></div>

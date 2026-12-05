@@ -130,6 +130,7 @@
 
 <h2 id="gunluk">Sürüm ve değişiklik günlüğü</h2>
 <ul>
+<li><b>0.9.3-onizleme (2026-12-05).</b> Hız ve okunurluk: site dile göre bölünmüş veri dosyası indirir (yarı boy; tam veri <code>atlas.json</code> olarak durur); Ülke şeritleri haritası ve Kronoloji yalnız açıldıklarında kurulur; yazı tipleri sayfayı bekletmez. Künyelerdeki okura bilgi vermeyen ‘s. yok’ ibaresi kaldırıldı. Telefonda Ülke şeritleri okunur büyüklükte açılır. İngilizce sürümde kaynak türü etiketleri ve tekil sayılar düzeltildi; ana sayfa alt bilgisindeki görünüm bağlantıları arama motorlarınca taranabilir.</li>
 <li><b>0.9.2-onizleme (2026-12-05).</b> Dört <a href="anlatilar.html">rehberli anlatı</a> eklendi: 1933–1945 sürgünü, Tartışmalı Görüşmeler, Lacan ve IPA, Türkiye’de psikanaliz. Metinler yalnız atlas kayıtlarına dayanır; her adım görünümü ilgili durumda açar ve altında dayandığı kayıtları gösterir. Kronoloji artık adresle belirli bir onyıldan açılabilir (<code>?v=tl&amp;y=1930</code>). <a href="hakkinda.html">Hakkında</a> sayfası eklendi; atlas hazırlanırken bir yapay zekâ ajanından destek alındığı belirtildi.</li>
 <li><b>0.9.1-onizleme (2026-12-05).</b> Kişi sayfalarına ve kalıcı sayfalara Wikimedia Commons portreleri eklendi (yukarıda “Portreler”); kişi sayfasında düğmeler başlığın üstüne alındı.</li>
 <li><b>0.9.0-onizleme (2026-12-05).</b> Yeni “Kavramlar” görünümü: kişilere bağlı 300 kavram etiketi (kavram, klinik, alan) ve 27 kavram ailesi; kişi kartındaki kavramlar tıklanır. Ana sayfaya “Psikanalizin kadınları” bölümü eklendi, Kişi ağında kadınlar süzgeci; denetimde 4 cinsiyet kaydı düzeltildi. Terim birliği: identification = özdeşim, projective identification = yansıtmalı özdeşim, splitting = bölme. Kişilere Wikidata, VIAF ve GND kimlikleri eklendi (yukarıda “Dış kimlikler”). Yeni sıcak renk teması.</li>
@@ -159,7 +160,7 @@
 </ul>
 
 <h2 id="atif-baslik">Atıf</h2>
-<div class="kutu" id="atif">Gun, Duygu. Psikanaliz Tarihi Atlası, sürüm 0.9.2-onizleme (2026-12-05). Zenodo. https://doi.org/10.5281/zenodo.24842813</div>
+<div class="kutu" id="atif">Gun, Duygu. Psikanaliz Tarihi Atlası, sürüm 0.9.3-onizleme (2026-12-05). Zenodo. https://doi.org/10.5281/zenodo.24842813</div>
 <p>DOI <a href="https://doi.org/10.5281/zenodo.24842813">10.5281/zenodo.24842813</a> her zaman en son sürüme gider; her sürümün kendi DOI’si ve arşivlenmiş kopyası <a href="https://zenodo.org/records/24842814">Zenodo’da</a> durur.</p>
 
 <h2>Düzeltme ve kaldırma bildirimi</h2>
@@ -169,7 +170,7 @@
 <p>Veri (<code>data/</code>): <a href="https://creativecommons.org/licenses/by/4.0/deed.tr">CC BY 4.0</a>. Kod (<code>site/</code>, <code>scripts/</code>): MIT. Kaynak olarak kullanılan sayfaların kendi hakları ve lisansları saklıdır; atlas olguları kaynağıyla birlikte özetler; özet metinleri kaynaklardan yeniden yazılmıştır.</p>
 </main>
 <script>
-fetch('../data/atlas.json').then(r => r.json()).then(d => {
+fetch('../data/atlas.ozet.json').then(r => r.ok ? r : fetch('../data/atlas.json')).then(r => r.json()).then(d => {
   const m = d.meta, T = ['kisiler', 'kurumlar', 'metinler', 'olaylar', 'baglantilar'], AD = {kisiler:'Kişi', kurumlar:'Kurum', metinler:'Metin', olaylar:'Olay', baglantilar:'Bağlantı'};
   document.getElementById('surum').textContent = `Sürüm ${m.surum} · son güncelleme ${m.sonGuncelleme || '—'} · kapsam ${m.kapsam}`;
   let h = '<table><tr><th>Kayıt türü</th><th class="n">Toplam</th><th class="n">Doğrulandı</th><th class="n">Taslak</th><th class="n">güven: yüksek</th><th class="n">orta</th><th class="n">tartışmalı</th></tr>';

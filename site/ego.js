@@ -478,7 +478,7 @@
       root.classList.toggle('on', ego);
       btn.classList.toggle('on', ego);
       if (ego) {
-        ['cy', 'chips', 'yearsBar', 'legend', 'searchBox', 'timeline', 'card', 'bandNav', 'zoomCtl'].forEach(id => document.getElementById(id).style.display = 'none');
+        ['cy', 'chips', 'yearsBar', 'legend', 'searchBox', 'timeline', 'card', 'bandNav', 'zoomCtl'].forEach(id => { const e = document.getElementById(id); if (e) e.style.display = 'none'; });
         document.getElementById('vNet').classList.remove('on'); document.getElementById('vTl').classList.remove('on');
         if (!cur) { go(byId[Q0.get('k')] ? Q0.get('k') : 'freud'); if (Q0.get('e')) showEkol(Q0.get('e')); }
       } else { document.getElementById('card').style.display = ''; _view(v); }

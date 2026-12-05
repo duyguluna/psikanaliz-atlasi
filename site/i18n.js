@@ -55,7 +55,7 @@ if (LANG === 'en') try {
 function trStr(s) {
   if (EN[s]) return EN[s];
   const nums = s.match(/\d+/g);
-  if (nums) { const k = s.replace(/\d+/g, '#'); if (ENP[k]) { let i = 0; return ENP[k].replace(/#/g, () => nums[i++] ?? '#'); } }
+  if (nums) { const k = s.replace(/\d+/g, '#'); if (ENP[k]) { let i = 0; return ENP[k].replace(/#/g, () => nums[i++] ?? '#').replace(/(^|[^\d.,])1 people\b/g, '$11 person'); } }   // tekil: '1 person'
   for (const [re, to] of RX) if (re.test(s)) return s.replace(re, (...m) => to.replace(/\$(\d)/g, (_, i) => { const v = m[+i] || ''; return EN[v] || trStr2(v); }));
   const m = s.match(/^(.+?)( · |: | → )(.*)$/);
   if (m && (EN[m[1]] || EN[m[3]])) return (EN[m[1]] || m[1]) + m[2] + (EN[m[3]] || trStr2(m[3]));

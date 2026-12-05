@@ -69,7 +69,7 @@
 <p>Veri <a href="https://creativecommons.org/licenses/by/4.0/deed.tr">CC BY 4.0</a>, kod MIT lisanslıdır. Kaynak olarak kullanılan sayfaların ve portrelerin kendi hakları ve lisansları saklıdır.</p>
 </main>
 <script>
-fetch('../data/atlas.json').then(r => r.json()).then(d => {
+fetch('../data/atlas.ozet.json').then(r => r.ok ? r : fetch('../data/atlas.json')).then(r => r.json()).then(d => {
   const m = d.meta;
   document.getElementById('sayilar').textContent = `Bu sürümde (${m.surum}) ${d.kisiler.length} kişi, ${d.kurumlar.length} kurum, ${d.metinler.length} metin, ${d.olaylar.length} olay ve ${d.baglantilar.length} bağlantı var.`;
   if (m.atif) document.getElementById('atif').textContent = m.atif;

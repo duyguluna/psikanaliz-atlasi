@@ -80,7 +80,8 @@ let BANDTOP = {}, BANDH = {}, BANDLIST = [], BANDCNT = {}, AXIS_SY = null, MOVES
 let DETAIL = 'az', LOD = -1; const DLIM = {az:2, orta:3, tum:4};   // Ayrıntı: kaç kademeye kadar kişi çizilsin; LOD: zum düzeyine göre sadeleşme (0 uzak, 1 orta, 2 yakın)
 let ERA = 0, EA = ERAS[0][1], EB = ERAS[0][2];   // açılışta yalnızca seçili dönem çizilir
 
-Promise.all([fetch('../data/atlas.json').then(r => { if (!r.ok) throw new Error('atlas.json ' + r.status); return r.json(); }), fetch('../data/ekol.json').then(r => r.json()).catch(() => ({}))]).then(([d, e]) => { EKOL = e; init(d); if (window.atlasHazir) atlasHazir(); }).catch(err => { if (window.atlasHata) atlasHata(err); else throw err; });
+// Yayında dile göre bölünmüş dosya okunur (scripts/dil_dosyalari.py; yarı boy); yerel önizlemede yoksa tam atlas.json
+Promise.all([fetch(`../data/atlas.${LANG}.json`).then(r => r.ok ? r : fetch('../data/atlas.json')).then(r => { if (!r.ok) throw new Error('atlas.json ' + r.status); return r.json(); }), fetch('../data/ekol.json').then(r => r.json()).catch(() => ({}))]).then(([d, e]) => { EKOL = e; init(d); if (window.atlasHazir) atlasHazir(); }).catch(err => { if (window.atlasHata) atlasHata(err); else throw err; });
 
 function firstYear(id) {
   const ys = D.baglantilar.filter(b => (b.kaynak===id || b.hedef===id) && b.tur !== 'aile').map(b => yr(b.baslangic)).filter(Boolean);
@@ -167,7 +168,7 @@ function buildElements() {
     bandTop[b] = top; BANDH[b] = h;
     els.push({data:{id:'band:'+b}, classes:'band' + (bi%2 ? ' alt' : '') + (op ? '' : ' shut')});
     [[XP(EA)-250, top], [XP(EB)+40, top + h]].forEach(([x,y],j) => els.push({data:{id:`anc:${b}:${j}`, parent:'band:'+b}, position:{x, y}, classes:'anchor'}));
-    els.push({data:{id:'bl:'+b, band:b, label:`${op ? '▾' : '▸'}  ${T(b)}  ·  ${count[b] ? count[b] + ' ' + T('kişi') : T('kurumlar')}`, parent:'band:'+b}, position:{x:XP(EA)-244, y:top + HEAD/2}, classes:'bandlabel'});
+    els.push({data:{id:'bl:'+b, band:b, label:`${op ? '▾' : '▸'}  ${T(b)}  ·  ${count[b] ? count[b] + ' ' + (LANG === 'en' && count[b] === 1 ? 'person' : T('kişi')) : T('kurumlar')}`, parent:'band:'+b}, position:{x:XP(EA)-244, y:top + HEAD/2}, classes:'bandlabel'});
     top += h + BANDGAP;
   });
   all.forEach(x => {
@@ -359,14 +360,6 @@ function init(data) {
     return `<div class="lg"><svg width="44" height="14"><line x1="22" y1="1" x2="22" y2="13" stroke="${v.renk}" stroke-width="${Math.max(2,v.w)}" ${dash}/><circle cx="22" cy="2" r="2" fill="${v.renk}"/><circle cx="22" cy="12" r="2" fill="${v.renk}"/></svg><div><b>${v.ad}</b><span>${v.acik}</span></div></div>`;
   }).join('') + '<div class="lg"><svg width="44" height="14"><line x1="4" y1="7" x2="36" y2="7" stroke="#8f8f8f" stroke-width="2" stroke-dasharray="6 3"/><path d="M34 3 L42 7 L34 11 Z" fill="#8f8f8f"/></svg><div><b>Göç</b> kişinin ülke değiştirmesi (kapalı bantta da görünür)</div></div>';
 
-  cy = cytoscape({container:document.getElementById('cy'), elements:buildElements(), layout:{name:'preset'}, style:STYLE,
-    wheelSensitivity:.25, minZoom:.15, maxZoom:3, autoungrabify:true});
-  cy.on('mouseover','node.ls, node.lj, edge.life', e => focus(e.target.data('ent')));
-  cy.on('mouseout','node.ls, node.lj, edge.life', () => { const s = cy.$('node.ls.sel'); s.length ? focus(s.data('ent')) : unfocus(); });
-  cy.on('tap','node.ls, node.lj, edge.life', e => select(e.target.data('ent')));
-  cy.on('tap', e => { if (e.target === cy) closeCard(); });
-  cy.on('zoom', scaleLabels);
-  cy.on('pan zoom', syncAxis);
   initSearch();
   const tb = document.getElementById('theme');
   const paintTb = () => { tb.textContent = THEME === 'dark' ? '☀' : '☾'; tb.title = THEME === 'dark' ? 'Açık tema' : 'Koyu tema'; };
@@ -375,7 +368,7 @@ function init(data) {
     THEME = THEME === 'dark' ? 'light' : 'dark';
     document.documentElement.dataset.theme = THEME;
     try { localStorage.setItem('atlasTheme', THEME); } catch (e) {}
-    paintTb(); cy.style(STYLE); scaleLabels();
+    paintTb(); if (cy) { cy.style(STYLE); scaleLabels(); }
   };
   document.addEventListener('keydown', e => {
     if (e.target.closest && e.target.closest('input, textarea') || e.metaKey || e.ctrlKey) return;
@@ -388,9 +381,6 @@ function init(data) {
   });
   const cp = document.getElementById('qcopy');
   cp.onclick = () => navigator.clipboard.writeText(location.href).then(() => { cp.textContent = 'Kopyalandı'; setTimeout(() => cp.textContent = '🔗 Bağlantı', 1500); });
-  cy.on('tap', 'node.bandlabel', e => toggleBand(e.target.data('band')));
-  cy.on('mouseover', 'node.bandlabel', () => document.getElementById('cy').style.cursor = 'pointer');
-  cy.on('mouseout', 'node.bandlabel', () => document.getElementById('cy').style.cursor = '');
 
   let raf = 0;
   yearEl.addEventListener('input', () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(() => { YCUT = +yearEl.value; document.getElementById('yearLabel').textContent = YCUT; rebuild(true); }); });
@@ -401,7 +391,7 @@ function init(data) {
   lg.addEventListener('toggle', syncLg); syncLg();
   window.addEventListener('resize', fit);
   document.getElementById('yearLabel').textContent = YCUT;
-  applyFilters(); renderTimeline();
+  applyFilters();   // Kronoloji listesi ilk açılışta kurulur (view('tl'))
   const q = new URLSearchParams(location.search);
   const e0 = q.get('era') !== null && ERAS[+q.get('era')] ? +q.get('era') : 1;   // varsayılan 1914–1933 (en dolu dönem)
   if (q.get('g') === 'ekol') GROUP = 'ekol';
@@ -409,12 +399,48 @@ function init(data) {
   if (q.get('ac')) OPEN[e0] = new Set(q.get('ac').split(','));   // ör. ?era=1&ac=Avusturya,Almanya
   paintGroup();
   setEra(e0, true);
-  if (q.get('k') && byId[q.get('k')]) goTo(q.get('k'));
+  if (q.get('k') && byId[q.get('k')]) NET_K = q.get('k');
+  if (q.get('v') === 'net') netKur();   // harita yalnız açılınca kurulur (inceleme C7)
   if (q.get('v') === 'tl') view('tl');
-  if (q.get('v') === 'tl' && +q.get('y') >= 1880) { const git = () => { const el = document.getElementById('tl' + Math.floor(+q.get('y') / 10) * 10); const tl = document.getElementById('timeline'), f = tl && tl.querySelector('.tl-f'); if (el && tl) tl.scrollTop += el.getBoundingClientRect().top - tl.getBoundingClientRect().top - (f ? f.offsetHeight : 0) - 8; }; setTimeout(git, 200); if (document.fonts) document.fonts.ready.then(() => setTimeout(git, 60)); }   // ?v=tl&y=1930 → o onyıla kay (rehberli anlatılar)
+  if (q.get('v') === 'tl' && +q.get('y') >= 1880) { const git = () => tlGit(Math.floor(+q.get('y') / 10) * 10, true); setTimeout(git, 200); if (document.fonts) document.fonts.ready.then(() => setTimeout(git, 60)); }   // ?v=tl&y=1930 → o onyıla kay (rehberli anlatılar)
+}
+
+// Kronoloji: onyıl başlığına kay; yapışkan süzgeç çubuğunun (.tl-f) altında kalmasın (inceleme C12)
+function tlGit(d, ani) {
+  const el = document.getElementById('tl' + d), tl = document.getElementById('timeline'), f = tl && tl.querySelector('.tl-f');
+  if (!el || !tl) return;
+  const top = tl.scrollTop + el.getBoundingClientRect().top - tl.getBoundingClientRect().top - (f ? f.offsetHeight : 0) - 8;
+  if (ani) tl.scrollTop = top; else tl.scrollTo({top, behavior: 'smooth'});
+}
+
+// Ülke şeritleri haritası (cytoscape) yalnız görünüm ilk açıldığında kurulur: açılışta 370 KB kütüphane ve
+// grafik kurulumu ana sayfayı bekletmesin (inceleme 2026-12-05 C7). cy yokken haritaya dokunan işlevler boş döner.
+let NET_K = null, _netP = null;
+function netKur() {
+  if (cy) return Promise.resolve();
+  return _netP ||= new Promise((ok, no) => {
+    if (window.cytoscape) return ok();
+    const sc = document.createElement('script'); sc.src = 'vendor/cytoscape-3.30.2.min.js'; sc.onload = ok; sc.onerror = no; document.head.appendChild(sc);
+  }).then(() => {
+  cy = cytoscape({container:document.getElementById('cy'), elements:[],   // öğeleri setEra → rebuild ekler
+    layout:{name:'preset'}, style:STYLE,
+    wheelSensitivity:.25, minZoom:.15, maxZoom:3, autoungrabify:true});
+  cy.on('mouseover','node.ls, node.lj, edge.life', e => focus(e.target.data('ent')));
+  cy.on('mouseout','node.ls, node.lj, edge.life', () => { const s = cy.$('node.ls.sel'); s.length ? focus(s.data('ent')) : unfocus(); });
+  cy.on('tap','node.ls, node.lj, edge.life', e => select(e.target.data('ent')));
+  cy.on('tap', e => { if (e.target === cy) closeCard(); });
+  cy.on('zoom', scaleLabels);
+  cy.on('pan zoom', syncAxis);
+  cy.on('tap', 'node.bandlabel', e => toggleBand(e.target.data('band')));
+  cy.on('mouseover', 'node.bandlabel', () => document.getElementById('cy').style.cursor = 'pointer');
+  cy.on('mouseout', 'node.bandlabel', () => document.getElementById('cy').style.cursor = '');
+    setEra(ERA, true);
+    if (NET_K) { const k = NET_K; NET_K = null; goTo(k); }
+  });
 }
 
 function rebuild(keepView) {
+  if (!cy) return;
   const sel = cy.$('node.ls.sel').data('ent');
   const pan = cy.pan(), zoom = cy.zoom();
   cy.elements().remove();
@@ -433,6 +459,7 @@ function rebuild(keepView) {
 // Kişi arama: ad yazılır, sonuçtan biri seçilince doğru döneme geçilir, kart açılır, harita kişiye ortalanır
 const norm = t => String(t||'').toLocaleLowerCase('tr').replace(/ı/g,'i').normalize('NFD').replace(/\p{M}/gu,'');
 function goTo(id) {
+  if (!cy) { NET_K = id; return false; }
   if (!ENT[id] && byId[id] && tierOf(id) > DLIM[DETAIL]) setDetail('tum');   // aranan kişi 'önemliler'de yoksa tümünü göster
   if (!ENT[id]) {
     const y = firstYear(id), i = ERAS.slice(0,5).findIndex(e => y >= e[1] && y <= e[2]);
@@ -465,6 +492,7 @@ function initSearch() {
 }
 // Zuma göre sadeleşme: uzakta yalnız çekirdek çizgiler (ilişki yayları gizli), ortada önemli kişilerin bağları, yakında hepsi
 function applyLod() {
+  if (!cy) return;
   const z = cy.zoom(), l = z < .5 ? 0 : z < .95 ? 1 : 2;
   if (l === LOD) return;
   LOD = l;
@@ -475,6 +503,7 @@ function applyLod() {
   });
 }
 function scaleLabels() {
+  if (!cy) return;
   applyLod();
   const f = Math.min(44, Math.max(16, 12 / cy.zoom()));
   cy.nodes('.bandlabel').style('font-size', f);
@@ -505,6 +534,7 @@ function layoutTop() {
   document.documentElement.style.setProperty('--ctop', (c.offsetTop + c.offsetHeight + 10) + 'px');
 }
 function fit() {
+  if (!cy) return;
   layoutTop();
   cy.resize();
   cy.nodes('.tick').forEach(n => n.position('y', -22)); cy.$('#axisbar').style({width: 10, height: 10}).position({x: 0, y: -22});
@@ -512,6 +542,7 @@ function fit() {
   let z = Math.min((W - 2*pad) / bb.w, cy.maxZoom());
   // tüm bantlar kapalıysa yalnız bant adları görünür: okunur bir zumda (1) başla, yatay uzunluk önemsiz
   if (ERA !== 5 && !cy.nodes('.band').filter(n => !n.hasClass('shut')).length) z = Math.max(z, .6);
+  if (W < 700) z = Math.max(z, .5);   // telefon (inceleme C11): genişliğe sığdırmak adları ~4 px'e düşürüyordu; okunur zumda soldan başla, yatay kaydırılır
   const top = document.body.classList.contains('lgopen') ? 48 : 56;   // kapalı rehber kutusunun altında başla
   cy.zoom(z); cy.pan({x: pad - bb.x1 * z, y: top - bb.y1 * z});
   AXIS_SY = top; syncAxis();
@@ -554,6 +585,7 @@ function setEra(i, first) {
 }
 
 function applyFilters() {
+  if (!cy) return;
   cy.batch(() => {
     cy.edges('.move').style('display', MOVES ? 'element' : 'none');
     cy.edges('.rel').forEach(e => {
@@ -602,6 +634,7 @@ function syncAxis() {
 }
 let _spy = 0;
 function spyBand() {
+  if (!cy) return;
   cancelAnimationFrame(_spy);
   _spy = requestAnimationFrame(() => {
     const nav = document.getElementById('bandNav'); if (!nav || AXIS_SY == null) return;
@@ -611,6 +644,7 @@ function spyBand() {
   });
 }
 function zoomBy(f) {
+  if (!cy) return;
   const c = {x: cy.width() / 2, y: cy.height() / 2};
   cy.animate({zoom: {level: Math.min(cy.maxZoom(), Math.max(cy.minZoom(), cy.zoom() * f)), renderedPosition: c}}, {duration: 220});
 }
@@ -630,6 +664,7 @@ function buildNav() {
   spyBand();
 }
 function jumpBand(b) {
+  if (!cy) return;
   if (!isOpen(b)) { toggleBand(b, true); }
   const y = AXIS_SY + 30 - BANDTOP[b] * cy.zoom();
   cy.animate({pan: {x: cy.pan().x, y}}, {duration: 260});
@@ -640,7 +675,8 @@ const KTUR = {birincil:'birincil kaynak', kitap:'kitap', akademik:'akademik yay�
 function srcTags(k) {
   if (k.durum !== 'dogrulandi') return '<span class="tag">Taslak · kaynakla teyit edilemedi</span>';
   const n = k.kaynakSayisi || 0, t = k.kaynakTurleri || [];
-  let h = `<a class="tag src" href="yontem.html#kaynaklar" title="Kaynak türleri ne demek?">${n} kaynak${t.length ? ' · ' + t.map(x => KTUR[x] || x).join(', ') : ''}</a>`;
+  const nk = LANG === 'en' ? `${n} source${n === 1 ? '' : 's'}` : `${n} kaynak`;   // türler tek tek çevrilir (birleşik dizeler sözlükte yoktu)
+  let h = `<a class="tag src" href="${LANG === 'en' ? 'yontem.en.html' : 'yontem.html'}#kaynaklar" title="${T('Kaynak türleri ne demek?')}">${nk}${t.length ? ' · ' + t.map(x => T(KTUR[x] || x)).join(', ') : ''}</a>`;
   if (t.length === 1 && t[0] === 'vikipedi') h += '<span class="tag warn" title="Bu kaydı Vikipedi dışı bir kaynakla doğrulayamadık">Yalnız Vikipedi</span>';
   if (k.guven === 'tartismali') {
     // Neden tartışmalı: notta 'Çelişki'/'Karar'/'tartışmalı' geçen ilk cümle; yoksa genel açıklama
@@ -679,6 +715,7 @@ function histBar() {
   return `<div class="hbar"><button onclick="histGo(-1)" title="Geri (Alt+← veya [)" ${HPOS>0?'':'disabled'}>‹</button><button onclick="histGo(1)" title="İleri (Alt+→ veya ])" ${HPOS<HIST.length-1?'':'disabled'}>›</button><span class="crumbs">${crumbs.join(' › ')}</span></div>`;
 }
 function select(id, fromHist) {
+  if (!cy) return;
   const x = ENT[id];
   if (!fromHist && HIST[HPOS] !== id) { HIST.length = HPOS + 1; HIST.push(id); HPOS = HIST.length - 1; }
   if (x && x.segs.every(g => g.shut)) { toggleBand(x.segs[x.segs.length-1].band, true); }
@@ -733,7 +770,9 @@ function closeCard() { document.getElementById('card').classList.remove('open');
 const OTUR = {kongre:'Kongre', toplanti:'Toplantı', kurum:'Kurumsal', bolunme:'Bölünme ve çatışma', siyasi:'Siyasi', yasam:'Yaşam', meslek:'Meslek', kultur:'Kültür'};
 const MTUR = {kuram:'Kuram', vaka:'Vaka', teknik:'Teknik', kultur:'Kültür ve toplum', tarih:'Tarih', basvuru:'Başvuru', arastirma:'Araştırma', derleme:'Derleme', deneme:'Deneme/edebî', ceviri:'Çeviri'};
 const TLF = {Olay:true, Metin:true, 'Kuruluş':true, kongre:false};
+let TL_OK = false;
 function renderTimeline() {
+  TL_OK = true;
   const items = [
     ...D.olaylar.map(o => ({t:o.tarih, kind:'Olay', sub:OTUR[o.tur]||'', tur:o.tur, ad:L(o,'ad'), ozet:L(o,'ozet')})),
     ...D.metinler.map(m => ({t:m.yil, kind:'Metin', sub:MTUR[m.tur]||'', tur:'m-'+m.tur, ad:`${L(m,'baslik')} — ${m.yazarlar.map(a=>(byId[a]||{ad:a}).ad).join(', ')}`, ozet:L(m,'ozet')})),
@@ -746,18 +785,19 @@ function renderTimeline() {
   // Onyıl başlıkları; bölünme ve siyasi kırılma olayları 'dönüm noktası' olarak vurgulanır
   const dec = i => Math.floor((parseInt(String(i.t)) || 0) / 10) * 10, dn = {}; vis.forEach(i => dn[dec(i)] = (dn[dec(i)] || 0) + 1);
   let lastD = null;
-  const jump = `<div class="tl-jump">${Object.keys(dn).sort().map(d => `<a onclick="document.getElementById('tl${d}').scrollIntoView({behavior:'smooth'})">${d}</a>`).join('')}</div>`;
+  const jump = `<div class="tl-jump">${Object.keys(dn).sort().map(d => `<a href="#tl${d}" onclick="tlGit(${d});return false">${d}</a>`).join('')}</div>`;
   document.getElementById('tlList').innerHTML = bar.replace('</div>', jump + '</div>') + vis.map(i => { const d = dec(i), hd = d !== lastD ? `<h3 class="tl-dec" id="tl${d}">${d}'ler <small>${dn[d]} kayıt</small></h3>` : ''; lastD = d; return hd + `<div class="tl-item${i.tur === 'bolunme' || i.tur === 'siyasi' ? ' key' : ''}"><div class="tl-date">${tlTarih(i.t)}</div><div><div class="tl-kind">${i.kind}${i.sub ? ' · ' + i.sub : ''}</div><div class="tl-t">${i.ad}</div>${i.ozet?`<div class="tl-s">${i.ozet}</div>`:''}</div></div>`; }).join('');
 }
 window.tlToggle = k => { TLF[k] = !TLF[k]; renderTimeline(); };
 
 function view(v) {
   const net = v==='net';
-  ['cy','chips','yearsBar','legend','searchBox','bandNav','zoomCtl'].forEach(id => document.getElementById(id).style.display = net ? '' : 'none');
+  ['cy','chips','yearsBar','legend','searchBox','bandNav','zoomCtl'].forEach(id => { const e = document.getElementById(id); if (e) e.style.display = net ? '' : 'none'; });
   document.getElementById('timeline').style.display = net ? 'none' : 'block';
   document.getElementById('vNet').classList.toggle('on', net);
   document.getElementById('vTl').classList.toggle('on', !net);
-  if (!net) closeCard(); else fit();
+  if (v === 'tl' && !TL_OK) renderTimeline();
+  if (!net) closeCard(); else if (cy) fit(); else netKur().then(fit);
 }
 
 // Haritadaki karttan Kişi ağı görünümüne geç (ego.js)

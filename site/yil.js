@@ -254,7 +254,7 @@
       const on = v === 'yil';
       root.classList.toggle('on', on); btn.classList.toggle('on', on);
       if (on) {
-        ['cy', 'chips', 'yearsBar', 'legend', 'searchBox', 'timeline', 'card', 'bandNav', 'zoomCtl'].forEach(id => document.getElementById(id).style.display = 'none');
+        ['cy', 'chips', 'yearsBar', 'legend', 'searchBox', 'timeline', 'card', 'bandNav', 'zoomCtl'].forEach(id => { const e = document.getElementById(id); if (e) e.style.display = 'none'; });
         ['ego'].forEach(id => { const e = document.getElementById(id); if (e) e.classList.remove('on'); });
         ['vNet', 'vTl', 'vEgo'].forEach(id => { const e = document.getElementById(id); if (e) e.classList.remove('on'); });
         if (!root.dataset.ready) { root.dataset.ready = 1; setTab(tab); }

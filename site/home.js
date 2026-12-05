@@ -206,7 +206,7 @@
       <section class="hm-sec">
         <div class="hm-h rv"><span>Veri ve kaynaklar</span><h2>Neye dayanıyor</h2></div>
         <div class="hm-era rv"><div class="bar">${eraN.map((n, i) => `<u style="flex:${Math.max(n, 1)}"><i style="opacity:${.25 + i * .15}"></i></u>`).join('')}</div><div class="lb">${eras.map(([, , l], i) => `<span style="flex:${Math.max(eraN[i], 1)}"><b>${eraN[i]}</b> ${l}</span>`).join('')}</div></div>
-        <p class="hm-note rv">Çubuk, kişilerin atlasta ilk kayıt dönemine göre dağılımıdır. Sürüm ${esc(meta.surum || '')}. Kayıtların neredeyse tamamı en az bir ikincil kaynak sayfasında kontrol edilmiştir; bu, birincil kaynakla sayfa düzeyinde doğrulama değildir. Durum ve güven bilgisi her kaydın kartında görünür. <a href="yontem.html">Yöntem ve sınırlar</a></p>
+        <p class="hm-note rv">Çubuk, kişilerin atlasta ilk kayıt dönemine göre dağılımıdır. Sürüm ${esc(meta.surum || '')}. Kayıtların neredeyse tamamı en az bir ikincil kaynak sayfasında kontrol edilmiştir; bu, birincil kaynakla sayfa düzeyinde doğrulama değildir. Durum ve güven bilgisi her kaydın kartında görünür. <a href="${LANG === 'en' ? 'yontem.en.html' : 'yontem.html'}">Yöntem ve sınırlar</a></p>
         <div class="hm-data rv">
           <div><span>Veriyi indirin</span><p>Bütün kayıtlar açık veridir (CC BY 4.0).</p><a href="../data/atlas.json" download>atlas.json</a><a href="yontem.html#veri">CSV tabloları ve veri sözlüğü</a></div>
           <div><span>Atıf</span><p>${esc(meta.atif || '')}</p>${meta.doi ? `<a href="https://doi.org/${esc(meta.doi)}">DOI ${esc(meta.doi)}</a>` : ''}<button type="button" class="hm-cp" data-t="${esc(meta.atif || '')}">Atıfı kopyala</button></div>
@@ -214,12 +214,12 @@
         </div>
       </section>
 
-      <footer class="hm-foot"><span>Psikanaliz Tarihi Atlası</span><a href="#" lang="${LANG === 'en' ? 'tr' : 'en'}" onclick="langToggle();return false">${LANG === 'en' ? 'Türkçe' : 'English'}</a><a data-v="tl">Kronoloji</a><a data-v="yil">Yıllar</a><a data-v="net">Ülke şeritleri</a><a data-v="ego">Kişi ağı</a><a data-v="goc">Göç</a><a data-v="soy">Soy ağacı</a><a href="yontem.html">Yöntem ve sınırlar</a><a href="${LANG === 'en' ? 'hakkinda.en.html' : 'hakkinda.html'}">${LANG === 'en' ? 'About' : 'Hakkında'}</a></footer>
+      <footer class="hm-foot"><span>Psikanaliz Tarihi Atlası</span><a href="#" lang="${LANG === 'en' ? 'tr' : 'en'}" onclick="langToggle();return false">${LANG === 'en' ? 'Türkçe' : 'English'}</a><a data-v="tl" href="?v=tl${LANG === 'en' ? '&lang=en' : ''}">Kronoloji</a><a data-v="yil" href="?v=yil${LANG === 'en' ? '&lang=en' : ''}">Yıllar</a><a data-v="net" href="?v=net${LANG === 'en' ? '&lang=en' : ''}">Ülke şeritleri</a><a data-v="ego" href="?v=ego${LANG === 'en' ? '&lang=en' : ''}">Kişi ağı</a><a data-v="goc" href="?v=goc${LANG === 'en' ? '&lang=en' : ''}">Göç</a><a data-v="soy" href="?v=soy${LANG === 'en' ? '&lang=en' : ''}">Soy ağacı</a><a href="${LANG === 'en' ? 'yontem.en.html' : 'yontem.html'}">Yöntem ve sınırlar</a><a href="${LANG === 'en' ? 'hakkinda.en.html' : 'hakkinda.html'}">${LANG === 'en' ? 'About' : 'Hakkında'}</a></footer>
     </div>`;
     document.body.appendChild(root);
 
     const go = v => window.view(v), open = id => { if (window.openDaire) window.openDaire(id); else go('daire'); };
-    root.querySelectorAll('.hm-foot a[data-v], .hm-view[data-v]').forEach(a => a.onclick = () => go(a.dataset.v));
+    root.querySelectorAll('.hm-foot a[data-v], .hm-view[data-v]').forEach(a => a.onclick = e => { e.preventDefault(); go(a.dataset.v); });   // href tarayıcılar için (inceleme C10), tıklama yerinde açar
     root.querySelectorAll('.hm-cp').forEach(b => b.onclick = () => { const t0 = b.textContent; (navigator.clipboard ? navigator.clipboard.writeText(b.dataset.t) : Promise.reject()).then(() => { b.textContent = 'Kopyalandı ✓'; }, () => { b.textContent = 'Kopyalanamadı'; }).finally(() => setTimeout(() => { b.textContent = t0; }, 1800)); });
     root.querySelectorAll('.hm-kd [data-k], .kd-top [data-k]').forEach(a => a.onclick = e => { e.preventDefault(); go('ego'); if (window.egoGo) window.egoGo(a.dataset.k); });
     root.querySelector('.kd-all').onclick = () => { go('ego'); if (window.egoFilter) window.egoFilter('__kadin'); };

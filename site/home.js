@@ -181,6 +181,12 @@
       </section>
 
       <section class="hm-sec">
+        <div class="hm-h rv"><span>${LANG === 'en' ? 'In-depth guides' : 'Derin rehberler'}</span><h2>${LANG === 'en' ? 'One theorist, in depth' : 'Tek kuramcı, derinlemesine'}</h2><p>${LANG === 'en' ? 'Concepts, method, works and critiques, with page-level citations to the primary texts. Currently in Turkish only.' : 'Kavramlar, yöntem, eserler ve eleştiriler; birincil metinlere sayfa künyesiyle. Her bilgi eser, yıl ve basılı sayfayla verilir.'}</p></div>
+        <div class="hm-anl"><a class="hm-anl-k rv" href="rehber-klein.html"><b>Melanie Klein</b><span>${LANG === 'en' ? 'Play technique, unconscious phantasy, the paranoid-schizoid and depressive positions, projective identification, envy: 25 concepts, chronology, successors and critiques (in Turkish).' : 'Oyun tekniği, bilinçdışı fantezi, paranoid-şizoid ve depresif konum, yansıtmalı özdeşim, haset: 25 kavram, eser kronolojisi, ardılları ve eleştiriler.'}</span><em>${LANG === 'en' ? 'Open the guide →' : 'Rehberi aç →'}</em></a></div>
+        <p class="hm-anl-all"><a href="rehberler.html">${LANG === 'en' ? 'All in-depth guides →' : 'Bütün derin rehberler →'}</a></p>
+      </section>
+
+      <section class="hm-sec">
         <div class="hm-h rv"><span>Rotalar</span><h2>Bir yolculuk seçin</h2><p>İki ismi birbirine bağlayan en kısa kayıtlı yol; her adım gerçek bir hocalık, analiz, işbirliği ya da etki bağıdır.</p></div>
         <div class="hm-routes">${routes.map(r => `<button class="hm-route rv" data-a="${r.a}" data-b="${r.b}"><span class="ttl"><b>${esc(short(byId[r.a].ad))} → ${esc(short(byId[r.b].ad))}</b><em>${r.p.length - 1} adım</em></span><span class="ch">${r.p.map((id, i) => `<span class="st${i === 0 || i === r.p.length - 1 ? ' e' : ''}"><i style="background:${eCol(EKOL[id])}"></i><u>${esc(short(byId[id].ad))}</u></span>`).join('<s></s>')}</span><span class="go">Yolu göster <i>→</i></span></button>`).join('')}</div>
       </section>

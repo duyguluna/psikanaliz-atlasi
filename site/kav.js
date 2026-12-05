@@ -58,6 +58,8 @@
     const alt = EN ? c.ad : c.ad_en;
     let h = `<div class="kv-hd"><span class="kv-k">${TUR[c.tur]}</span><h2>${esc(ad(c))}</h2>${alt && alt !== ad(c) ? `<div class="kv-alt" lang="${EN ? 'tr' : 'en'}">${esc(alt)}</div>` : ''}
       ${fam.length ? `<div class="kv-fl">${fam.map(f => `<span>${esc(EN ? f.ad_en : f.ad)}</span>`).join('')}</div>` : ''}</div>`;
+    // derin rehber bağı (asama49_rehber_bag.py ← data/rehber_kavram.json): rehber sayfası #k-3-5 çapasını destekler
+    (c.rehber || []).forEach(r => { const p = byId[r.r] || {ad: r.r}; h += `<a class="kv-rh" href="rehber-${esc(r.r)}.html#k-${esc(r.m.replace('.', '-'))}">${EN ? `In depth in the ${esc(p.ad)} guide (Turkish): ${esc(r.m)}` : `${esc(r.e)} ayrıntılı: ${esc(r.m)}`}${r.b ? ' ' + esc(r.b) : ''} →</a>`; });
     h += `<h3>Kişiler <i>${P.length}</i></h3><div class="kv-ps">${P.map(k => `<a class="kv-p" data-k="${esc(k.id)}" href="?v=ego&k=${encodeURIComponent(k.id)}" style="border-left-color:${col(k.id)}"><span class="n">${esc(k.ad)}</span><span class="d">${life(k)}</span>${k.katki ? `<span class="s">${esc(k.katki)}</span>` : ''}</a>`).join('')}</div>`;
     if (M.length) h += `<h3>Atlastaki metinler <i>${M.length}</i></h3>` + M.map(m => `<div class="kv-m"><span class="y">${esc(m.yil)}</span><span><b>${esc(m.baslik)}</b> <em>${esc(m.yazarlar.map(a => (byId[a] || {ad: a}).ad).join(', '))}</em></span></div>`).join('');
     fam.forEach(f => { const cs = f.kavramlar.filter(i => i !== c.id).map(i => KI[i]).sort(cmp); if (cs.length) h += `<h3>Aynı aileden: ${esc(EN ? f.ad_en : f.ad)}</h3><div class="kv-cs">${cs.map(chip).join('')}</div>`; });

@@ -15,7 +15,7 @@
     'Edinburgh':[55.95,-3.19],'Elberfeld':[51.26,7.15],'Exeter':[50.72,-3.53],'Frankfurt':[50.11,8.68],'Freiburg':[47.999,7.85],'Gießen':[50.58,8.68],'Godalming':[51.19,-0.61],
     'Graz':[47.07,15.44],'Göttingen':[51.54,9.93],'Hamburg':[53.55,9.99],'Heidelberg':[49.40,8.67],'Herisau':[47.39,9.28],'Hoerdt':[48.67,7.79],'Hucknall':[53.03,-1.20],
     'Innsbruck':[47.27,11.39],'Johannesburg':[-26.20,28.05],'Kalküta':[22.57,88.36],'Kankakee':[41.12,-87.86],'Kassa':[48.72,21.26],'Kazablanka':[33.57,-7.59],'Kaliforniya':[36.8,-119.4],
-    'Krakov':[50.06,19.94],'Kreuzlingen':[47.65,9.17],'Kudüs':[31.77,35.21],'Küsnacht':[47.32,8.58],'Lahey':[52.08,4.31],'Leipzig':[51.34,12.37],'Londra':[51.51,-0.13],
+    'Krakov':[50.06,19.94],'Kreuzlingen':[47.65,9.17],'Kudüs':[31.77,35.21],'Tel Aviv':[32.08,34.78],'Trieste':[45.65,13.78],'Küsnacht':[47.32,8.58],'Lahey':[52.08,4.31],'Leipzig':[51.34,12.37],'Londra':[51.51,-0.13],
     'Los Angeles':[34.05,-118.24],'Lozan':[46.52,6.63],'Madagaskar':[-18.88,47.51],'Madrid':[40.42,-3.70],'Malmö':[55.60,13.00],'Manchester':[53.48,-2.24],'Martinik':[14.64,-61.02],
     'Maryland':[39.40,-76.60],'Massachusetts':[42.26,-71.80],'Meksiko':[19.43,-99.13],'Montagnola':[46.00,8.92],'Montevideo':[-34.90,-56.19],'Montpellier':[43.61,3.88],'Moskova':[55.76,37.62],
     'Mostar':[43.34,17.81],'Münih':[48.14,11.58],'Münsingen':[46.88,7.56],'New Haven':[41.31,-72.92],'New York':[40.71,-74.01],'Northfield':[52.40,-1.98],'Novorossiysk':[44.72,37.77],

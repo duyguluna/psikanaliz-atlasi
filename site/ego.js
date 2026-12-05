@@ -320,7 +320,8 @@
     const works = D.metinler.filter(m => m.yazarlar.includes(cur)), evs = D.olaylar.filter(o => o.katilimcilar.includes(cur));
     let h = `<div class="wrap"><div class="eg-nav"><button onclick="egoStep(-1)" ${hpos > 0 ? '' : 'disabled'} title="Geri">‹</button><button onclick="egoStep(1)" ${hpos < hist.length - 1 ? '' : 'disabled'} title="İleri">›</button><span>${crumbs}</span></div>`;
     h += `<div class="eg-head"><div class="eg-acts"><button class="eg-act" onclick="egoCopy(this)" title="Bu sayfanın bağlantısını kopyala">🔗 Bağlantıyı kopyala</button><button class="eg-act" onclick="egoPath('${esc(cur)}')" title="Bu kişiden başka bir kişiye giden en kısa zinciri bul">⤳ Yol bul</button><button class="eg-act" onclick="window.openDaire&&openDaire('${esc(cur)}')" title="Bu kişiyi radyal ağda aç">◎ Radyal ağ</button>${isOrg ? '' : `<button class="eg-act" onclick="window.openSoy&&openSoy('${esc(cur)}')" title="Bu kişiyi soy ağacında aç">⑂ Soy ağacı</button><a class="eg-act" href="${LANG === 'en' ? '../en/k/' : '../k/'}${encodeURIComponent(cur)}.html" title="${LANG === 'en' ? 'Static page for this record, to cite and share' : 'Bu kaydın atıf ve paylaşım için durağan sayfası'}">${LANG === 'en' ? '¶ Permanent page' : '¶ Kalıcı sayfa'}</a>`}</div>${isOrg ? '' : egoPor(k)}<h1>${esc(k.ad)}</h1><div class="life">${isOrg ? esc(k.sehir || '') + ' · ' + range(k.kurulus, k.kapanis) : `${esc(fmtTarih((k.dogum || '?').slice(0, 10)))} – ${esc(fmtTarih((k.olum || '').slice(0, 10)))}${k.dogumYeri ? ' · ' + esc(k.dogumYeri) : ''}${k.olumYeri ? ' → ' + esc(k.olumYeri) : ''}`}</div>`;
-    if (ekolOf(cur)) h += `<a class="ek" style="--c:${ekolColor(cur)}" onclick="egoEkolI(${ekolNames().indexOf(ekolOf(cur))})" title="Ekol sayfasını aç"><i></i>${esc(ekolOf(cur))} →</a>`;
+    if (k.rehber) h += `<a class="eg-rh" href="rehber-${esc(k.rehber)}.html" title="${LANG === 'en' ? 'Detailed, page-referenced guide to this theorist (Turkish)' : 'Bu kuramcının sayfa künyeli ayrıntılı rehberi'}">${LANG === 'en' ? 'In-depth guide (Turkish) →' : 'Derin rehber →'}</a>`;   // data/rehberler.json → asama49_rehber_bag.py
+    if (ekolOf(cur)) h += `<a class="ek" href="?v=ego&e=${encodeURIComponent(ekolOf(cur))}${LANG === 'en' ? '&lang=en' : ''}" style="--c:${ekolColor(cur)}" onclick="egoEkolI(${ekolNames().indexOf(ekolOf(cur))});return false" title="Ekol sayfasını aç"><i></i>${esc(ekolOf(cur))} →</a>`;
     h += `<p>${esc(L(k, 'ozet'))}</p>` + (typeof katkiHTML === 'function' ? katkiHTML(k) : '');
     h += srcTags(k);
     if (k.ayrilis) h += `<span class="tag">IPA çizgisinden ayrılış: ${esc(k.ayrilis)}</span>`;
@@ -483,7 +484,7 @@
         if (!cur) { go(byId[Q0.get('k')] ? Q0.get('k') : 'freud'); if (Q0.get('e')) showEkol(Q0.get('e')); }
       } else { document.getElementById('card').style.display = ''; _view(v); }
     };
-    if (Q0.get('v') !== 'net' && Q0.get('v') !== 'tl') {
+    if (Q0.get('v') === 'ego') {   // yalnız istenince kur: ana sayfada gizli Kişi ağı'nı Freud için kurmak açılışı 0,5 sn bloke ediyordu (inceleme C7)
       window.view('ego');
       const yy = (Q0.get('yol') || '').split(',');   // ?v=ego&yol=freud,lacan
       if (byId[yy[0]] && byId[yy[1]]) { pA = yy[0]; pB = yy[1]; window.egoPath(yy[0]); }

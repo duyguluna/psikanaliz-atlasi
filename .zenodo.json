@@ -1,7 +1,7 @@
 {
   "title": "Psikanaliz Tarihi Atlası",
   "upload_type": "dataset",
-  "description": "<p>Psikanaliz tarihini 1880'den 2026'ya kişiler, kurumlar, metinler, olaylar ve aralarındaki bağlantılarla gösteren kaynaklı, etkileşimli bir veri atlası. Her kayıt ikincil kaynaklara bağlıdır; güven düzeyi, tartışmalı bilgiler ve kapsam sınırları açıkça işaretlenmiştir. Atlas hazırlanırken bir yapay zekâ ajanından destek alındı. Depo; etkileşimli siteyi, JSON veri dosyasını, CSV dışa aktarımlarını ve veri sözlüğünü içerir.</p><p>Site: https://duyguluna.github.io/psikanaliz-atlasi/</p><p>English: A sourced, interactive data atlas of the history of psychoanalysis from 1880 to 2026, covering people, institutions, texts, events and the relations between them. The atlas was prepared with support from an AI agent. Since version 0.8.5 the full atlas is also available in English (site: ?lang=en; English CSV export in data/export/en/). Version 0.8.7 revises the English summaries of the 150 most connected people for style; no new information was added and the Turkish data are unchanged.</p>",
+  "description": "<p>Psikanaliz tarihini 1880'den 2026'ya kişiler, kurumlar, metinler, olaylar ve aralarındaki bağlantılarla gösteren kaynaklı, etkileşimli bir veri atlası. Her kayıt ikincil kaynaklara bağlıdır; güven düzeyi, tartışmalı bilgiler ve kapsam sınırları açıkça işaretlenmiştir. Atlas hazırlanırken bir yapay zekâ ajanından destek alındı. Depo; etkileşimli siteyi, JSON veri dosyasını, CSV dışa aktarımlarını ve veri sözlüğünü içerir.</p><p>Site: https://duyguluna.github.io/psikanaliz-atlasi/</p><p>English: A sourced, interactive data atlas of the history of psychoanalysis from 1880 to 2026, covering people, institutions, texts, events and the relations between them. The atlas was prepared with support from an AI agent. Since version 0.8.5 the full atlas is also available in English (site: ?lang=en; English CSV export in data/export/en/). Version 0.9 adds a Concepts view, Wikidata/VIAF/GND identifiers, Wikimedia Commons portraits, guided stories, permanent pages for every person, institution, event and text, further classic texts and people, and non-Wikipedia second sources (library authority records, institutional pages, obituaries) for records that previously rested on Wikipedia alone.</p>",
   "creators": [
     {
       "name": "Gun, Duygu"
@@ -25,5 +25,5 @@
       "resource_type": "other"
     }
   ],
-  "version": "0.9.3-onizleme"
+  "version": "0.9.4-onizleme"
 }

@@ -26,9 +26,11 @@
   }
   function wrap() {
     order();
-    const v0 = window.view; let last = null;
+    const v0 = window.view; let last = null, ilk = true;   // ilk: kullanıcı henüz dokunmadı (açılıştaki programatik görünüm değişimleri)
+    ['pointerdown', 'keydown'].forEach(t => addEventListener(t, () => { ilk = false; }, {once: true, capture: true}));
     window.view = function (v) {
-      if (reduce || !document.startViewTransition || v === last) { last = v; return v0(v); }
+      // ilk açılışta geçiş animasyonu yok: tüm sayfanın yakalanması açılışı ~1 sn bloke ediyordu (inceleme C7)
+      if (ilk || reduce || !document.startViewTransition || v === last) { last = v; return v0(v); }
       last = v; let done = false;
       const run = () => { if (!done) { done = true; v0(v); } };
       setTimeout(run, 1200);                       // güvenlik: geçiş başlamazsa yine de değiştir

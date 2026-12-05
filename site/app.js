@@ -411,6 +411,7 @@ function init(data) {
   setEra(e0, true);
   if (q.get('k') && byId[q.get('k')]) goTo(q.get('k'));
   if (q.get('v') === 'tl') view('tl');
+  if (q.get('v') === 'tl' && +q.get('y') >= 1880) { const git = () => { const el = document.getElementById('tl' + Math.floor(+q.get('y') / 10) * 10); const tl = document.getElementById('timeline'), f = tl && tl.querySelector('.tl-f'); if (el && tl) tl.scrollTop += el.getBoundingClientRect().top - tl.getBoundingClientRect().top - (f ? f.offsetHeight : 0) - 8; }; setTimeout(git, 200); if (document.fonts) document.fonts.ready.then(() => setTimeout(git, 60)); }   // ?v=tl&y=1930 → o onyıla kay (rehberli anlatılar)
 }
 
 function rebuild(keepView) {

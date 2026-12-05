@@ -175,6 +175,12 @@
       </section>
 
       <section class="hm-sec">
+        <div class="hm-h rv"><span>${LANG === 'en' ? 'Guided stories' : 'Rehberli anlatılar'}</span><h2>${LANG === 'en' ? 'Four stories, step by step' : 'Adım adım dört anlatı'}</h2><p>${LANG === 'en' ? 'Each step is a short text drawn from atlas records and opens the matching view; a bar at the bottom leads to the next step.' : 'Her adım atlas kayıtlarından derlenmiş kısa bir metindir ve ilgili görünümü açar; alttaki çubuk bir sonraki adıma götürür.'}</p></div>
+        <div class="hm-anl" id="hmAnl"></div>
+        <p class="hm-anl-all"><a href="${LANG === 'en' ? 'anlatilar.en.html' : 'anlatilar.html'}">${LANG === 'en' ? 'All stories and their sources →' : 'Bütün anlatılar ve kaynakları →'}</a></p>
+      </section>
+
+      <section class="hm-sec">
         <div class="hm-h rv"><span>Rotalar</span><h2>Bir yolculuk seçin</h2><p>İki ismi birbirine bağlayan en kısa kayıtlı yol; her adım gerçek bir hocalık, analiz, işbirliği ya da etki bağıdır.</p></div>
         <div class="hm-routes">${routes.map(r => `<button class="hm-route rv" data-a="${r.a}" data-b="${r.b}"><span class="ttl"><b>${esc(short(byId[r.a].ad))} → ${esc(short(byId[r.b].ad))}</b><em>${r.p.length - 1} adım</em></span><span class="ch">${r.p.map((id, i) => `<span class="st${i === 0 || i === r.p.length - 1 ? ' e' : ''}"><i style="background:${eCol(EKOL[id])}"></i><u>${esc(short(byId[id].ad))}</u></span>`).join('<s></s>')}</span><span class="go">Yolu göster <i>→</i></span></button>`).join('')}</div>
       </section>
@@ -218,6 +224,10 @@
     root.querySelectorAll('.hm-kd [data-k], .kd-top [data-k]').forEach(a => a.onclick = e => { e.preventDefault(); go('ego'); if (window.egoGo) window.egoGo(a.dataset.k); });
     root.querySelector('.kd-all').onclick = () => { go('ego'); if (window.egoFilter) window.egoFilter('__kadin'); };
     root.querySelectorAll('.hm-route').forEach(b => b.onclick = () => { go('ego'); if (window.egoPathAB) window.egoPathAB(b.dataset.a, b.dataset.b); });
+    fetch('anlatilar.json').then(r => r.json()).then(N => {   // rehberli anlatılar (scripts/anlatilar_yap.py)
+      const en = LANG === 'en', box = root.querySelector('#hmAnl'); if (!box) return;
+      box.innerHTML = Object.keys(N).map(id => { const a = N[id]; return `<a class="hm-anl-k" href="index.html?${a.a[0].g}&anl=${id}.1&lang=${en ? 'en' : 'tr'}"><b>${esc(en ? a.ad_en : a.ad)}</b><span>${esc(en ? a.oz_en : a.oz)}</span><em>${a.a.length} ${en ? 'steps' : 'adım'} · ${en ? 'Start' : 'Başla'} →</em></a>`; }).join('');
+    }).catch(() => {});
     root.querySelectorAll('.hm-start button').forEach(b => b.onclick = () => {
       if (b.dataset.rnd) { const pool = D.kisiler.filter(k => (DEG[k.id] || 0) >= 6); open(pool[Math.floor(Math.random() * pool.length)].id); } else open(b.dataset.id);
     });

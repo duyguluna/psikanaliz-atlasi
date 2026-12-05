@@ -651,10 +651,13 @@ function srcTags(k) {
 }
 // Katkısı + kavramlar (asama30): kişinin psikanalize ne getirdiği; kaynak: IDP sayfası ya da kaydın kendi kaynakları
 const _e = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let _KAV = null;
+const kavId = t => { if (!_KAV && D && D.kavramlar) { _KAV = {}; D.kavramlar.forEach(c => { _KAV[c.ad.toLocaleLowerCase('tr')] = c.id; _KAV[c.ad_en.toLocaleLowerCase('tr')] = c.id; }); } return _KAV && _KAV[String(t).toLocaleLowerCase('tr')]; };
 function katkiHTML(k, kisa) {
   if (!k || !k.katki) return '';
   const src = /^https?:/.test(k.katkiKaynak || '') ? `<a href="${_e(k.katkiKaynak)}" target="_blank" rel="noopener noreferrer">${/encyclopedia\.com/.test(k.katkiKaynak) ? 'IDP' : 'kaynak'}</a>` : 'kaydın kaynakları';
-  const kv = (k.kavramlar || []).map(c => `<span class="kv">${_e(c)}</span>`).join('');
+  // kavram etiketi → Kavramlar görünümü (kav.js yüklüyse)
+  const kv = (k.kavramlar || []).map(c => { const id = kavId(c); return id ? `<a class="kv" href="?v=kav&c=${id}" onclick="if(window.kavGo){kavGo('${id}');return false}">${_e(c)}</a>` : `<span class="kv">${_e(c)}</span>`; }).join('');
   const alt = kisa ? '' : KT_ALT.map(([a, b]) => L(k, 'katki_' + a) ? `<div class="kt-b"><div class="kt-bh">${T(b)}</div><div class="kt-t">${ktLink(L(k, 'katki_' + a))}</div></div>` : '').join('');
   return `<div class="katki${alt ? ' genis' : ''}"><div class="kt-h">${T('Katkısı')}</div><div class="kt-t">${_e(L(k, 'katki'))}</div>${kv ? `<div class="kt-kv">${kv}</div>` : ''}${alt}${kisa ? '' : `<div class="kt-s">${T('Kaynak:')} ${src}</div>`}</div>`;
 }

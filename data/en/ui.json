@@ -636,7 +636,26 @@
 "kuram": "theory",
 "tarih": "history",
 "teknik": "technique",
-"vaka": "case study"
+"vaka": "case study",
+"Kavramlar": "Concepts",
+"Kavram": "Concept",
+"Klinik tablo": "Clinical picture",
+"Alan ve konu": "Field and topic",
+"Ailelere göre": "By family",
+"Kavram ara…": "Search concepts…",
+"Kavram ara": "Search concepts",
+"Sıralama": "Order",
+"Tür": "Type",
+"Ailesiz": "No family",
+"Kim hangi kavramı getirdi": "Who brought which concept",
+"Birden çok kişiyle anılanlar": "Associated with more than one person",
+"Kavram aileleri": "Concept families",
+"Atlastaki metinler": "Texts in the atlas",
+"Bu kişilerle anılan diğer kavramlar": "Other concepts associated with these people",
+"Kavramlar ve onlarla anılan kişiler": "Concepts and the people associated with them",
+"Aynı veriye sekiz bakış": "Eight views of the same data",
+"Hangi kavram kiminle anılıyor; aynı ailedeki kavramlar ve atlastaki ilgili metinler.": "Which concept is associated with whom; related concepts in the same family and the relevant texts in the atlas.",
+"Etiketler kişilerin katkı kayıtlarından gelir; kaynağı her kişinin kartındaki katkı kaynağıdır (çoğunlukla IDP). Eşanlamlı etiketlerin birleştirilmesi, kavram / klinik tablo / alan ayrımı ve kavram aileleri bu atlasa özgü bir gruplamadır. Bir kavramın yalnız birkaç kişiyle anılması, kavramı yalnız onların kullandığı anlamına gelmez: atlas, kişinin en çok anıldığı katkıları kaydeder.": "The labels come from the contribution records of the people; their source is the contribution source on each person’s card (mostly the IDP). Merging synonymous labels, the split into concept / clinical picture / field, and the concept families are a grouping specific to this atlas. That a concept is associated with only a few people does not mean only they used it: the atlas records the contributions a person is best known for."
 },
 "ENP": {
 "Etkileşimli tarih atlası · #–#": "Interactive historical atlas · #–#",
@@ -709,7 +728,8 @@
 "#'lar": "#s",
 "#’ler": "#s",
 "Haritada kaç kişi çizilsin: önemliler (en bağlantılı ~# kişi), çoğu (~#), tümü": "How many people to draw on the map: key figures (the ~# most connected), most (~#), all",
-"hocalık + analiz, #": "teaching + analysis, #"
+"hocalık + analiz, #": "teaching + analysis, #",
+"Atlastaki # kavram, klinik tablo ve çalışma alanı; her biri, kişilerin katkı kayıtlarında adı geçen etiketlerden derlendi (# kavram, # klinik tablo, # alan ve konu). Bir kavrama tıklayınca onunla anılan kişiler, atlasta kayıtlı ilgili metinler ve aynı ailedeki kavramlar açılır.": "The atlas’s # concepts, clinical pictures and fields of work, compiled from the labels named in the people’s contribution records (# concepts, # clinical pictures, # fields and topics). Click a concept to see the people associated with it, the related texts recorded in the atlas and the concepts in the same family."
 },
 "RX": [
 [
@@ -775,6 +795,10 @@
 [
 "^(\\d+) / (.+)$",
 "$1 / $2"
+],
+[
+"^Aynı aileden: (.+)$",
+"Same family: $1"
 ]
 ]
 }

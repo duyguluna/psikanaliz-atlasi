@@ -21,7 +21,7 @@
   // Sekmeler üç grupta: Kişi · Zaman · Mekân (araya ince ayırıcı)
   function order() {
     const seg = document.querySelector('.seg'); if (!seg) return;
-    const G = [['vHome'], ['vEgo', 'vDaire', 'vSoy'], ['vNet', 'vYil', 'vTl'], ['vGoc']];
+    const G = [['vHome'], ['vEgo', 'vDaire', 'vSoy'], ['vNet', 'vYil', 'vTl'], ['vGoc'], ['vKav']];
     G.forEach((g, gi) => g.forEach((id, i) => { const b = document.getElementById(id); if (!b) return; b.classList.toggle('gs', gi > 0 && i === 0); seg.appendChild(b); }));
   }
   function wrap() {
@@ -53,7 +53,7 @@
 (() => {
   const EN = typeof LANG !== 'undefined' && LANG === 'en';
   const SITE = EN ? 'Atlas of the History of Psychoanalysis' : 'Psikanaliz Tarihi Atlası';
-  const VB = {net: 'vNet', tl: 'vTl', ego: 'vEgo', daire: 'vDaire', yil: 'vYil', goc: 'vGoc', soy: 'vSoy'};
+  const VB = {net: 'vNet', tl: 'vTl', ego: 'vEgo', daire: 'vDaire', yil: 'vYil', goc: 'vGoc', soy: 'vSoy', kav: 'vKav'};
   const yaz = () => {
     const q = new URLSearchParams(location.search), v = q.get('v') || 'home', k = q.get('k');
     let ad = '';

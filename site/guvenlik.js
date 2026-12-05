@@ -8,12 +8,12 @@
     var m = /[?&]lang=([a-z]+)/.exec(location.search);
     en = (m ? m[1] : (localStorage.getItem('atlasLang') || '')) === 'en';
   } catch (e) {}
-  var css = '#atlasYuk{position:fixed;left:50%;top:46%;transform:translate(-50%,-50%);z-index:9000;font:15px/1.4 system-ui,-apple-system,sans-serif;color:#62656f;letter-spacing:.02em;pointer-events:none}' +
+  var css = '#atlasYuk{position:fixed;left:50%;top:46%;transform:translate(-50%,-50%);z-index:9000;font:15px/1.4 system-ui,-apple-system,sans-serif;color:#655b51;letter-spacing:.02em;pointer-events:none}' +
     '#atlasYuk:before{content:"";display:inline-block;width:10px;height:10px;margin-right:9px;border-radius:50%;background:#94583c;vertical-align:-1px;animation:atlasNabiz 1.1s ease-in-out infinite alternate}' +
     '@keyframes atlasNabiz{from{opacity:.25}to{opacity:1}}' +
     '@media (prefers-reduced-motion:reduce){#atlasYuk:before{animation:none}}' +
-    '#atlasHata{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:9001;max-width:520px;width:calc(100% - 32px);box-sizing:border-box;padding:22px 24px;background:#fff;color:#1b1e25;border:1px solid rgba(20,24,32,.15);border-radius:10px;box-shadow:0 8px 30px rgba(20,24,32,.12);font:15px/1.5 system-ui,-apple-system,sans-serif}' +
-    '#atlasHata h2{font:600 18px/1.3 Georgia,serif;margin:0 0 8px}#atlasHata p{margin:0 0 10px}#atlasHata a{color:#94583c}#atlasHata .ikinci{color:#62656f;font-size:13.5px;border-top:1px solid rgba(20,24,32,.1);padding-top:10px;margin-top:12px}';
+    '#atlasHata{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:9001;max-width:520px;width:calc(100% - 32px);box-sizing:border-box;padding:22px 24px;background:#fffdf8;color:#2a2420;border:1px solid rgba(52,36,22,.15);border-radius:10px;box-shadow:0 8px 30px rgba(52,36,22,.12);font:15px/1.5 system-ui,-apple-system,sans-serif}' +
+    '#atlasHata h2{font:600 18px/1.3 Georgia,serif;margin:0 0 8px}#atlasHata p{margin:0 0 10px}#atlasHata a{color:#94583c}#atlasHata .ikinci{color:#655b51;font-size:13.5px;border-top:1px solid rgba(52,36,22,.1);padding-top:10px;margin-top:12px}';
   var st = document.createElement('style'); st.appendChild(document.createTextNode(css));
   (document.head || document.documentElement).appendChild(st);
 

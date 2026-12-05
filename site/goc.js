@@ -51,7 +51,7 @@
   };
   const km = (a, b) => { const r = Math.PI / 180, dl = (b[1] - a[1]) * r, f = Math.cos(a[0] * r) * Math.cos(b[0] * r); return 6371 * Math.acos(Math.min(1, Math.sin(a[0] * r) * Math.sin(b[0] * r) + f * Math.cos(dl))); };
   const ekolOf = id => (typeof EKOL !== 'undefined' && EKOL[id]) || null;
-  const ekolRenk = id => (ekolOf(id) && typeof EKOL_RENK !== 'undefined' && EKOL_RENK[ekolOf(id)]) || '#8a8d97';
+  const ekolRenk = id => (ekolOf(id) && typeof EKOL_RENK !== 'undefined' && EKOL_RENK[ekolOf(id)]) || '#948a7f';
 
   let root, svg, gLand, gArcs, gHeads, gCity, W = 800, H = 500;
   let P = [], MOVES = [], PER_YEAR = [], MAXMV = 1;

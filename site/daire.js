@@ -429,7 +429,7 @@
   }
   const rowsOf = (n, MUT, INK) => { const lab = n.lab || {}; return [lab.a && [lab.a, 12, 500, MUT, 's'], [lab.b, 14.5, 600, INK, 'b'], lab.c && [lab.c, 11, 500, MUT, 's']].filter(Boolean); };
   function prewarm3(list) {   // küre ve etiket sprite'larını uçuş başlamadan, küçük parçalar halinde hazırla (ilk çizimde takılma olmasın)
-    const dk = isDark(), INK = dk ? '#eef0fb' : '#1b2033', MUT = dk ? '#a3a9c4' : '#646a80', HALO = dk ? '#121317' : '#f6f6f7'; let i = 0;
+    const dk = isDark(), INK = dk ? '#f1eadf' : '#2a2420', MUT = dk ? '#b3a796' : '#6f6356', HALO = dk ? '#1b1815' : '#f7f3ec'; let i = 0;
     const step = () => { for (let c = 0; c < 6 && i < list.length; c++, i++) { const n = list[i]; if (n.role !== 'c') rowsOf(n, MUT, INK).forEach(([t, sz, wt, col, st]) => rowSpr(t, sz, wt, col, HALO, st)); } if (i < list.length) setTimeout(step, 4); };
     step();
   }
@@ -600,7 +600,7 @@
   // ---- çizim ----
   function draw3d(B) {
     const th = isDark() ? 'd' : 'l'; if (th !== sprTheme) { sprTheme = th; Object.keys(SPR).forEach(k => delete SPR[k]); Object.keys(LBL).forEach(k => delete LBL[k]); }
-    const g = ctx, dk = th === 'd', INK = dk ? '#eef0fb' : '#1b2033', MUT = dk ? '#a3a9c4' : '#646a80', HALO = dk ? '#121317' : '#f6f6f7';
+    const g = ctx, dk = th === 'd', INK = dk ? '#f1eadf' : '#2a2420', MUT = dk ? '#b3a796' : '#6f6356', HALO = dk ? '#1b1815' : '#f7f3ec';
     g.setTransform(DPR, 0, 0, DPR, 0, 0); g.clearRect(0, 0, W, H);
     // dilimler ve yörüngeler (zemin düzleminde)
     CLUS.forEach(c => {
@@ -662,7 +662,7 @@
       g.globalAlpha = n.da;
       if (g.roundRect && !plain) {   // etiket rozeti: çizgiler yazının altından geçmesin
         const b = best.b; g.beginPath(); g.roundRect(b.x0, b.y0, b.x1 - b.x0, b.y1 - b.y0, 7 * k);
-        g.fillStyle = dk ? 'rgba(18,19,23,.82)' : 'rgba(255,255,255,.82)'; g.fill(); g.lineWidth = 1; g.strokeStyle = dk ? 'rgba(255,255,255,.07)' : 'rgba(20,24,32,.07)'; g.stroke();
+        g.fillStyle = dk ? 'rgba(18,19,23,.82)' : 'rgba(255,255,255,.82)'; g.fill(); g.lineWidth = 1; g.strokeStyle = dk ? 'rgba(255,255,255,.07)' : 'rgba(52,36,22,.07)'; g.stroke();
       }
       best.pl.forEach(p => g.drawImage(p.s.c, p.X + best.mx, p.Y + best.my, p.s.w * k, p.s.h * k));
     }
@@ -675,7 +675,7 @@
     if (kur) { const q = R * .92; g.rect(x - q, y - q, q * 2, q * 2); g.fillStyle = dk ? 'rgba(255,255,255,.05)' : 'rgba(255,255,255,.9)'; g.lineWidth = Math.max(.9, 1.15 * ss); g.strokeStyle = rgba(edge, .95); g.fill(); g.stroke(); return; }
     g.arc(x, y, R, 0, 6.2832);
     if (ctr) {
-      g.save(); g.shadowColor = dk ? 'rgba(0,0,0,.5)' : 'rgba(20,24,32,.16)'; g.shadowBlur = 26 * ss; g.shadowOffsetY = 8 * ss; g.fillStyle = dk ? '#1a1b21' : '#ffffff'; g.fill(); g.restore();
+      g.save(); g.shadowColor = dk ? 'rgba(0,0,0,.5)' : 'rgba(52,36,22,.16)'; g.shadowBlur = 26 * ss; g.shadowOffsetY = 8 * ss; g.fillStyle = dk ? '#24201c' : '#fffdf8'; g.fill(); g.restore();
       g.lineWidth = Math.max(1.4, 2.4 * ss); g.strokeStyle = rgba(edge, .9); g.stroke();
       g.lineWidth = Math.max(.8, ss); g.strokeStyle = rgba(edge, .35); g.beginPath(); g.arc(x, y, R + 8 * ss, 0, 6.2832); g.stroke();   // odak halkası
     } else {

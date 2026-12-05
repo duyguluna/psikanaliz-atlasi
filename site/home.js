@@ -92,7 +92,7 @@
       if (t0 == null) t0 = t;
       const p = REDUCE ? 1 : Math.min(1, (t - t0) / 3400), ep = 1 - Math.pow(1 - p, 3), Yc = A0 + ep * (A1 - A0);
       g.setTransform(DPR, 0, 0, DPR, 0, 0); g.clearRect(0, 0, W, H);
-      const cx = W / 2, cy = H / 2, R = Math.max(60, Math.min(W / 2 - 100, H / 2 - 30)), ink = dk() ? '#e8e9ee' : '#1b1e25', mut = dk() ? '#9ba1bd' : '#7d8398', lane = Math.max(9, R * .075);
+      const cx = W / 2, cy = H / 2, R = Math.max(60, Math.min(W / 2 - 100, H / 2 - 30)), ink = dk() ? '#ede6dc' : '#2a2420', mut = dk() ? '#ab9f90' : '#7d7266', lane = Math.max(9, R * .075);
       // kadran: çember, yıl çentikleri, on yıl etiketleri
       g.strokeStyle = mut; g.globalAlpha = .45; g.lineWidth = 1; g.beginPath(); g.arc(cx, cy, R, ang(A0), ang(A1)); g.stroke();
       g.font = `500 11px Newsreader, Georgia, serif`; g.textAlign = 'center'; g.fillStyle = mut;

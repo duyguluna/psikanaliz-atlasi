@@ -8,7 +8,7 @@
   let cross = false, auto = true, root, wrap, svg, cur = 'freud', up = 2, dn = 2, tur = 'hepsi', k = 1, hist = [], histI = -1, EDG = [], PAR = {}, CHI = {}, LAYOUT = null;
 
   const ekolOf = id => (typeof EKOL !== 'undefined' && EKOL[id]) || null;
-  const ekolRenk = id => (ekolOf(id) && typeof EKOL_RENK !== 'undefined' && EKOL_RENK[ekolOf(id)]) || '#9a9ca6';
+  const ekolRenk = id => (ekolOf(id) && typeof EKOL_RENK !== 'undefined' && EKOL_RENK[ekolOf(id)]) || '#9d9389';
   const yil = s => s ? String(s).replace('~', '').slice(0, 4) : '';
   const life = p => { const a = yil(p.dogum), b = yil(p.olum); return a || b ? `${a || '?'}–${b}` : ''; };
   const short = ad => ad.replace(/\s*\(.*?\)\s*/g, ' ').trim();

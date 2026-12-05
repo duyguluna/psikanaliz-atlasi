@@ -243,9 +243,9 @@ function buildElements() {
 }
 
 // Açık/koyu tema: haritanın gri tonları buradan okunur (tema değişince stil yeniden uygulanır)
-const PAL = {
-  light:{band:'#f2f2f2', alt:'#f8f8f8', shut:'#ececec', lbl:'#555', lblbg:'#ececec', tick:'#a8a8a8', ink:'#1a1a1a', bg:'#fafafa', hollow:'#fff', lj:'#9a9a9a', ljc:'#555', orgb:'#aaa', orgc:'#999', life:'#d4d4d4', lifeF:'#f0c2a3', yan:'#c8c8c8', move:'#8f8f8f', axis:'#fafafa', hl:'#9a9a9a', died:'#9a9a9a'},
-  dark: {band:'#1a1a1d', alt:'#151517', shut:'#222226', lbl:'#b5b5b5', lblbg:'#26262a', tick:'#66666c', ink:'#e8e8e8', bg:'#111113', hollow:'#111113', lj:'#7a7a80', ljc:'#aaa', orgb:'#77777d', orgc:'#8a8a90', life:'#3a3a40', lifeF:'#6b4a33', yan:'#46464c', move:'#8a8a92', axis:'#111113', hl:'#aaaaaa', died:'#7a7a80'}
+const PAL = {  // Tema A (2026-12-05): sıcak griler; eski nötr gri palet _gecici/tema-a-yedek/app.js
+  light:{band:'#f1ebe1', alt:'#f8f4ed', shut:'#ebe4d9', lbl:'#5a5047', lblbg:'#ebe4d9', tick:'#ab9f92', ink:'#2a2420', bg:'#f9f5ef', hollow:'#fffdf8', lj:'#9d9184', ljc:'#5a5047', orgb:'#ab9f92', orgc:'#9b8f82', life:'#d8cfc3', lifeF:'#f0c2a3', yan:'#cdc3b6', move:'#928678', axis:'#f9f5ef', hl:'#9d9184', died:'#9d9184'},
+  dark: {band:'#1f1b18', alt:'#191613', shut:'#28231f', lbl:'#b8ad9f', lblbg:'#2b2621', tick:'#6b6158', ink:'#ede6dc', bg:'#1a1714', hollow:'#1a1714', lj:'#7f7468', ljc:'#ada293', orgb:'#7b7064', orgc:'#8e8276', life:'#3d362f', lifeF:'#6b4a33', yan:'#4a4239', move:'#8e8276', axis:'#1a1714', hl:'#ada293', died:'#7f7468'}
 };
 let THEME = document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light';
 const P = k => () => PAL[THEME][k];

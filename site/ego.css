@@ -99,11 +99,11 @@
 .eg-lgd i { width:8px; height:8px; border-radius:50%; background:var(--c); }
 .eg-lgd em { color:var(--muted); font-style:normal; }
 
-#egoLife .cb0 { fill:#d9d9d9; } #egoLife .cb1 { fill:#c4c4c4; } #egoLife rect.cb0, #egoLife rect.cb1 { opacity:.6; }
-[data-theme=dark] #egoLife .cb0 { fill:#3a3a40; } [data-theme=dark] #egoLife .cb1 { fill:#2e2e33; }
+#egoLife .cb0 { fill:#ddd5ca; } #egoLife .cb1 { fill:#c9bfb2; } #egoLife rect.cb0, #egoLife rect.cb1 { opacity:.6; }
+[data-theme=dark] #egoLife .cb0 { fill:#3a332c; } [data-theme=dark] #egoLife .cb1 { fill:#2e2924; }
 [data-theme=dark] #egoLife rect.cb0, [data-theme=dark] #egoLife rect.cb1 { opacity:1; }
 [data-theme=dark] .eg-head .tag.warn { color:#f0a560; }
-[data-theme=dark] #egoSide .tabs button.on { background:#3a3a40; box-shadow:none; }
+[data-theme=dark] #egoSide .tabs button.on { background:#3a332c; box-shadow:none; }
 
 /* Dar ekran (telefon): liste açılır panel, çizim yerine liste, şerit yatay kaydırılır */
 .eg-mob, #egoMenu { display:none; }

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About — Atlas of the History of Psychoanalysis</title>
+<link rel="alternate" hreflang="tr" href="https://duyguluna.github.io/psikanaliz-atlasi/site/hakkinda.html">
+<link rel="alternate" hreflang="en" href="https://duyguluna.github.io/psikanaliz-atlasi/site/hakkinda.en.html">
+<meta name="description" content="Who prepares the Atlas of the History of Psychoanalysis, why and how; contact, citation and licence.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="About — Atlas of the History of Psychoanalysis">
+<meta property="og:description" content="Who prepares the Atlas of the History of Psychoanalysis, why and how; contact, citation and licence.">
+<meta property="og:url" content="https://duyguluna.github.io/psikanaliz-atlasi/site/hakkinda.en.html">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://duyguluna.github.io/psikanaliz-atlasi/site/og-en.png">
+<meta name="twitter:card" content="summary_large_image">
+<script>try { document.documentElement.dataset.theme = localStorage.getItem('atlasTheme') === 'dark' ? 'dark' : 'light'; } catch (e) {}</script>
+<link href="vendor/fonts/fonts.css" rel="stylesheet">
+<link rel="stylesheet" href="theme.css">
+<style>
+  body { margin:0; background:var(--bg); color:var(--text2); font:400 16px/1.7 'Inter',system-ui,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:48px 24px 96px; }
+  a { color:var(--accent); } .geri { font-size:14px; }
+  h1 { font:500 clamp(34px,5vw,48px)/1.08 'Newsreader',Georgia,serif; letter-spacing:-.02em; color:var(--ink); margin:18px 0 8px; }
+  h2 { font:500 25px/1.25 'Newsreader',Georgia,serif; color:var(--ink); margin:44px 0 8px; letter-spacing:-.005em; }
+  .lead { color:var(--text3); font-size:17px; margin:0 0 8px; }
+  .kutu { background:var(--card); border:1px solid var(--faint); border-radius:12px; padding:14px 18px; margin:14px 0; font-size:15px; }
+  .imza { font:500 20px/1.3 'Newsreader',Georgia,serif; color:var(--ink); } .imza span { display:block; font:400 14px/1.5 'Inter',sans-serif; color:var(--muted); }
+  ul { padding-left:20px; } li { margin:4px 0; }
+  :focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+</style>
+</head>
+<body>
+<main>
+<a class="geri" href="index.html?lang=en">← Back to the atlas</a>
+<a class="geri" href="hakkinda.html" lang="tr" style="margin-left:14px">Türkçe</a>
+<h1>About</h1>
+<p class="lead">The Atlas of the History of Psychoanalysis is an open data atlas showing the history of psychoanalysis from 1880 to the present through persons, institutions, texts, events and the relationships among them.</p>
+
+<h2>Who prepares it</h2>
+<div class="kutu"><p class="imza" style="margin:0">Duygu Gün<span>Psychologist · <a href="mailto:duygubgun@gmail.com">duygubgun@gmail.com</a></span></p></div>
+<p>The atlas is prepared and published by Duygu Gün. The choice of records, the source policy and the decisions taken where sources disagree are set out on the <a href="yontem.en.html">Method and limits</a> page.</p>
+
+<h2>Why</h2>
+<p>The history of psychoanalysis is largely a history of relationships: who analysed whom, who studied with whom, which institution was founded by whom, who moved where, who broke with whom. This information is scattered across books, dictionaries and institutional pages. The atlas gathers it in one place, together with its sources, and lets you look at the same data from different views: country lanes, person network, radial network, lineage tree, migration map, years, chronology and concepts.</p>
+<p>There is a separate view for the history of psychoanalysis in Turkey; periods for which sources are sparse are shown as gaps. The atlas was made with students, clinicians, researchers and curious readers interested in psychoanalysis in mind.</p>
+
+<h2>How</h2>
+<ul>
+<li>No record enters the atlas without a source: every person, institution, connection, event and text rests on at least one source.</li>
+<li>Each record states its confidence level (high, medium, disputed). Where sources disagree, this is not hidden but noted openly.</li>
+<li>For living persons, only published professional information is included.</li>
+<li>The atlas is selective and this is a preview version; there will be gaps and errors. Known limits are listed on the Method page.</li>
+</ul>
+<p id="sayilar"></p>
+
+<h2>Where to start</h2>
+<p>The <a href="anlatilar.en.html">guided stories</a> are a good way in: exile 1933–1945, the Controversial Discussions, Lacan and the IPA, psychoanalysis in Turkey. Or start from <a href="index.html?v=ego&amp;k=freud&amp;lang=en">Freud’s person network</a> and follow the connections.</p>
+
+<h2>Contact and corrections</h2>
+<p>For a wrong date, a missing relationship, or a person or source that should be in the atlas, write to <a href="mailto:duygubgun@gmail.com">duygubgun@gmail.com</a> or, if you have a GitHub account, use the <a href="https://github.com/duyguluna/psikanaliz-atlasi/issues/new/choose">correction form</a>. If you would like a record about yourself corrected or removed, just let us know.</p>
+
+<h2>Citation</h2>
+<div class="kutu" id="atif">Gun, Duygu. Psikanaliz Tarihi Atlası [Atlas of the History of Psychoanalysis]. Zenodo. https://doi.org/10.5281/zenodo.24842813</div>
+<p>For data downloads and citation formats, see <a href="yontem.en.html#veri">Download the data</a>.</p>
+
+<h2>Licence</h2>
+<p>Data: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; code: MIT. The pages and portraits used as sources keep their own rights and licences.</p>
+</main>
+<script>
+fetch('../data/atlas.json').then(r => r.json()).then(d => {
+  const m = d.meta;
+  document.getElementById('sayilar').textContent = `This version (${m.surum.replace('onizleme', 'preview')}) contains ${d.kisiler.length} persons, ${d.kurumlar.length} institutions, ${d.metinler.length} texts, ${d.olaylar.length} events and ${d.baglantilar.length} connections.`;
+  if (m.atif_en || m.atif) document.getElementById('atif').textContent = m.atif_en || m.atif;
+}).catch(() => {});
+</script>
+<script data-goatcounter="https://duyguluna.goatcounter.com/count" async src="vendor/goatcounter-count.js"></script>
+</body>
+</html>

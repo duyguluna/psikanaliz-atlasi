@@ -69,11 +69,11 @@ function trNode(n) {
 }
 const ATT = ['title', 'placeholder', 'aria-label', 'alt'];
 function trAttr(el) {
-  if (el.tagName === 'A' && /^yontem\.html/.test(el.getAttribute('href') || '')) el.setAttribute('href', el.getAttribute('href').replace('yontem.html', 'yontem.en.html'));
+  if (el.tagName === 'A' && /^(yontem|hakkinda|anlatilar)\.html/.test(el.getAttribute('href') || '')) el.setAttribute('href', el.getAttribute('href').replace(/^(yontem|hakkinda|anlatilar)\.html/, '$1.en.html'));
   for (const a of ATT) { const v = el.getAttribute && el.getAttribute(a); if (v) { const t = trStr(v.trim()); if (t && t !== v) el.setAttribute(a, t); } }
 }
 function trTree(root) {
-  if (root.nodeType === 1) { trAttr(root); root.querySelectorAll('[title],[placeholder],[aria-label],[alt],a[href^="yontem"]').forEach(trAttr); }
+  if (root.nodeType === 1) { trAttr(root); root.querySelectorAll('[title],[placeholder],[aria-label],[alt],a[href^="yontem"],a[href^="hakkinda"],a[href^="anlatilar"]').forEach(trAttr); }
   const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT); let n;
   while ((n = w.nextNode())) trNode(n);
 }
@@ -82,7 +82,7 @@ if (LANG === 'en') {
   document.addEventListener('DOMContentLoaded', () => {
     document.title = EN[document.title] || document.title;
     const md = document.querySelector('meta[name="description"]'); if (md) md.content = 'People, institutions, texts and connections in the history of psychoanalysis, 1880–2026: a sourced data atlas with its limits stated.';
-    document.querySelectorAll('a[href^="yontem.html"]').forEach(a => a.setAttribute('href', a.getAttribute('href').replace('yontem.html', 'yontem.en.html')));
+    document.querySelectorAll('a[href^="yontem.html"],a[href^="hakkinda.html"],a[href^="anlatilar.html"]').forEach(a => a.setAttribute('href', a.getAttribute('href').replace(/^(yontem|hakkinda|anlatilar)\.html/, '$1.en.html')));
     trTree(document.body);
     new MutationObserver(ms => ms.forEach(m => {
       if (m.type === 'characterData') trNode(m.target);

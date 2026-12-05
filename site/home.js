@@ -214,7 +214,7 @@
         </div>
       </section>
 
-      <footer class="hm-foot"><span>Psikanaliz Tarihi Atlası</span><a href="#" lang="${LANG === 'en' ? 'tr' : 'en'}" onclick="langToggle();return false">${LANG === 'en' ? 'Türkçe' : 'English'}</a><a data-v="tl">Kronoloji</a><a data-v="yil">Yıllar</a><a data-v="net">Ülke şeritleri</a><a data-v="ego">Kişi ağı</a><a data-v="goc">Göç</a><a data-v="soy">Soy ağacı</a><a href="yontem.html">Yöntem ve sınırlar</a></footer>
+      <footer class="hm-foot"><span>Psikanaliz Tarihi Atlası</span><a href="#" lang="${LANG === 'en' ? 'tr' : 'en'}" onclick="langToggle();return false">${LANG === 'en' ? 'Türkçe' : 'English'}</a><a data-v="tl">Kronoloji</a><a data-v="yil">Yıllar</a><a data-v="net">Ülke şeritleri</a><a data-v="ego">Kişi ağı</a><a data-v="goc">Göç</a><a data-v="soy">Soy ağacı</a><a href="yontem.html">Yöntem ve sınırlar</a><a href="${LANG === 'en' ? 'hakkinda.en.html' : 'hakkinda.html'}">${LANG === 'en' ? 'About' : 'Hakkında'}</a></footer>
     </div>`;
     document.body.appendChild(root);
 

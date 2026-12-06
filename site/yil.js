@@ -114,7 +114,7 @@
         <button id="ylSpeed" title="Hız">1×</button>
         <label class="yl-sk"><input type="checkbox" id="ylSkip" checked> boş yılları atla</label>
       </div>
-      <div class="yl-sparkwrap" title="Yıllara göre kayıt yoğunluğu (olay + kuruluş + metin + göç + yeni bağlantı). Tıklayıp sürükleyin.">${sparkSvg()}<div class="yl-sparknote">Çubuk yüksekliği = o yıl atlasta kayıtlı olay, kuruluş, metin, göç ve yeni bağlantı sayısı. Yoğunluk kaynak kapsamını da yansıtır: 1970 sonrası kayıtlar seyrektir.</div></div>
+      <div class="yl-sparkwrap" title="Yıllara göre kayıt yoğunluğu (olay + kuruluş + metin + göç + yeni bağlantı). Tıklayıp sürükleyin.">${sparkSvg()}<div class="yl-sparknote">Çubuk yüksekliği = o yıl atlasta kayıtlı olay, kuruluş, metin, göç ve başlangıç yılı bilinen yeni bağlantı sayısı. Yoğunluk kaynak kapsamını da yansıtır: 1970 sonrası kayıtlar seyrektir.</div></div>
       <div class="yl-grid"><div class="yl-card" id="ylCard"></div><div class="yl-card" id="ylWorld"></div></div>`;
     const rg = document.getElementById('ylRange');
     rg.oninput = () => setYear(+rg.value);

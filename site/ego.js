@@ -201,8 +201,8 @@
     [[born, isOrg ? 'Kuruluş' : 'Doğum'], [died, isOrg ? 'Kapanış' : 'Ölüm']].forEach(([y, t]) => { if (y) ax += `<g class="mk"${tp(t, String(y))}><circle class="hit" cx="${sx(y)}" cy="${ay}" r="7"/><circle class="sh" cx="${sx(y)}" cy="${ay}" r="4.5" fill="var(--ink)"/></g>`; });
     yy = ay + 22;
     const lgd = Object.entries(REL).filter(([rk]) => bonds.some(x => (['kurucu', 'uyelik'].includes(x.b.tur) ? 'kurum' : x.b.tur) === rk)).map(([, r]) => `<span style="--c:${r.renk}"><i></i>${r.ad}</span>`).join('');
-    return `<details class="eg-sec eg-fold"${lifeOpen ? ' open' : ''} ontoggle="egoLife(this.open)"><summary>Yaşam şeridi <span>${y0 + 1}–${y1 - 1} · ${bonds.length} ilişki${evs.length ? ' · ' + evs.length + ' olay' : ''}${works.length ? ' · ' + works.length + ' metin' : ''}</span></summary><p class="eg-hint">Üstüne gelince ayrıntı görünür; ilişki noktasına tıklayınca o kişiye geçersin.</p><div class="eg-lifewrap" onmouseover="egoTip(event)" onmouseleave="egoTip(event)" onclick="egoTip(event)"><div class="eg-scroll"><svg id="egoLife" viewBox="0 0 ${W} ${yy}" xmlns="http://www.w3.org/2000/svg">${bg}${gl}${fg}${ax}</svg></div><div class="eg-tip" hidden></div></div>
-      <div class="eg-lgd">${lgd}${noYear ? `<em>${noYear} bağın yılı yok</em>` : ''}</div></details>`;
+    return `<details class="eg-sec eg-fold"${lifeOpen ? ' open' : ''} ontoggle="egoLife(this.open)"><summary>Yaşam şeridi <span>${y0 + 1}–${y1 - 1} · ${bonds.length + noYear} ilişki${evs.length ? ' · ' + evs.length + ' olay' : ''}${works.length ? ' · ' + works.length + ' metin' : ''}</span></summary><p class="eg-hint">Üstüne gelince ayrıntı görünür; ilişki noktasına tıklayınca o kişiye geçersin.</p><div class="eg-lifewrap" onmouseover="egoTip(event)" onmouseleave="egoTip(event)" onclick="egoTip(event)"><div class="eg-scroll"><svg id="egoLife" viewBox="0 0 ${W} ${yy}" xmlns="http://www.w3.org/2000/svg">${bg}${gl}${fg}${ax}</svg></div><div class="eg-tip" hidden></div></div>
+      <div class="eg-lgd">${lgd}${noYear ? `<em>${noYear} bağın yılı yok, şeritte gösterilmez</em>` : ''}</div></details>`;
   }
 
 

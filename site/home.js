@@ -51,11 +51,18 @@
     });
     return {W, H, bands, T};
   }
+  // Yol: kişi ağındaki yol bulucuyla aynı ağırlıklar (ego.js COST; kurucu/üyelik bağları sayılmaz), tıklanınca aynı yol açılsın
+  const COST = {analiz:1, hocalik:1, supervizyon:1.1, aile:2, tedavi:1, isbirligi:1.3, kopus:1.5, etki:1.6, ceviri:1.8};
   const route = (DV, a, b) => {
     if (!byId[a] || !byId[b]) return null;
-    const prev = {[a]: null}, q = [a];
-    while (q.length) { const u = q.shift(); if (u === b) break; (DV.adjP[u] ? [...DV.adjP[u]] : []).forEach(v => { if (!(v in prev)) { prev[v] = u; q.push(v); } }); }
-    if (!(b in prev)) return null; const path = []; for (let u = b; u != null; u = prev[u]) path.unshift(u); return path;
+    const adj = {}; D.baglantilar.forEach(x => { if (x.tur === 'kurucu' || x.tur === 'uyelik' || !byId[x.kaynak] || !byId[x.hedef]) return; (adj[x.kaynak] ||= []).push([x.hedef, x.tur]); (adj[x.hedef] ||= []).push([x.kaynak, x.tur]); });
+    const dist = {[a]: 0}, prev = {}, done = new Set(), open = new Set([a]);
+    while (open.size) {
+      let u = null; open.forEach(n => { if (u === null || dist[n] < dist[u]) u = n; });
+      open.delete(u); if (u === b) break; done.add(u);
+      (adj[u] || []).forEach(([v, t]) => { if (done.has(v)) return; const d = dist[u] + (COST[t] || 2); if (dist[v] === undefined || d < dist[v]) { dist[v] = d; prev[v] = u; open.add(v); } });
+    }
+    if (dist[b] === undefined) return null; const path = [b]; while (path[0] !== a) path.unshift(prev[path[0]]); return path;
   };
 
   const nm = id => { const l = short(byId[id].ad), c = short(byId.freud.ad); if (l !== c) return l; const f = byId[id].ad.replace(/\s*\(.*\)\s*$/, '').split(/\s+/)[0]; return f[0] + '. ' + l; };
@@ -205,8 +212,8 @@
       <section class="hm-sec">
         <div class="hm-h rv"><span>${kEn ? 'The women of psychoanalysis' : 'Psikanalizin kadınları'}</span><h2>${kEn ? 'Founders, theorists, pioneers' : 'Kurucular, kuramcılar, öncüler'}</h2>
           <p class="kd-in" style="margin-bottom:12px">${kEn
-            ? `Women have been part of psychoanalysis since its first generation. In 1910 ${kA('hilferding')} became the first woman member of the Vienna Psychoanalytic Society; ${kA('spielrein')}’s best-known paper is regarded as a forerunner of Freud’s concept of the death drive. Child analysis is largely the work of women: ${kA('hug-hellmuth')} is considered the first child analyst, and the debate between ${kA('klein')} and ${kA('anna-freud')}, which began at the 1927 symposium on child analysis in London, ended in 1946 with three separate training groups in the British Psychoanalytical Society.`
-            : `Kadınlar psikanalizde ilk kuşaktan beri var. ${kA('hilferding')} 1910'da Viyana Psikanaliz Cemiyeti'nin ilk kadın üyesi oldu; ${kA('spielrein')}'in en bilinen makalesi, Freud'un ölüm dürtüsü kavramının habercisi sayılır. Çocuk analizi büyük ölçüde kadınların eseridir: ${kA('hug-hellmuth')} ilk çocuk analisti kabul edilir; ${kA('klein')} ile ${kA('anna-freud')} arasında 1927'de Londra'daki çocuk analizi sempozyumunda başlayan tartışma, 1946'da İngiliz Psikanaliz Derneği'nde üç ayrı eğitim grubunun kurulmasıyla sonuçlandı.`}</p>
+            ? `Women have been part of psychoanalysis since its first generation. In 1910 ${kA('hilferding')} became the first woman member of the Vienna Psychoanalytic Society; ${kA('spielrein')}’s best-known paper is regarded as a forerunner of Freud’s concept of the death drive. Child analysis is largely the work of women: ${kA('hug-hellmuth')} is considered the first child analyst, and the debate between ${kA('klein')} and ${kA('anna-freud')}, which began at the 1927 symposium on child analysis in London, ended in 1946 with the British Psychoanalytical Society dividing into three groups (Kleinians, Anna Freudians and Independents).`
+            : `Kadınlar psikanalizde ilk kuşaktan beri var. ${kA('hilferding')} 1910'da Viyana Psikanaliz Cemiyeti'nin ilk kadın üyesi oldu; ${kA('spielrein')}'in en bilinen makalesi, Freud'un ölüm dürtüsü kavramının habercisi sayılır. Çocuk analizi büyük ölçüde kadınların eseridir: ${kA('hug-hellmuth')} ilk çocuk analisti kabul edilir; ${kA('klein')} ile ${kA('anna-freud')} arasında 1927'de Londra'daki çocuk analizi sempozyumunda başlayan tartışma, 1946'da İngiliz Psikanaliz Derneği'nin üç gruba (Klein'cılar, Anna Freud'cular ve Bağımsızlar) ayrılmasıyla sonuçlandı.`}</p>
           <p>${kEn
             ? `There are <b>${KW.length} women</b> in the atlas: ${kP0}% of the ${kBil} people whose gender is stated in sources. ${kSabit ? 'The share hardly changes across generations' : 'The share changes across generations'}: ${kP1}% of those born before 1900, ${kP2}% of those born 1900–1950.`
             : `Atlasta <b>${KW.length} kadın</b> var; cinsiyeti kaynaklarda belirtilen ${kBil} kişi içinde payları yüzde ${kP0}. ${kSabit ? 'Bu pay kuşaklar boyunca pek değişmez' : 'Bu pay kuşaktan kuşağa değişir'}: 1900'den önce doğanlarda yüzde ${kP1}, 1900–1950 arasında doğanlarda yüzde ${kP2}.`}</p></div>

@@ -3,7 +3,7 @@
  "surum": "1.4",
  "tarih": "2026-12-06",
  "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html",
- "lisans": "CC BY 4.0",
+ "lisans": "Rehber metni ve veri CC BY 4.0; alıntılanan kaynak metinler kendi telif koşullarına tabidir.",
  "atlas_doi": "10.5281/zenodo.24842813",
  "aciklama": "maddeler: alt bölümler ve kaynak sayıları; kaynakca: girdiler (grup: birincil/ikincil/aktarilan) ve rehberde geçtiği bölümler; atiflar: bölüm-kaynak-sayfa satırları (tur: birincil/ikincil/aktarilan/sozlukten/kontrol).",
  "maddeler": [

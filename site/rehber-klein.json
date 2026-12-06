@@ -1,0 +1,7679 @@
+{
+ "rehber": "Melanie Klein: derin rehber",
+ "surum": "1.4",
+ "tarih": "2026-12-06",
+ "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html",
+ "lisans": "CC BY 4.0",
+ "atlas_doi": "10.5281/zenodo.24842813",
+ "aciklama": "maddeler: alt bölümler ve kaynak sayıları; kaynakca: girdiler (grup: birincil/ikincil/aktarilan) ve rehberde geçtiği bölümler; atiflar: bölüm-kaynak-sayfa satırları (tur: birincil/ikincil/aktarilan/sozlukten/kontrol).",
+ "maddeler": [
+  {
+   "id": "k-1-1",
+   "numara": "1.1",
+   "baslik": "Viyana ve aile",
+   "ingilizce": "",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-1-1",
+   "klein_metinleri": [],
+   "ilgili": [],
+   "sayilar": {
+    "birincil_sayfali": 0,
+    "sozlukten": 3,
+    "aktarilan_eser": 0,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 1.1 Viyana ve aile (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-1-1"
+  },
+  {
+   "id": "k-1-2",
+   "numara": "1.2",
+   "baslik": "Budapeşte: Ferenczi",
+   "ingilizce": "",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-1-2",
+   "klein_metinleri": [
+    "kc-klein-1932"
+   ],
+   "ilgili": [],
+   "sayilar": {
+    "birincil_sayfali": 1,
+    "sozlukten": 3,
+    "aktarilan_eser": 1,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 1.2 Budapeşte: Ferenczi (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-1-2"
+  },
+  {
+   "id": "k-1-3",
+   "numara": "1.3",
+   "baslik": "Berlin: Abraham ve oyun tekniği",
+   "ingilizce": "",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-1-3",
+   "klein_metinleri": [
+    "kc-klein-1932"
+   ],
+   "ilgili": [],
+   "sayilar": {
+    "birincil_sayfali": 2,
+    "sozlukten": 3,
+    "aktarilan_eser": 0,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 1.3 Berlin: Abraham ve oyun tekniği (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-1-3"
+  },
+  {
+   "id": "k-1-4",
+   "numara": "1.4",
+   "baslik": "Londra: depresif konum",
+   "ingilizce": "",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-1-4",
+   "klein_metinleri": [
+    "kc-klein-1932"
+   ],
+   "ilgili": [],
+   "sayilar": {
+    "birincil_sayfali": 1,
+    "sozlukten": 7,
+    "aktarilan_eser": 0,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 1.4 Londra: depresif konum (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-1-4"
+  },
+  {
+   "id": "k-1-5",
+   "numara": "1.5",
+   "baslik": "Tartışmalı Görüşmeler",
+   "ingilizce": "",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-1-5",
+   "klein_metinleri": [],
+   "ilgili": [
+    "k-3-1"
+   ],
+   "sayilar": {
+    "birincil_sayfali": 0,
+    "sozlukten": 3,
+    "aktarilan_eser": 0,
+    "kontrol_bekliyor": 1
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 1.5 Tartışmalı Görüşmeler (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-1-5"
+  },
+  {
+   "id": "k-1-6",
+   "numara": "1.6",
+   "baslik": "Son yıllar",
+   "ingilizce": "",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-1-6",
+   "klein_metinleri": [],
+   "ilgili": [],
+   "sayilar": {
+    "birincil_sayfali": 0,
+    "sozlukten": 2,
+    "aktarilan_eser": 1,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 1.6 Son yıllar (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-1-6"
+  },
+  {
+   "id": "k-1-7",
+   "numara": "1.7",
+   "baslik": "Hayatı kurama bağlarken dikkat",
+   "ingilizce": "",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-1-7",
+   "klein_metinleri": [],
+   "ilgili": [],
+   "sayilar": {
+    "birincil_sayfali": 0,
+    "sozlukten": 0,
+    "aktarilan_eser": 0,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 1.7 Hayatı kurama bağlarken dikkat (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-1-7"
+  },
+  {
+   "id": "k-2-1",
+   "numara": "2.1",
+   "baslik": "Doğuşu",
+   "ingilizce": "",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-2-1",
+   "klein_metinleri": [
+    "kc-klein-1927",
+    "kc-klein-1932",
+    "kc-klein-1945"
+   ],
+   "ilgili": [
+    "k-1-3"
+   ],
+   "sayilar": {
+    "birincil_sayfali": 4,
+    "sozlukten": 4,
+    "aktarilan_eser": 1,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 2.1 Doğuşu (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-2-1"
+  },
+  {
+   "id": "k-2-2",
+   "numara": "2.2",
+   "baslik": "Oda ve malzeme",
+   "ingilizce": "",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-2-2",
+   "klein_metinleri": [
+    "kc-klein-1927",
+    "kc-klein-1932"
+   ],
+   "ilgili": [],
+   "sayilar": {
+    "birincil_sayfali": 5,
+    "sozlukten": 1,
+    "aktarilan_eser": 0,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 2.2 Oda ve malzeme (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-2-2"
+  },
+  {
+   "id": "k-2-3",
+   "numara": "2.3",
+   "baslik": "İlkeler",
+   "ingilizce": "",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-2-3",
+   "klein_metinleri": [
+    "kc-klein-1926",
+    "kc-klein-1927"
+   ],
+   "ilgili": [],
+   "sayilar": {
+    "birincil_sayfali": 16,
+    "sozlukten": 0,
+    "aktarilan_eser": 0,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 2.3 İlkeler (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-2-3"
+  },
+  {
+   "id": "k-2-4",
+   "numara": "2.4",
+   "baslik": "Rol dağılımı ve kişileştirme",
+   "ingilizce": "",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-2-4",
+   "klein_metinleri": [
+    "kc-klein-1926",
+    "kc-klein-1929"
+   ],
+   "ilgili": [
+    "k-3-2",
+    "k-3-4",
+    "k-3-14"
+   ],
+   "sayilar": {
+    "birincil_sayfali": 6,
+    "sozlukten": 0,
+    "aktarilan_eser": 0,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 2.4 Rol dağılımı ve kişileştirme (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-2-4"
+  },
+  {
+   "id": "k-2-5",
+   "numara": "2.5",
+   "baslik": "Anna Freud'la tartışma",
+   "ingilizce": "",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-2-5",
+   "klein_metinleri": [
+    "kc-klein-1927"
+   ],
+   "ilgili": [],
+   "sayilar": {
+    "birincil_sayfali": 9,
+    "sozlukten": 1,
+    "aktarilan_eser": 0,
+    "kontrol_bekliyor": 1
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 2.5 Anna Freud'la tartışma (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-2-5"
+  },
+  {
+   "id": "k-2-6",
+   "numara": "2.6",
+   "baslik": "Sık karıştırılanlar",
+   "ingilizce": "",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-2-6",
+   "klein_metinleri": [
+    "kc-klein-1926",
+    "kc-klein-1927"
+   ],
+   "ilgili": [],
+   "sayilar": {
+    "birincil_sayfali": 4,
+    "sozlukten": 0,
+    "aktarilan_eser": 0,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 2.6 Sık karıştırılanlar (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-2-6"
+  },
+  {
+   "id": "k-3-1",
+   "numara": "3.1",
+   "baslik": "Bilinçdışı fantezi",
+   "ingilizce": "unconscious phantasy",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-1",
+   "klein_metinleri": [
+    "kc-klein-1959"
+   ],
+   "ilgili": [],
+   "sayilar": {
+    "birincil_sayfali": 5,
+    "sozlukten": 8,
+    "aktarilan_eser": 4,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 3.1 Bilinçdışı fantezi (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-1"
+  },
+  {
+   "id": "k-3-2",
+   "numara": "3.2",
+   "baslik": "Bölme",
+   "ingilizce": "splitting",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-2",
+   "klein_metinleri": [
+    "kc-klein-1946",
+    "kc-klein-1959"
+   ],
+   "ilgili": [
+    "k-3-3"
+   ],
+   "sayilar": {
+    "birincil_sayfali": 7,
+    "sozlukten": 4,
+    "aktarilan_eser": 1,
+    "kontrol_bekliyor": 1
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 3.2 Bölme (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-2"
+  },
+  {
+   "id": "k-3-3",
+   "numara": "3.3",
+   "baslik": "Paranoid-şizoid konum",
+   "ingilizce": "paranoid-schizoid position",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-3",
+   "klein_metinleri": [
+    "kc-klein-1935",
+    "kc-klein-1946",
+    "kc-klein-1946-1952",
+    "kc-klein-1959"
+   ],
+   "ilgili": [
+    "k-3-2"
+   ],
+   "sayilar": {
+    "birincil_sayfali": 12,
+    "sozlukten": 6,
+    "aktarilan_eser": 0,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 3.3 Paranoid-şizoid konum (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-3"
+  },
+  {
+   "id": "k-3-4",
+   "numara": "3.4",
+   "baslik": "Yansıtmalı özdeşim",
+   "ingilizce": "projective identification",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-4",
+   "klein_metinleri": [
+    "kc-klein-1946",
+    "kc-klein-1946-1952",
+    "kc-klein-1959"
+   ],
+   "ilgili": [],
+   "sayilar": {
+    "birincil_sayfali": 7,
+    "sozlukten": 3,
+    "aktarilan_eser": 6,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 3.4 Yansıtmalı özdeşim (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-4"
+  },
+  {
+   "id": "k-3-5",
+   "numara": "3.5",
+   "baslik": "Depresif konum",
+   "ingilizce": "depressive position",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-5",
+   "klein_metinleri": [
+    "kc-klein-1935",
+    "kc-klein-1940",
+    "kc-klein-1959"
+   ],
+   "ilgili": [
+    "k-3-6",
+    "k-3-7",
+    "k-3-8",
+    "k-3-3"
+   ],
+   "sayilar": {
+    "birincil_sayfali": 11,
+    "sozlukten": 5,
+    "aktarilan_eser": 0,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 3.5 Depresif konum (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-5"
+  },
+  {
+   "id": "k-3-6",
+   "numara": "3.6",
+   "baslik": "Onarım",
+   "ingilizce": "reparation",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-6",
+   "klein_metinleri": [
+    "kc-klein-1935",
+    "kc-klein-1940",
+    "kc-klein-1959"
+   ],
+   "ilgili": [
+    "k-3-7",
+    "k-3-1"
+   ],
+   "sayilar": {
+    "birincil_sayfali": 7,
+    "sozlukten": 0,
+    "aktarilan_eser": 0,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 3.6 Onarım (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-6"
+  },
+  {
+   "id": "k-3-7",
+   "numara": "3.7",
+   "baslik": "Manik savunma",
+   "ingilizce": "manic defence",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-7",
+   "klein_metinleri": [
+    "kc-klein-1935",
+    "kc-klein-1940"
+   ],
+   "ilgili": [
+    "k-3-6"
+   ],
+   "sayilar": {
+    "birincil_sayfali": 8,
+    "sozlukten": 0,
+    "aktarilan_eser": 0,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 3.7 Manik savunma (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-7"
+  },
+  {
+   "id": "k-3-8",
+   "numara": "3.8",
+   "baslik": "Yas",
+   "ingilizce": "mourning",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-8",
+   "klein_metinleri": [
+    "kc-klein-1940"
+   ],
+   "ilgili": [],
+   "sayilar": {
+    "birincil_sayfali": 15,
+    "sozlukten": 0,
+    "aktarilan_eser": 0,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 3.8 Yas (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-8"
+  },
+  {
+   "id": "k-3-9",
+   "numara": "3.9",
+   "baslik": "Haset",
+   "ingilizce": "envy",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-9",
+   "klein_metinleri": [
+    "kc-klein-1957",
+    "kc-klein-1959"
+   ],
+   "ilgili": [
+    "k-3-11"
+   ],
+   "sayilar": {
+    "birincil_sayfali": 21,
+    "sozlukten": 4,
+    "aktarilan_eser": 4,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 3.9 Haset (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-9"
+  },
+  {
+   "id": "k-3-10",
+   "numara": "3.10",
+   "baslik": "Şükran",
+   "ingilizce": "gratitude",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-10",
+   "klein_metinleri": [
+    "kc-klein-1957",
+    "kc-klein-1959"
+   ],
+   "ilgili": [
+    "k-3-9",
+    "k-3-6"
+   ],
+   "sayilar": {
+    "birincil_sayfali": 12,
+    "sozlukten": 2,
+    "aktarilan_eser": 0,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 3.10 Şükran (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-10"
+  },
+  {
+   "id": "k-3-11",
+   "numara": "3.11",
+   "baslik": "Açgözlülük",
+   "ingilizce": "greed",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-11",
+   "klein_metinleri": [
+    "kc-klein-1957",
+    "kc-klein-1959"
+   ],
+   "ilgili": [],
+   "sayilar": {
+    "birincil_sayfali": 10,
+    "sozlukten": 0,
+    "aktarilan_eser": 0,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 3.11 Açgözlülük (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-11"
+  },
+  {
+   "id": "k-3-12",
+   "numara": "3.12",
+   "baslik": "İç nesneler",
+   "ingilizce": "internal objects",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-12",
+   "klein_metinleri": [
+    "kc-klein-1935",
+    "kc-klein-1940",
+    "kc-klein-1959"
+   ],
+   "ilgili": [
+    "k-3-15",
+    "k-3-8"
+   ],
+   "sayilar": {
+    "birincil_sayfali": 11,
+    "sozlukten": 3,
+    "aktarilan_eser": 0,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 3.12 İç nesneler (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-12"
+  },
+  {
+   "id": "k-3-13",
+   "numara": "3.13",
+   "baslik": "Kısmi nesne ve bütün nesne",
+   "ingilizce": "part-object, whole object",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-13",
+   "klein_metinleri": [
+    "kc-klein-1935"
+   ],
+   "ilgili": [
+    "k-3-5"
+   ],
+   "sayilar": {
+    "birincil_sayfali": 6,
+    "sozlukten": 2,
+    "aktarilan_eser": 1,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 3.13 Kısmi nesne ve bütün nesne (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-13"
+  },
+  {
+   "id": "k-3-14",
+   "numara": "3.14",
+   "baslik": "İçe alma ve yansıtma",
+   "ingilizce": "introjection, projection",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-14",
+   "klein_metinleri": [
+    "kc-klein-1935",
+    "kc-klein-1946",
+    "kc-klein-1952",
+    "kc-klein-1959"
+   ],
+   "ilgili": [
+    "k-3-1",
+    "k-3-4"
+   ],
+   "sayilar": {
+    "birincil_sayfali": 13,
+    "sozlukten": 1,
+    "aktarilan_eser": 3,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 3.14 İçe alma ve yansıtma (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-14"
+  },
+  {
+   "id": "k-3-15",
+   "numara": "3.15",
+   "baslik": "Zulmedici kaygı",
+   "ingilizce": "persecutory anxiety",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-15",
+   "klein_metinleri": [
+    "kc-klein-1935",
+    "kc-klein-1940",
+    "kc-klein-1946",
+    "kc-klein-1952",
+    "kc-klein-1957",
+    "kc-klein-1959"
+   ],
+   "ilgili": [
+    "k-3-3",
+    "k-3-5"
+   ],
+   "sayilar": {
+    "birincil_sayfali": 11,
+    "sozlukten": 2,
+    "aktarilan_eser": 0,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 3.15 Zulmedici kaygı (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-15"
+  },
+  {
+   "id": "k-3-16",
+   "numara": "3.16",
+   "baslik": "Süperego",
+   "ingilizce": "superego",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-16",
+   "klein_metinleri": [
+    "kc-klein-1933",
+    "kc-klein-1945"
+   ],
+   "ilgili": [
+    "k-3-5"
+   ],
+   "sayilar": {
+    "birincil_sayfali": 15,
+    "sozlukten": 5,
+    "aktarilan_eser": 0,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 3.16 Süperego (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-16"
+  },
+  {
+   "id": "k-3-17",
+   "numara": "3.17",
+   "baslik": "Simge oluşumu",
+   "ingilizce": "symbol formation",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-17",
+   "klein_metinleri": [
+    "kc-klein-1930"
+   ],
+   "ilgili": [],
+   "sayilar": {
+    "birincil_sayfali": 10,
+    "sozlukten": 6,
+    "aktarilan_eser": 0,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 3.17 Simge oluşumu (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-17"
+  },
+  {
+   "id": "k-3-18",
+   "numara": "3.18",
+   "baslik": "Oedipus kompleksinin erken evreleri",
+   "ingilizce": "early stages of the Oedipus complex",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-18",
+   "klein_metinleri": [
+    "kc-klein-1928",
+    "kc-klein-1933",
+    "kc-klein-1945"
+   ],
+   "ilgili": [
+    "k-3-16",
+    "k-3-6"
+   ],
+   "sayilar": {
+    "birincil_sayfali": 25,
+    "sozlukten": 6,
+    "aktarilan_eser": 0,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 3.18 Oedipus kompleksinin erken evreleri (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-18"
+  },
+  {
+   "id": "k-3-19",
+   "numara": "3.19",
+   "baslik": "Sevgi ve nefret, ambivalans",
+   "ingilizce": "love and hate, ambivalence",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-19",
+   "klein_metinleri": [
+    "kc-klein-1935",
+    "kc-klein-1940",
+    "kc-klein-1945",
+    "kc-klein-1946-1952",
+    "kc-klein-1952",
+    "kc-klein-1957"
+   ],
+   "ilgili": [
+    "k-3-5",
+    "k-3-8",
+    "k-3-18",
+    "k-3-9",
+    "k-3-10"
+   ],
+   "sayilar": {
+    "birincil_sayfali": 27,
+    "sozlukten": 6,
+    "aktarilan_eser": 0,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 3.19 Sevgi ve nefret, ambivalans (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-19"
+  },
+  {
+   "id": "k-3-20",
+   "numara": "3.20",
+   "baslik": "Aktarım ve \"bütün durumlar\"",
+   "ingilizce": "transference, total situations",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-20",
+   "klein_metinleri": [
+    "kc-klein-1946-1952",
+    "kc-klein-1952",
+    "kc-klein-1957"
+   ],
+   "ilgili": [
+    "k-3-19",
+    "k-3-18",
+    "k-3-24",
+    "k-2-3",
+    "k-3-2",
+    "k-3-9",
+    "k-6-5",
+    "k-6-1",
+    "k-6-4",
+    "k-2-5"
+   ],
+   "sayilar": {
+    "birincil_sayfali": 23,
+    "sozlukten": 3,
+    "aktarilan_eser": 3,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 3.20 Aktarım ve \"bütün durumlar\" (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-20"
+  },
+  {
+   "id": "k-3-21",
+   "numara": "3.21",
+   "baslik": "Ölüm dürtüsü",
+   "ingilizce": "death instinct",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-21",
+   "klein_metinleri": [
+    "kc-klein-1932",
+    "kc-klein-1946-1952",
+    "kc-klein-1952",
+    "kc-klein-1957"
+   ],
+   "ilgili": [
+    "k-3-15",
+    "k-3-2",
+    "k-3-3",
+    "k-3-24",
+    "k-3-19",
+    "k-3-20",
+    "k-3-9",
+    "k-3-16",
+    "k-7-3"
+   ],
+   "sayilar": {
+    "birincil_sayfali": 17,
+    "sozlukten": 10,
+    "aktarilan_eser": 8,
+    "kontrol_bekliyor": 1
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 3.21 Ölüm dürtüsü (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-21"
+  },
+  {
+   "id": "k-3-22",
+   "numara": "3.22",
+   "baslik": "Epistemofilik dürtü",
+   "ingilizce": "epistemophilic instinct, epistemophilia",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-22",
+   "klein_metinleri": [
+    "kc-klein-1928",
+    "kc-klein-1930",
+    "kc-klein-1931"
+   ],
+   "ilgili": [
+    "k-3-17",
+    "k-6-4"
+   ],
+   "sayilar": {
+    "birincil_sayfali": 20,
+    "sozlukten": 6,
+    "aktarilan_eser": 1,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 3.22 Epistemofilik dürtü (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-22"
+  },
+  {
+   "id": "k-3-23",
+   "numara": "3.23",
+   "baslik": "İdealleştirme ve tümgüçlülük",
+   "ingilizce": "idealization, omnipotence",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-23",
+   "klein_metinleri": [
+    "kc-klein-1932",
+    "kc-klein-1935",
+    "kc-klein-1940",
+    "kc-klein-1946-1952",
+    "kc-klein-1952",
+    "kc-klein-1957"
+   ],
+   "ilgili": [
+    "k-3-2",
+    "k-3-9",
+    "k-3-7",
+    "k-3-19"
+   ],
+   "sayilar": {
+    "birincil_sayfali": 12,
+    "sozlukten": 10,
+    "aktarilan_eser": 2,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 3.23 İdealleştirme ve tümgüçlülük (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-23"
+  },
+  {
+   "id": "k-3-24",
+   "numara": "3.24",
+   "baslik": "Bütünleşme",
+   "ingilizce": "integration",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-24",
+   "klein_metinleri": [
+    "kc-klein-1935",
+    "kc-klein-1946-1952",
+    "kc-klein-1952",
+    "kc-klein-1957"
+   ],
+   "ilgili": [
+    "k-3-23",
+    "k-3-16",
+    "k-3-5",
+    "k-3-3",
+    "k-3-20",
+    "k-3-19",
+    "k-3-2"
+   ],
+   "sayilar": {
+    "birincil_sayfali": 17,
+    "sozlukten": 7,
+    "aktarilan_eser": 2,
+    "kontrol_bekliyor": 1
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 3.24 Bütünleşme (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-24"
+  },
+  {
+   "id": "k-3-25",
+   "numara": "3.25",
+   "baslik": "\"Konum\" kavramı",
+   "ingilizce": "position",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-25",
+   "klein_metinleri": [
+    "kc-klein-1928",
+    "kc-klein-1930",
+    "kc-klein-1935",
+    "kc-klein-1940",
+    "kc-klein-1946-1952",
+    "kc-klein-1948",
+    "kc-klein-1949"
+   ],
+   "ilgili": [
+    "k-3-3",
+    "k-3-5",
+    "k-3-7",
+    "k-6-4",
+    "k-6-6"
+   ],
+   "sayilar": {
+    "birincil_sayfali": 11,
+    "sozlukten": 6,
+    "aktarilan_eser": 0,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 3.25 \"Konum\" kavramı (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-3-25"
+  },
+  {
+   "id": "k-4-1",
+   "numara": "4.1",
+   "baslik": "Budapeşte ve Berlin",
+   "ingilizce": "",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-4-1",
+   "klein_metinleri": [],
+   "ilgili": [],
+   "sayilar": {
+    "birincil_sayfali": 0,
+    "sozlukten": 0,
+    "aktarilan_eser": 0,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 4.1 Budapeşte ve Berlin (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-4-1"
+  },
+  {
+   "id": "k-4-2",
+   "numara": "4.2",
+   "baslik": "Londra: çocuk analizi ve erken Oedipus",
+   "ingilizce": "",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-4-2",
+   "klein_metinleri": [
+    "kc-klein-1932"
+   ],
+   "ilgili": [],
+   "sayilar": {
+    "birincil_sayfali": 1,
+    "sozlukten": 0,
+    "aktarilan_eser": 0,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 4.2 Londra: çocuk analizi ve erken Oedipus (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-4-2"
+  },
+  {
+   "id": "k-4-3",
+   "numara": "4.3",
+   "baslik": "Depresif konum",
+   "ingilizce": "",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-4-3",
+   "klein_metinleri": [],
+   "ilgili": [],
+   "sayilar": {
+    "birincil_sayfali": 0,
+    "sozlukten": 0,
+    "aktarilan_eser": 0,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 4.3 Depresif konum (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-4-3"
+  },
+  {
+   "id": "k-4-4",
+   "numara": "4.4",
+   "baslik": "Paranoid-şizoid konum ve haset",
+   "ingilizce": "",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-4-4",
+   "klein_metinleri": [
+    "kc-klein-1948",
+    "kc-klein-1949"
+   ],
+   "ilgili": [
+    "k-3-18"
+   ],
+   "sayilar": {
+    "birincil_sayfali": 2,
+    "sozlukten": 13,
+    "aktarilan_eser": 1,
+    "kontrol_bekliyor": 1
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 4.4 Paranoid-şizoid konum ve haset (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-4-4"
+  },
+  {
+   "id": "k-5-1",
+   "numara": "5.1",
+   "baslik": "Freud'dan ayrıldığı noktalar",
+   "ingilizce": "",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-5-1",
+   "klein_metinleri": [
+    "kc-klein-1930",
+    "kc-klein-1940",
+    "kc-klein-1945",
+    "kc-klein-1952",
+    "kc-klein-1959"
+   ],
+   "ilgili": [],
+   "sayilar": {
+    "birincil_sayfali": 9,
+    "sozlukten": 2,
+    "aktarilan_eser": 0,
+    "kontrol_bekliyor": 1
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 5.1 Freud'dan ayrıldığı noktalar (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-5-1"
+  },
+  {
+   "id": "k-5-2",
+   "numara": "5.2",
+   "baslik": "Anna Freud'la tartışma: 1927'den 1947'ye",
+   "ingilizce": "",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-5-2",
+   "klein_metinleri": [
+    "kc-klein-1927"
+   ],
+   "ilgili": [
+    "k-2-5"
+   ],
+   "sayilar": {
+    "birincil_sayfali": 6,
+    "sozlukten": 0,
+    "aktarilan_eser": 0,
+    "kontrol_bekliyor": 1
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 5.2 Anna Freud'la tartışma: 1927'den 1947'ye (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-5-2"
+  },
+  {
+   "id": "k-5-3",
+   "numara": "5.3",
+   "baslik": "Sık karıştırılanlar",
+   "ingilizce": "",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-5-3",
+   "klein_metinleri": [
+    "kc-klein-1927",
+    "kc-klein-1932",
+    "kc-klein-1945"
+   ],
+   "ilgili": [],
+   "sayilar": {
+    "birincil_sayfali": 4,
+    "sozlukten": 1,
+    "aktarilan_eser": 0,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 5.3 Sık karıştırılanlar (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-5-3"
+  },
+  {
+   "id": "k-6-1",
+   "numara": "6.1",
+   "baslik": "Paula Heimann: özümseme ve karşıaktarım",
+   "ingilizce": "",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-6-1",
+   "klein_metinleri": [
+    "kc-klein-1957"
+   ],
+   "ilgili": [],
+   "sayilar": {
+    "birincil_sayfali": 1,
+    "sozlukten": 1,
+    "aktarilan_eser": 6,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 6.1 Paula Heimann: özümseme ve karşıaktarım (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-6-1"
+  },
+  {
+   "id": "k-6-2",
+   "numara": "6.2",
+   "baslik": "Hanna Segal: simgesel denklem ve estetik",
+   "ingilizce": "",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-6-2",
+   "klein_metinleri": [],
+   "ilgili": [
+    "k-3-17"
+   ],
+   "sayilar": {
+    "birincil_sayfali": 0,
+    "sozlukten": 1,
+    "aktarilan_eser": 0,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 6.2 Hanna Segal: simgesel denklem ve estetik (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-6-2"
+  },
+  {
+   "id": "k-6-3",
+   "numara": "6.3",
+   "baslik": "Herbert Rosenfeld: kafa karışıklığı, narsisizm, çıkmaz",
+   "ingilizce": "",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-6-3",
+   "klein_metinleri": [
+    "kc-klein-1957"
+   ],
+   "ilgili": [],
+   "sayilar": {
+    "birincil_sayfali": 0,
+    "sozlukten": 1,
+    "aktarilan_eser": 3,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 6.3 Herbert Rosenfeld: kafa karışıklığı, narsisizm, çıkmaz (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-6-3"
+  },
+  {
+   "id": "k-6-4",
+   "numara": "6.4",
+   "baslik": "Wilfred Bion: kap–içerik ve düşünme",
+   "ingilizce": "",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-6-4",
+   "klein_metinleri": [
+    "kc-klein-1946"
+   ],
+   "ilgili": [],
+   "sayilar": {
+    "birincil_sayfali": 0,
+    "sozlukten": 1,
+    "aktarilan_eser": 1,
+    "kontrol_bekliyor": 1
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 6.4 Wilfred Bion: kap–içerik ve düşünme (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-6-4"
+  },
+  {
+   "id": "k-6-5",
+   "numara": "6.5",
+   "baslik": "Betty Joseph: seanstaki şimdi",
+   "ingilizce": "",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-6-5",
+   "klein_metinleri": [
+    "kc-klein-1952"
+   ],
+   "ilgili": [],
+   "sayilar": {
+    "birincil_sayfali": 1,
+    "sozlukten": 1,
+    "aktarilan_eser": 0,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 6.5 Betty Joseph: seanstaki şimdi (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-6-5"
+  },
+  {
+   "id": "k-6-6",
+   "numara": "6.6",
+   "baslik": "John Steiner: patolojik örgütlenmeler ve psişik sığınaklar",
+   "ingilizce": "",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-6-6",
+   "klein_metinleri": [],
+   "ilgili": [],
+   "sayilar": {
+    "birincil_sayfali": 0,
+    "sozlukten": 1,
+    "aktarilan_eser": 5,
+    "kontrol_bekliyor": 1
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 6.6 John Steiner: patolojik örgütlenmeler ve psişik sığınaklar (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-6-6"
+  },
+  {
+   "id": "k-6-7",
+   "numara": "6.7",
+   "baslik": "Sık karıştırılanlar",
+   "ingilizce": "",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-6-7",
+   "klein_metinleri": [
+    "kc-klein-1930"
+   ],
+   "ilgili": [],
+   "sayilar": {
+    "birincil_sayfali": 1,
+    "sozlukten": 0,
+    "aktarilan_eser": 2,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 6.7 Sık karıştırılanlar (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-6-7"
+  },
+  {
+   "id": "k-7-1",
+   "numara": "7.1",
+   "baslik": "Bebeğin kapasitesi ve fantezinin kapsamı",
+   "ingilizce": "",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-7-1",
+   "klein_metinleri": [],
+   "ilgili": [
+    "k-3-1"
+   ],
+   "sayilar": {
+    "birincil_sayfali": 0,
+    "sozlukten": 1,
+    "aktarilan_eser": 2,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 7.1 Bebeğin kapasitesi ve fantezinin kapsamı (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-7-1"
+  },
+  {
+   "id": "k-7-2",
+   "numara": "7.2",
+   "baslik": "Ölüm dürtüsü ve doğuştan haset: \"umutsuzluk kuramı\"",
+   "ingilizce": "",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-7-2",
+   "klein_metinleri": [],
+   "ilgili": [],
+   "sayilar": {
+    "birincil_sayfali": 0,
+    "sozlukten": 1,
+    "aktarilan_eser": 4,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 7.2 Ölüm dürtüsü ve doğuştan haset: \"umutsuzluk kuramı\" (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-7-2"
+  },
+  {
+   "id": "k-7-3",
+   "numara": "7.3",
+   "baslik": "Dış gerçeklik ve çevre",
+   "ingilizce": "",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-7-3",
+   "klein_metinleri": [
+    "kc-klein-1935",
+    "kc-klein-1940"
+   ],
+   "ilgili": [],
+   "sayilar": {
+    "birincil_sayfali": 2,
+    "sozlukten": 2,
+    "aktarilan_eser": 2,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 7.3 Dış gerçeklik ve çevre (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-7-3"
+  },
+  {
+   "id": "k-7-4",
+   "numara": "7.4",
+   "baslik": "Fairbairn: nesne arayan libido",
+   "ingilizce": "",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-7-4",
+   "klein_metinleri": [],
+   "ilgili": [
+    "k-3-3"
+   ],
+   "sayilar": {
+    "birincil_sayfali": 0,
+    "sozlukten": 1,
+    "aktarilan_eser": 3,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 7.4 Fairbairn: nesne arayan libido (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-7-4"
+  },
+  {
+   "id": "k-7-5",
+   "numara": "7.5",
+   "baslik": "Amerika: ego psikolojisi ve geç kabul",
+   "ingilizce": "",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-7-5",
+   "klein_metinleri": [],
+   "ilgili": [],
+   "sayilar": {
+    "birincil_sayfali": 0,
+    "sozlukten": 1,
+    "aktarilan_eser": 1,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 7.5 Amerika: ego psikolojisi ve geç kabul (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-7-5"
+  },
+  {
+   "id": "k-7-6",
+   "numara": "7.6",
+   "baslik": "Sık karıştırılanlar",
+   "ingilizce": "",
+   "url": "https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-7-6",
+   "klein_metinleri": [
+    "kc-klein-1935"
+   ],
+   "ilgili": [],
+   "sayilar": {
+    "birincil_sayfali": 1,
+    "sozlukten": 0,
+    "aktarilan_eser": 0,
+    "kontrol_bekliyor": 0
+   },
+   "atif": "Gün, D. (2026). Melanie Klein: derin rehber, 7.6 Sık karıştırılanlar (sürüm 1.4). Psikanaliz Tarihi Atlası. https://duyguluna.github.io/psikanaliz-atlasi/site/rehber-klein.html#k-7-6"
+  }
+ ],
+ "kaynakca": [
+  {
+   "id": "kc-klein-1926",
+   "grup": "birincil",
+   "yazar": "Klein",
+   "yil": "1926",
+   "kunye": "Klein, M. (1926) \"The psychological principles of infant analysis.\" Contributions to Psycho-Analysis 1921–1945 içinde, s. 140–151. (Özgün: Almanca Imago 12, 1926; İngilizcesi IJP 8, 1927; C48 yayın notları.)",
+   "gectigi_bolumler": {
+    "k-2-3": 7,
+    "k-2-4": 3,
+    "k-2-6": 2
+   }
+  },
+  {
+   "id": "kc-klein-1927",
+   "grup": "birincil",
+   "yazar": "Klein",
+   "yil": "1927",
+   "kunye": "Klein, M. (1927) \"Symposium on child-analysis.\" Contributions to Psycho-Analysis 1921–1945 içinde, s. 152–184; Mayıs 1947 tarihli sonsözle. (İngiliz Psikanaliz Derneğinde 4 ve 18 Mayıs 1927'de sunuldu; IJP 8, 1927; C48 yayın notları.) (Aynı dosya.)",
+   "gectigi_bolumler": {
+    "k-2-1": 1,
+    "k-2-2": 3,
+    "k-2-3": 9,
+    "k-2-5": 10,
+    "k-2-6": 2,
+    "k-5-2": 6,
+    "k-5-3": 1
+   }
+  },
+  {
+   "id": "kc-klein-1928",
+   "grup": "birincil",
+   "yazar": "Klein",
+   "yil": "1928",
+   "kunye": "Klein, M. (1928) \"Early stages of the Oedipus conflict.\" Contributions to Psycho-Analysis 1921–1945 içinde. London: Hogarth, 1948, s. 202–214. (Özgün: IJP 9: 167–180.)",
+   "gectigi_bolumler": {
+    "k-3-18": 3,
+    "k-3-22": 6,
+    "k-3-25": 2
+   }
+  },
+  {
+   "id": "kc-klein-1929",
+   "grup": "birincil",
+   "yazar": "Klein",
+   "yil": "1929",
+   "kunye": "Klein, M. (1929) \"Personification in the play of children.\" Contributions to Psycho-Analysis 1921–1945 içinde, s. 215–226. (Özgün: IJP 10, 1929; Almancası IZP 15, 1929; C48 yayın notları.)",
+   "gectigi_bolumler": {
+    "k-2-4": 3
+   }
+  },
+  {
+   "id": "kc-klein-1930",
+   "grup": "birincil",
+   "yazar": "Klein",
+   "yil": "1930",
+   "kunye": "Klein, M. (1930) \"The importance of symbol-formation in the development of the ego.\" Contributions to Psycho-Analysis 1921–1945 içinde, s. 236–250. (Özgün: IJP 11: 24–39.) (Aynı cilt.)",
+   "gectigi_bolumler": {
+    "k-3-17": 10,
+    "k-3-22": 4,
+    "k-3-25": 1,
+    "k-5-1": 1,
+    "k-6-7": 2
+   }
+  },
+  {
+   "id": "kc-klein-1931",
+   "grup": "birincil",
+   "yazar": "Klein",
+   "yil": "1931",
+   "kunye": "Klein, M. (1931) \"A contribution to the theory of intellectual inhibition.\" Contributions to Psycho-Analysis 1921–1945 içinde, s. 254–266. (Özgün: IJP 12, 1931.)",
+   "gectigi_bolumler": {
+    "k-3-22": 10
+   }
+  },
+  {
+   "id": "kc-klein-1932",
+   "grup": "birincil",
+   "yazar": "Klein",
+   "yil": "1932",
+   "kunye": "Klein, M. (1932) The Psycho-Analysis of Children. Çev. A. Strachey. London: Hogarth (International Psycho-Analytical Library 22), 1. baskı.",
+   "gectigi_bolumler": {
+    "k-1-2": 1,
+    "k-1-3": 2,
+    "k-1-4": 1,
+    "k-2-1": 2,
+    "k-2-2": 3,
+    "k-3-21": 8,
+    "k-3-23": 1,
+    "k-4-2": 1,
+    "k-5": 1,
+    "k-5-3": 1
+   }
+  },
+  {
+   "id": "kc-klein-1949",
+   "grup": "birincil",
+   "yazar": "Klein",
+   "yil": "1949",
+   "kunye": "Klein, M. (1949) The Psycho-Analysis of Children, 3. baskı, \"Preface to the Third Edition\" (1948 tarihli). London: Hogarth. (Atlas k31; yalnız önsöz, 3.25.)",
+   "gectigi_bolumler": {
+    "k-3-25": 1,
+    "k-4-4": 1
+   }
+  },
+  {
+   "id": "kc-klein-1933",
+   "grup": "birincil",
+   "yazar": "Klein",
+   "yil": "1933",
+   "kunye": "Klein, M. (1933) \"The early development of conscience in the child.\" Contributions to Psycho-Analysis 1921–1945 içinde, s. 267–277. (Özgün: S. Lorand (ed.) Psycho-Analysis Today. New York: Covici-Friede, 1933.) (Aynı cilt.)",
+   "gectigi_bolumler": {
+    "k-3-16": 11,
+    "k-3-18": 1
+   }
+  },
+  {
+   "id": "kc-klein-1935",
+   "grup": "birincil",
+   "yazar": "Klein",
+   "yil": "1935",
+   "kunye": "Klein, M. (1935) \"A contribution to the psychogenesis of manic-depressive states.\" Contributions to Psycho-Analysis 1921–1945 içinde. London: Hogarth, 1948, s. 282–310. (Özgün: IJP 16: 145–174.)",
+   "gectigi_bolumler": {
+    "k-3-3": 1,
+    "k-3-5": 6,
+    "k-3-6": 3,
+    "k-3-7": 5,
+    "k-3-12": 3,
+    "k-3-13": 6,
+    "k-3-14": 3,
+    "k-3-15": 4,
+    "k-3-19": 6,
+    "k-3-23": 3,
+    "k-3-24": 1,
+    "k-3-25": 7,
+    "k-7": 1,
+    "k-7-3": 1,
+    "k-7-6": 1
+   }
+  },
+  {
+   "id": "kc-klein-1940",
+   "grup": "birincil",
+   "yazar": "Klein",
+   "yil": "1940",
+   "kunye": "Klein, M. (1940) \"Mourning and its relation to manic-depressive states.\" Contributions to Psycho-Analysis 1921–1945 içinde, s. 311–338. (Özgün: IJP 21: 125–153.) (Aynı cilt.)",
+   "gectigi_bolumler": {
+    "k-3-5": 3,
+    "k-3-6": 2,
+    "k-3-7": 3,
+    "k-3-8": 15,
+    "k-3-12": 7,
+    "k-3-15": 1,
+    "k-3-19": 7,
+    "k-3-23": 1,
+    "k-3-25": 1,
+    "k-5-1": 1,
+    "k-7": 1,
+    "k-7-3": 1
+   }
+  },
+  {
+   "id": "kc-klein-1945",
+   "grup": "birincil",
+   "yazar": "Klein",
+   "yil": "1945",
+   "kunye": "Klein, M. (1945) \"The Oedipus complex in the light of early anxieties.\" Contributions to Psycho-Analysis 1921–1945 içinde, s. 339–390. (Özgün: IJP 26: 11–33.)",
+   "gectigi_bolumler": {
+    "k-2-1": 1,
+    "k-3-16": 4,
+    "k-3-18": 21,
+    "k-3-19": 3,
+    "k-5": 1,
+    "k-5-1": 4,
+    "k-5-3": 2
+   }
+  },
+  {
+   "id": "kc-klein-1946",
+   "grup": "birincil",
+   "yazar": "Klein",
+   "yil": "1946",
+   "kunye": "Klein, M. (1946) \"Notes on some schizoid mechanisms.\" International Journal of Psycho-Analysis 27: 99–110.",
+   "gectigi_bolumler": {
+    "b-1": 1,
+    "k-3-2": 4,
+    "k-3-3": 5,
+    "k-3-4": 6,
+    "k-3-14": 1,
+    "k-3-15": 1,
+    "k-6-4": 1
+   }
+  },
+  {
+   "id": "kc-klein-1946-1952",
+   "grup": "birincil",
+   "yazar": "Klein",
+   "yil": "1946/1952",
+   "kunye": "Klein, M. (1946/1952) \"Notes on some schizoid mechanisms\", gözden geçirilmiş baskı. The Writings of Melanie Klein, Cilt 3: Envy and Gratitude and Other Works 1946–1963. London: Hogarth, 1975, s. 1–24.",
+   "gectigi_bolumler": {
+    "k-3-3": 1,
+    "k-3-4": 1,
+    "k-3-19": 1,
+    "k-3-20": 1,
+    "k-3-21": 6,
+    "k-3-23": 8,
+    "k-3-24": 7,
+    "k-3-25": 1
+   }
+  },
+  {
+   "id": "kc-klein-1948",
+   "grup": "birincil",
+   "yazar": "Klein",
+   "yil": "1948",
+   "kunye": "Klein, M. (1948) Contributions to Psycho-Analysis 1921–1945. London: Hogarth. Yayın listesi s. 391–392.",
+   "gectigi_bolumler": {
+    "k-3-25": 1,
+    "k-4": 1,
+    "k-4-4": 2
+   }
+  },
+  {
+   "id": "kc-klein-1952",
+   "grup": "birincil",
+   "yazar": "Klein",
+   "yil": "1952",
+   "kunye": "Klein, M. (1952) \"The origins of transference.\" The Writings of Melanie Klein, Cilt 3 içinde, s. 48–56. (Özgün: IJP 33: 433–438.)",
+   "gectigi_bolumler": {
+    "k-3-14": 1,
+    "k-3-15": 2,
+    "k-3-19": 8,
+    "k-3-20": 22,
+    "k-3-21": 5,
+    "k-3-23": 1,
+    "k-3-24": 4,
+    "k-5-1": 2,
+    "k-6-5": 1
+   }
+  },
+  {
+   "id": "kc-klein-1952-2",
+   "grup": "birincil",
+   "yazar": "Klein",
+   "yil": "1952",
+   "kunye": "Klein, M. (1952) \"The mutual influences in the development of ego and id.\" The Writings of Melanie Klein, Cilt 3 içinde, s. 57–60.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-klein-1957",
+   "grup": "birincil",
+   "yazar": "Klein",
+   "yil": "1957",
+   "kunye": "Klein, M. (1957) Envy and Gratitude. London: Tavistock. Türkçesi: Haset ve Şükran, çev. Orhan Koçak ve Yavuz Erten. İstanbul: Metis (Ötekini Dinlemek 6), 3. basım 2011. ISBN 978-975-342-231-4.",
+   "gectigi_bolumler": {
+    "b-1": 1,
+    "k-3-9": 19,
+    "k-3-10": 11,
+    "k-3-11": 5,
+    "k-3-15": 1,
+    "k-3-19": 3,
+    "k-3-20": 2,
+    "k-3-21": 7,
+    "k-3-23": 7,
+    "k-3-24": 14,
+    "k-6-1": 1,
+    "k-6-3": 1
+   }
+  },
+  {
+   "id": "kc-klein-1959",
+   "grup": "birincil",
+   "yazar": "Klein",
+   "yil": "1959",
+   "kunye": "Klein, M. (1959) \"Our adult world and its roots in infancy.\" Human Relations 12(4): 291–303. DOI 10.1177/001872675901200401.",
+   "gectigi_bolumler": {
+    "k-3-1": 5,
+    "k-3-2": 3,
+    "k-3-3": 6,
+    "k-3-4": 2,
+    "k-3-5": 2,
+    "k-3-6": 2,
+    "k-3-9": 3,
+    "k-3-10": 1,
+    "k-3-11": 5,
+    "k-3-12": 1,
+    "k-3-14": 8,
+    "k-3-15": 2,
+    "k-5-1": 2
+   }
+  },
+  {
+   "id": "kc-tura-2011",
+   "grup": "ikincil",
+   "yazar": "Tura",
+   "yil": "2011",
+   "kunye": "Tura, S. M. (2011) \"Önsöz\". Klein, Haset ve Şükran içinde, Metis, s. 7–14. (Yalnız terim karşılığı için.)",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-spillius-vd-2011",
+   "grup": "ikincil",
+   "yazar": "Spillius / vd",
+   "yil": "2011",
+   "kunye": "Spillius, E. B., Milton, J., Garvey, P., Couve, C., Steiner, D. (2011) The New Dictionary of Kleinian Thought. London: Routledge. (Atlas k22.)",
+   "gectigi_bolumler": {
+    "b-1": 3,
+    "k-1": 1,
+    "k-1-1": 4,
+    "k-1-2": 4,
+    "k-1-3": 4,
+    "k-1-4": 11,
+    "k-1-5": 4,
+    "k-1-6": 4,
+    "k-2-1": 8,
+    "k-2-2": 2,
+    "k-2-5": 2,
+    "k-3-1": 8,
+    "k-3-2": 4,
+    "k-3-3": 6,
+    "k-3-4": 3,
+    "k-3-5": 5,
+    "k-3-9": 10,
+    "k-3-10": 4,
+    "k-3-12": 6,
+    "k-3-13": 4,
+    "k-3-14": 2,
+    "k-3-15": 4,
+    "k-3-16": 10,
+    "k-3-17": 14,
+    "k-3-18": 13,
+    "k-3-19": 13,
+    "k-3-20": 6,
+    "k-3-21": 20,
+    "k-3-22": 12,
+    "k-3-23": 18,
+    "k-3-24": 13,
+    "k-3-25": 13,
+    "k-4": 2,
+    "k-4-4": 14,
+    "k-5-1": 2,
+    "k-5-3": 2,
+    "k-6": 2,
+    "k-6-1": 2,
+    "k-6-2": 2,
+    "k-6-3": 2,
+    "k-6-4": 3,
+    "k-6-5": 2,
+    "k-6-6": 3,
+    "k-7-1": 3,
+    "k-7-2": 4,
+    "k-7-3": 5,
+    "k-7-4": 2,
+    "k-7-5": 2
+   }
+  },
+  {
+   "id": "kc-abraham-1919",
+   "grup": "aktarilan",
+   "yazar": "Abraham",
+   "yil": "1919",
+   "kunye": "Abraham, K. (1919) \"A particular form of neurotic resistance against the psychoanalytic method\", in Selected Papers on Psycho-Analysis. London: Hogarth Press (1927), pp. 303–311. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-abraham-1924",
+   "grup": "aktarilan",
+   "yazar": "Abraham",
+   "yil": "1924",
+   "kunye": "Abraham, K. (1924) \"A short study of the development of the libido, viewed in the light of the mental disorders\", in K.Abraham (ed.) The Selected Papers of Karl Abraham. London: Hogarth Press, pp. 418–501. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-3-13": 1
+   }
+  },
+  {
+   "id": "kc-benedek-1931",
+   "grup": "aktarilan",
+   "yazar": "Benedek",
+   "yil": "1931",
+   "kunye": "Benedek (1931). Künyesi kaynaklarımızda yok. Aktaran: Klein 1932, s. 183, dipnot.",
+   "gectigi_bolumler": {
+    "k-3-21": 1
+   }
+  },
+  {
+   "id": "kc-bion-1956",
+   "grup": "aktarilan",
+   "yazar": "Bion",
+   "yil": "1956",
+   "kunye": "Bion, W. (1956) \"Development of schizophrenic thought\", Int. J. Psycho-Anal. 37: 344–346; republished in Second Thoughts. London: Heinemann (1967), pp. 36–42. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-6-3": 1
+   }
+  },
+  {
+   "id": "kc-bion-1959",
+   "grup": "aktarilan",
+   "yazar": "Bion",
+   "yil": "1959",
+   "kunye": "Bion, W. (1959) \"Attacks on linking\", Int. J. Psycho-Anal. 40:308–315; republished in Second Thoughts. London: Heinemann (1967), pp. 93–109. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-3-4": 1
+   }
+  },
+  {
+   "id": "kc-bion-1961",
+   "grup": "aktarilan",
+   "yazar": "Bion",
+   "yil": "1961",
+   "kunye": "Bion, W. (1961) Experiences in Groups. London: Tavistock. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-6-4": 2
+   }
+  },
+  {
+   "id": "kc-bion-1962",
+   "grup": "aktarilan",
+   "yazar": "Bion",
+   "yil": "1962",
+   "kunye": "Bion, W. (1962) Sözlüğün kaynakçalarında bu yıla ait birden çok eser var: Learning from Experience. London: Heinemann, p. 91; \"A theory of thinking\", Int. J. Psycho-Anal. 43:306–310; reprinted in E.Spillius (ed.); \" -K\", in Learning from Experience. London: Heinemann, pp. 95–105. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-3-1": 1,
+    "k-3-4": 1
+   }
+  },
+  {
+   "id": "kc-bion-1962a",
+   "grup": "aktarilan",
+   "yazar": "Bion",
+   "yil": "1962a",
+   "kunye": "Bion, W.R. (1962a) \"A theory of thinking\", Int. J. Psycho-Anal. 43:306–310; republished in Second Thoughts. London: Heinemann (1967), pp. 110–119. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-bion-1962b",
+   "grup": "aktarilan",
+   "yazar": "Bion",
+   "yil": "1962b",
+   "kunye": "Bion, W.R. (1962b) Learning from Experience. London: Heinemann. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-bion-1963",
+   "grup": "aktarilan",
+   "yazar": "Bion",
+   "yil": "1963",
+   "kunye": "Bion, W. (1963) Elements of Psycho-Analysis. London: Heinemann, p. 23. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-bion-1965",
+   "grup": "aktarilan",
+   "yazar": "Bion",
+   "yil": "1965",
+   "kunye": "Bion, W.R. (1965) Transformations. London: Heinemann. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-bion-1967",
+   "grup": "aktarilan",
+   "yazar": "Bion",
+   "yil": "1967",
+   "kunye": "Bion, W.R. (1967) Sözlüğün kaynakçalarında bu yıla ait birden çok eser var: \"Notes on memory and desire\", Psychoanal. Forum 2:272–280; reprinted in E.B.Spillius (ed.) Melanie Klein Today, Vol. 2. London: Routledge (1988), pp. 17–21; Second Thoughts. London: Heinemann; Second Thoughts: Selected Papers on Psycho-Analysis. London: Heinemann, p. 111. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-bion-1970",
+   "grup": "aktarilan",
+   "yazar": "Bion",
+   "yil": "1970",
+   "kunye": "Bion, W.R. (1970) Attention and Interpretation. London: Tavistock, pp. 41–54. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-bion-1991",
+   "grup": "aktarilan",
+   "yazar": "Bion",
+   "yil": "1991",
+   "kunye": "Bion (1991). Künyesi kaynaklarımızda yok. Aktaran: Spillius vd. 2011 (Cogitations).",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-pick-1985",
+   "grup": "aktarilan",
+   "yazar": "Pick",
+   "yil": "1985",
+   "kunye": "Brenman Pick, I. (1985) \"Working through in the countertransference\", Int. J. Psycho-Anal. 66:157–166. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-6-1": 1
+   }
+  },
+  {
+   "id": "kc-britton-2003",
+   "grup": "aktarilan",
+   "yazar": "Britton",
+   "yil": "2003",
+   "kunye": "Britton, R. (2003) Sex, Death, and the Superego: Experiences in Psychoanalysis. London: Karnac. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-3-23": 1
+   }
+  },
+  {
+   "id": "kc-etchegoyen-vd-1987",
+   "grup": "aktarilan",
+   "yazar": "Etchegoyen / vd",
+   "yil": "1987",
+   "kunye": "Etchegoyen, Lopez ve Rabih (1987). Künyesi kaynaklarımızda yok. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-fairbairn-1944",
+   "grup": "aktarilan",
+   "yazar": "Fairbairn",
+   "yil": "1944",
+   "kunye": "Fairbairn, R. (1944) \"Endopsychic structure considered in terms of object-relationships\", Int. J. Psycho-Anal 25:70– 92. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-fairbairn-1949",
+   "grup": "aktarilan",
+   "yazar": "Fairbairn",
+   "yil": "1949",
+   "kunye": "Fairbairn, R. (1949) \"Steps in the development of an object-relations theory of the personality\", Br. J. Med. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-7-4": 1
+   }
+  },
+  {
+   "id": "kc-fairbairn-1951",
+   "grup": "aktarilan",
+   "yazar": "Fairbairn",
+   "yil": "1951",
+   "kunye": "Fairbairn, R. (1951) \"A synopsis of the development of the author's views regarding the structure of the personality\", in Psycho-Analytic Studies of the Personality. London: Routledge & Kegan Paul (1952), pp. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-feldman-2000",
+   "grup": "aktarilan",
+   "yazar": "Feldman",
+   "yil": "2000",
+   "kunye": "Feldman, M. (2000) \"Some views on the manifestation of the death instinct in clinical work\", Int. J. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-3-21": 1
+   }
+  },
+  {
+   "id": "kc-feldman-2007",
+   "grup": "aktarilan",
+   "yazar": "Feldman",
+   "yil": "2007",
+   "kunye": "Feldman, M. (2007) Sözlüğün kaynakçalarında bu yıla ait birden çok eser var: \"The illumination of history\", Int. J. Psycho-Anal 88:609–625; Doubt, Conviction and the Analytic Process. Selected Papers of Michael Feldman. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-6": 1
+   }
+  },
+  {
+   "id": "kc-ferenczi-1909",
+   "grup": "aktarilan",
+   "yazar": "Ferenczi",
+   "yil": "1909",
+   "kunye": "Ferenczi, S. (1909) \"Introjection and transference\", in First Contributions to Psycho-Analysis. London: Hogarth Press (1952), pp. 35–93. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-3-14": 1
+   }
+  },
+  {
+   "id": "kc-frank-2009",
+   "grup": "aktarilan",
+   "yazar": "Frank",
+   "yil": "2009",
+   "kunye": "Frank, C. (2009) Melanie Klein in Berlin: Her First Psychoanalyses of Children. London: Routledge. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-1": 1
+   }
+  },
+  {
+   "id": "kc-a-freud-1927",
+   "grup": "aktarilan",
+   "yazar": "Freud, A.",
+   "yil": "1927",
+   "kunye": "Freud, A. (1927) The Psycho-Analytic Treatment of Children (English edition, 1945). London: Imago. Aktaran: Spillius vd. 2011; Klein 1927 sonsözü (1947).",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-freud-1895",
+   "grup": "aktarilan",
+   "yazar": "Freud",
+   "yil": "1895",
+   "kunye": "Freud, S. (1895) Sözlüğün kaynakçalarında bu yıla ait birden çok eser var: \"Project for a scientific psychology\", S.E. 1. London: Hogarth Press, pp. 292–293, 298– 307, 316–319, 323; \"Letter to Fliess\", S.E. 1. London: Hogarth Press, p. 209; \"The psychotherapy of hysteria\", S.E. 2. London: Hogarth Press, pp. 253–305; \"Draft 1—paranoia\", S.E. 1. London: Hogarth Press, pp. 206–212. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-freud-1905",
+   "grup": "aktarilan",
+   "yazar": "Freud",
+   "yil": "1905",
+   "kunye": "Freud, S. (1905) \"Fragment of an analysis of a case of hysteria\", S.E. 7. London: Hogarth Press, pp. 3–122. Aktaran: Klein 1952, s. 48.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-freud-1908",
+   "grup": "aktarilan",
+   "yazar": "Freud",
+   "yil": "1908",
+   "kunye": "Freud, S. (1908) \"On the sexual theories of children\", S.E. 9. London: Hogarth Press, pp. 207–226. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-3-9": 1
+   }
+  },
+  {
+   "id": "kc-freud-1911",
+   "grup": "aktarilan",
+   "yazar": "Freud",
+   "yil": "1911",
+   "kunye": "Freud, S. (1911) \"Formulations on the two principles of mental functioning\", S.E. 12. London: Hogarth Press, pp. 213–226. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-7-1": 1
+   }
+  },
+  {
+   "id": "kc-freud-1912",
+   "grup": "aktarilan",
+   "yazar": "Freud",
+   "yil": "1912",
+   "kunye": "Freud, S. (1912) Sözlüğün kaynakçalarında bu yıla ait birden çok eser var: \"Recommendations to physicians practising psychoanalysis\", S.E. 12. London: Hogarth Press, pp. 111–120; \"The dynamics of transference\", S.E. 12. London: Hogarth Press, pp. 97–108. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-6-1": 1
+   }
+  },
+  {
+   "id": "kc-freud-1915",
+   "grup": "aktarilan",
+   "yazar": "Freud",
+   "yil": "1915",
+   "kunye": "Freud, S. (1915) \"Instincts and their vicissitudes\", S.E. 14. London: Hogarth Press, pp. 111–140. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-3-14": 1
+   }
+  },
+  {
+   "id": "kc-freud-1916",
+   "grup": "aktarilan",
+   "yazar": "Freud",
+   "yil": "1916",
+   "kunye": "Freud, S. (1916) \"Introductory lectures on psychoanalysis\", S.E. 15. London: Hogarth Press, p. 153. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-3-22": 1
+   }
+  },
+  {
+   "id": "kc-freud-1921",
+   "grup": "aktarilan",
+   "yazar": "Freud",
+   "yil": "1921",
+   "kunye": "Freud, S. (1921) \"Group psychology and the analysis of the ego\", S.E. 18. London: Hogarth Press, pp. 67– 143. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-3-23": 1
+   }
+  },
+  {
+   "id": "kc-freud-1923",
+   "grup": "aktarilan",
+   "yazar": "Freud",
+   "yil": "1923",
+   "kunye": "Freud, S. (1923) \"The ego and the id\", S.E. 19. London: Hogarth Press, pp. 12–96. Aktaran: Klein 1945, s. 386–387.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-freud-1924",
+   "grup": "aktarilan",
+   "yazar": "Freud",
+   "yil": "1924",
+   "kunye": "Freud, S. (1924) \"The dissolution of the Oedipus complex\", S.E. 19. London: Hogarth Press, pp. 173–179. Aktaran: Klein 1945, s. 386–387.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-freud-1925",
+   "grup": "aktarilan",
+   "yazar": "Freud",
+   "yil": "1925",
+   "kunye": "Freud, S. (1925) \"Negation\", S.E. 19. London: Hogarth Press, pp. 235–239. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-3-14": 1
+   }
+  },
+  {
+   "id": "kc-freud-1940",
+   "grup": "aktarilan",
+   "yazar": "Freud",
+   "yil": "1940",
+   "kunye": "Freud, S. (1940) Sözlüğün kaynakçalarında bu yıla ait birden çok eser var: \"An outline of psychoanalysis\", S.E. 23. London: Hogarth Press, pp. 141–207; \"Splitting of the ego in the process of defence\", S.E. 23. London: Hogarth Press, pp. 271–278. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-gammill-1989",
+   "grup": "aktarilan",
+   "yazar": "Gammill",
+   "yil": "1989",
+   "kunye": "Gammill, J. (1989) \"Some personal reflections on Melanie Klein\", Melanie Klein and Object Relations 7:1– 15. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-1-6": 1
+   }
+  },
+  {
+   "id": "kc-glover-1945",
+   "grup": "aktarilan",
+   "yazar": "Glover",
+   "yil": "1945",
+   "kunye": "Glover, E. (1945) Sözlüğün kaynakçalarında bu yıla ait birden çok eser var: \"An examination of the Klein system of child psychology\", Psychoanal Study Child 1 3– 43; \"Examination of the Klein system of child psychology\", Psychoanal Study Child 1:1–43. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-greenberg-mitchell-1983",
+   "grup": "aktarilan",
+   "yazar": "Greenberg / Mitchell",
+   "yil": "1983",
+   "kunye": "Greenberg, J. and Mitchell, S. (1983) Object Relations in Psychoanalytic Theory. Cambridge, MA: Harvard University Press. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-grosskurth-1986",
+   "grup": "aktarilan",
+   "yazar": "Grosskurth",
+   "yil": "1986",
+   "kunye": "Grosskurth, P. (1986) Melanie Klein: Her World and Her Work. New York: Alfred K. Knopf. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-1": 1
+   }
+  },
+  {
+   "id": "kc-guntrip-1961",
+   "grup": "aktarilan",
+   "yazar": "Guntrip",
+   "yil": "1961",
+   "kunye": "Guntrip, H. (1961) Personality Structure and Human Interaction. London: Hogarth Press. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-7-2": 2
+   }
+  },
+  {
+   "id": "kc-hartmann-1939",
+   "grup": "aktarilan",
+   "yazar": "Hartmann",
+   "yil": "1939",
+   "kunye": "Hartmann, H. (1939) Ego Psychology and the Problem of Adaptation. New York: International Universities Press. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-7-5": 1
+   }
+  },
+  {
+   "id": "kc-heimann-1942",
+   "grup": "aktarilan",
+   "yazar": "Heimann",
+   "yil": "1942",
+   "kunye": "Heimann, P. (1942) \"A contribution to the problem of sublimation and its relation to processes of === S71 === internalization\", Int. J. Psycho-Anal. 23:8–17. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-6-1": 1
+   }
+  },
+  {
+   "id": "kc-heimann-1950",
+   "grup": "aktarilan",
+   "yazar": "Heimann",
+   "yil": "1950",
+   "kunye": "Heimann, P. (1950) \"On countertransference\", Int. J. Psycho-Anal. 33:84–92. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-3-4": 1,
+    "k-3-20": 1,
+    "k-6-7": 1
+   }
+  },
+  {
+   "id": "kc-heimann-1952",
+   "grup": "aktarilan",
+   "yazar": "Heimann",
+   "yil": "1952",
+   "kunye": "Heimann, P. (1952) Sözlüğün kaynakçalarında bu yıla ait birden çok eser var: \"Certain functions of introjection and projection in early infancy\", in M.Klein, P.Heimann, S.Isaacs and J. Riviere (eds) Developments in Psycho-Analysis. London: Hogarth Press (1952), pp. 122–168; \"Preliminary notes on some defence mechanisms in paranoid states\", Int. J. Psycho-Anal. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-heimann-1956",
+   "grup": "aktarilan",
+   "yazar": "Heimann",
+   "yil": "1956",
+   "kunye": "Heimann, P. (1956) \"The dynamics of transference interpretation\", Int. J. Psycho-Anal. 37: 303–310. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-isaacs-1943",
+   "grup": "aktarilan",
+   "yazar": "Isaacs",
+   "yil": "1943",
+   "kunye": "Isaacs (1943). Künyesi kaynaklarımızda yok. Aktaran: Spillius vd. 2011; King ve Steiner 1991 içinde.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-isaacs-1948",
+   "grup": "aktarilan",
+   "yazar": "Isaacs",
+   "yil": "1948",
+   "kunye": "Isaacs, S. (1948) \"The nature and function of phantasy\", Int. J. Psycho-Anal. 29: 73–97. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-3-1": 1
+   }
+  },
+  {
+   "id": "kc-joffe-1969",
+   "grup": "aktarilan",
+   "yazar": "Joffe",
+   "yil": "1969",
+   "kunye": "Joffe, W. (1969) \"A critical survey of the status of the envy concept\", Int. J. Psycho-Anal. 50:533–545. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-3-9": 1,
+    "k-7-2": 1
+   }
+  },
+  {
+   "id": "kc-jones-1916",
+   "grup": "aktarilan",
+   "yazar": "Jones",
+   "yil": "1916",
+   "kunye": "Jones, E. (1916) \"The theory of symbolism\", Br. J. Psychol. 9:181–229. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-jones-1935",
+   "grup": "aktarilan",
+   "yazar": "Jones",
+   "yil": "1935",
+   "kunye": "Jones, E. (1935) \"Early female sexuality\", Int. J. Psycho-Anal. 16:263–273. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-7-3": 1
+   }
+  },
+  {
+   "id": "kc-joseph-1948",
+   "grup": "aktarilan",
+   "yazar": "Joseph",
+   "yil": "1948",
+   "kunye": "Joseph, B. (1948) \"A technical problem in the treatment of the infant patient\", Int. J. Psycho-Anal. 29:58–59. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-joseph-1971",
+   "grup": "aktarilan",
+   "yazar": "Joseph",
+   "yil": "1971",
+   "kunye": "Joseph, B. (1971) \"A clinical contribution to the analysis of a perversion\", Int. J. Psycho-Anal. 52:441–449. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-joseph-1975",
+   "grup": "aktarilan",
+   "yazar": "Joseph",
+   "yil": "1975",
+   "kunye": "Joseph, B. (1975) \"The patient who is difficult to reach\", in P.L.Giovacchini (ed.) Tactics and Techniques in Psychoanalytic Therapy, Vol. 2, Countertransference. New York: Jason Aronson, pp. 205–216. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-joseph-1978",
+   "grup": "aktarilan",
+   "yazar": "Joseph",
+   "yil": "1978",
+   "kunye": "Joseph, B. (1978) \"Different types of anxiety and their handling in the analytic situation\", in M.Feldman and E.Spillius (eds) Psychic Equilibrium and Psychic Change. London: Routledge (1989), pp. 106–115. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-joseph-1985",
+   "grup": "aktarilan",
+   "yazar": "Joseph",
+   "yil": "1985",
+   "kunye": "Joseph, B. (1985) \"Transference: The total situation\", Int. J. Psycho-Anal. 66:447–454; reprinted in M.Feldman and E.B.Spillius (eds) Psychic Equilibrium and Psychic Change. London: Routledge (1989), pp. 1560–167. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-joseph-1987",
+   "grup": "aktarilan",
+   "yazar": "Joseph",
+   "yil": "1987",
+   "kunye": "Joseph, B. (1987) \"Projective identification: Clinical aspects\", in J.Sandler (ed.) Projection, Identification, Projective Identification, Madison, CT: International Universities Press, pp. 65–76; also in M.Feldman and E.Spillius (eds) Psychic Equilibrium and Psychic Change. London: Routledge (1989), pp. 166–180. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-3-4": 1
+   }
+  },
+  {
+   "id": "kc-joseph-1989",
+   "grup": "aktarilan",
+   "yazar": "Joseph",
+   "yil": "1989",
+   "kunye": "Joseph, B. (1989) Psychic Equilibrium and Psychic Change. London: Routledge. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-joseph-1990",
+   "grup": "aktarilan",
+   "yazar": "Joseph",
+   "yil": "1990",
+   "kunye": "Joseph, B. (1990) \"The treatment alliance and the transference—in children and adults\" . Paper given at The Weekend Conference for English-Speaking Members of European Societies, 12–14 October. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-kernberg-1969",
+   "grup": "aktarilan",
+   "yazar": "Kernberg",
+   "yil": "1969",
+   "kunye": "Kernberg (1969). Künyesi kaynaklarımızda yok. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-3-21": 1
+   }
+  },
+  {
+   "id": "kc-kernberg-1975",
+   "grup": "aktarilan",
+   "yazar": "Kernberg",
+   "yil": "1975",
+   "kunye": "Kernberg, O. (1975) Borderline Conditions and Pathological Narcissism. New York: Jason Aronson Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-kernberg-1980",
+   "grup": "aktarilan",
+   "yazar": "Kernberg",
+   "yil": "1980",
+   "kunye": "Kernberg, O. (1980) Internal World and External Reality. New York: Jason Aronson. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-3-21": 1,
+    "k-7-4": 1
+   }
+  },
+  {
+   "id": "kc-king-1983",
+   "grup": "aktarilan",
+   "yazar": "King",
+   "yil": "1983",
+   "kunye": "King, P. (1983) \"Paula Heimann's quest for her own identity as a psychoanalyst: An introductory memoir\", in M.Tonnesmann (ed.) About Children and Children-NoLonger: Collected Papers 1942–80. London: Routledge (1989), pp. 1–9. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-6-1": 2
+   }
+  },
+  {
+   "id": "kc-king-steiner-1991",
+   "grup": "aktarilan",
+   "yazar": "King / Steiner",
+   "yil": "1991",
+   "kunye": "King, P. and Steiner, R. (1991) The Freud-Klein Controversies 1941–1945. London: Tavistock/Routledge. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-3-1": 1,
+    "k-3-21": 1,
+    "k-7-1": 1
+   }
+  },
+  {
+   "id": "kc-klein-1921",
+   "grup": "aktarilan",
+   "yazar": "Klein",
+   "yil": "1921",
+   "kunye": "Klein, M. (1921) \"The development of a child\", in The Writings of Melanie Klein, Vol. 1. London: Hogarth Press, pp. 1–53. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-klein-1923",
+   "grup": "aktarilan",
+   "yazar": "Klein",
+   "yil": "1923",
+   "kunye": "Klein, M. (1923) Sözlüğün kaynakçalarında bu yıla ait birden çok eser var: \"The role of the school in the libidinal development of the child\", in The Writings of Melanie Klein, Vol. 1. London: Hogarth Press, pp. 59–76; \"Early analysis\", in The Writings of Melanie Klein, Vol. 1. London: Hogarth Press, pp. 77– === S371 === 105; \"Infant analysis\", in The Writings of Melanie Klein, Vol. 1. London: Hogarth Press, pp. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-klein-1936",
+   "grup": "aktarilan",
+   "yazar": "Klein",
+   "yil": "1936",
+   "kunye": "Klein, M. (1936) \"Weaning\", in The Writings of Melanie Klein, Vol. 1. London: Hogarth Press, pp. 290–305. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-klein-1950",
+   "grup": "aktarilan",
+   "yazar": "Klein",
+   "yil": "1950",
+   "kunye": "Klein, M. (1950) \"On the criteria for the termination of a psychoanalysis\", in The Writings of Melanie Klein, Vol. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-klein-1955",
+   "grup": "aktarilan",
+   "yazar": "Klein",
+   "yil": "1955",
+   "kunye": "Klein, M. (1955) Sözlüğün kaynakçalarında bu yıla ait birden çok eser var: \"On identification\", in M.Klein, P.Heimann and R.MoneyKyrle (eds) New Directions in Psychoanalysis. London: Tavistock, pp. 309–345; \"The psychoanalytic play technique: Its history and significance\", in M. Klein, P.Heimann and R.MoneyKyrle (eds) New Directions in Psychoanalysis. London: Tavistock, pp. 3–22: also in The Writings of Melanie Klein, Vol. 3. London: Hogarth Press (1975), pp. 122–140. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-2-1": 2,
+    "k-3-24": 1
+   }
+  },
+  {
+   "id": "kc-klein-1958",
+   "grup": "aktarilan",
+   "yazar": "Klein",
+   "yil": "1958",
+   "kunye": "Klein, M. (1958) \"On the development of mental functioning\", in The Writings of Melanie Klein, Vol. 3. London: Hogarth Press, pp. 236–246. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-3-2": 1,
+    "k-3-21": 1
+   }
+  },
+  {
+   "id": "kc-klein-1960",
+   "grup": "aktarilan",
+   "yazar": "Klein",
+   "yil": "1960",
+   "kunye": "Klein, M. (1960) \"A note on depression in the schizophrenic\", in The Writings of Melanie Klein, Vol. 3. London: Hogarth Press, pp. 264–267. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-4-4": 1
+   }
+  },
+  {
+   "id": "kc-klein-1963",
+   "grup": "aktarilan",
+   "yazar": "Klein",
+   "yil": "1963",
+   "kunye": "Klein, M. (1963) \"On the sense of loneliness\", in The Writings of Melanie Klein, Vol. 3. London: Hogarth Press, pp. 300–313. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-3-24": 1
+   }
+  },
+  {
+   "id": "kc-kohut-1971",
+   "grup": "aktarilan",
+   "yazar": "Kohut",
+   "yil": "1971",
+   "kunye": "Kohut, H. (1971) The Analysis of the Self. New York: International Universities Press. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-kohut-1977",
+   "grup": "aktarilan",
+   "yazar": "Kohut",
+   "yil": "1977",
+   "kunye": "Kohut, H. (1977) The Restoration of the Self. New York: International Universities Press. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-meisel-kendrick-1986",
+   "grup": "aktarilan",
+   "yazar": "Meisel / Kendrick",
+   "yil": "1986",
+   "kunye": "Meisel, P. and Kendrick, W. (1986) BloomsburylFreud: The Letters of James and Alix Strachey. London: Chatto & Windus. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-meltzer-1968",
+   "grup": "aktarilan",
+   "yazar": "Meltzer",
+   "yil": "1968",
+   "kunye": "Meltzer, D. (1968) Sözlüğün kaynakçalarında bu yıla ait birden çok eser var: \"Terror, persecution, dread—a dissection of paranoid anxieties\", Int. J. Psycho-Anal 49:396–400; \"An interruption technique for the analytic impasse\", in A.Hahn (ed.) Sincerity and Other Works: Collected Papers of Donald Meltzer. London: Karnac Books (1994), pp. 152–165; The Psycho-Analytic Process. Strath Tay: Clunie Press. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-meltzer-1978",
+   "grup": "aktarilan",
+   "yazar": "Meltzer",
+   "yil": "1978",
+   "kunye": "Meltzer, D. (1978) Sözlüğün kaynakçalarında bu yıla ait birden çok eser var: The Kleinian Development: Part II, Richard Week-by-Week. Strath Tay: Clunie Press; \"A note on Bion's concept of reversal of alpha-function\", in The Kleinian Development, Part 111. Strath Tay: Clunie Press, pp. 119–126. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-mitchell-1988",
+   "grup": "aktarilan",
+   "yazar": "Mitchell",
+   "yil": "1988",
+   "kunye": "Mitchell, S. (1988) Relational Concepts in Psychoanalysis: An Integration. Cambridge, MA: International Universities Press. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-moneykyrle-1955",
+   "grup": "aktarilan",
+   "yazar": "MoneyKyrle",
+   "yil": "1955",
+   "kunye": "MoneyKyrle, R. (1955) \"An inconclusive contribution to the theory of the death instinct\", in D.Meltzer (ed.) Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-3-21": 1
+   }
+  },
+  {
+   "id": "kc-moneykyrle-1956",
+   "grup": "aktarilan",
+   "yazar": "MoneyKyrle",
+   "yil": "1956",
+   "kunye": "MoneyKyrle, R. (1956) \"Normal countertransference and some of its deviations\", in The Collected Papers of Roger Money-Kyrie. Strath Tay: Clunie Press (1978), pp. 330–342. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-6-1": 1
+   }
+  },
+  {
+   "id": "kc-ogden-1986",
+   "grup": "aktarilan",
+   "yazar": "Ogden",
+   "yil": "1986",
+   "kunye": "Ogden, T. (1986) The Matrix of the Mind. Northvale, NJ: Jason Aronson. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-peters-1985",
+   "grup": "aktarilan",
+   "yazar": "Peters",
+   "yil": "1985",
+   "kunye": "Peters, U.H. (1985) Anna Freud: A Life Dedicated to Children. London: Weidenfeld & Nicolson. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-1-2": 1
+   }
+  },
+  {
+   "id": "kc-racker-1948",
+   "grup": "aktarilan",
+   "yazar": "Racker",
+   "yil": "1948",
+   "kunye": "Racker, H. (1948) \"A contribution to the problem of countertransference\", Int. J. Psycho-Anal. 34:313–324. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-riviere-1932",
+   "grup": "aktarilan",
+   "yazar": "Riviere",
+   "yil": "1932",
+   "kunye": "Riviere, J. (1932) \"Jealousy as a mechanism of defence\", Int. J. Psycho-Anal. 13:414–424. Aktaran: Klein 1957.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-rosenfeld-1947",
+   "grup": "aktarilan",
+   "yazar": "Rosenfeld",
+   "yil": "1947",
+   "kunye": "Rosenfeld, H. (1947) \"Analysis of a schizophrenic state with depersonalization\", Int. J. Psycho-Anal 28:130– === S92 === 139. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-3-4": 1
+   }
+  },
+  {
+   "id": "kc-rosenfeld-1950",
+   "grup": "aktarilan",
+   "yazar": "Rosenfeld",
+   "yil": "1950",
+   "kunye": "Rosenfeld, H. (1950) \"Notes on the psychopathology of confusional states in chronic schizophrenias\", in Psychotic States. London: Hogarth Press, pp. 52–62. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-rosenfeld-1952",
+   "grup": "aktarilan",
+   "yazar": "Rosenfeld",
+   "yil": "1952",
+   "kunye": "Rosenfeld, H. (1952) \"Notes on the psychoanalysis of the superego conflict in an acute schizophrenic patient\", Int. J. Psycho-Anal. 33:11–31; republished in Psychotic States. London: Hogarth Press (1965), pp. Aktaran: Spillius vd. 2011; Klein 1952, s. 53–54, dipnot.",
+   "gectigi_bolumler": {
+    "k-3-20": 1
+   }
+  },
+  {
+   "id": "kc-rosenfeld-1964",
+   "grup": "aktarilan",
+   "yazar": "Rosenfeld",
+   "yil": "1964",
+   "kunye": "Rosenfeld, H. (1964) \"On the psychopathology of narcissism: A clinical approach\", Int. J. Psycho-Anal. 45:332–337; reprinted in Psychotic States. London: Hogarth Press (1965), pp. 169–179. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-rosenfeld-1965",
+   "grup": "aktarilan",
+   "yazar": "Rosenfeld",
+   "yil": "1965",
+   "kunye": "Rosenfeld, H. (1965) Psychotic States. London: Hogarth Press. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-6-6": 1
+   }
+  },
+  {
+   "id": "kc-rosenfeld-1971",
+   "grup": "aktarilan",
+   "yazar": "Rosenfeld",
+   "yil": "1971",
+   "kunye": "Rosenfeld, H. (1971) \"A clinical approach to the psychoanalytical theory of the life and death instincts: An investigation into the aggressive aspects of narcissism\", Int. J. Psycho-Anal. 52:169–178; reprinted in E.B.Spillius (ed.) Melanie Klein Today, Vol. 1. London: Routledge (1988), pp. 239–255. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-rosenfeld-1971-2",
+   "grup": "aktarilan",
+   "yazar": "Rosenfeld",
+   "yil": "1971",
+   "kunye": "Rosenfeld, H. (1971) \"Contribution to the psychopathology of psychotic states: The importance of projective identification in the ego structure and the object relations of the psychotic patient\", in P.Doucet and C.Laurin (eds) Problems of Psychosis. The Hague: Excerpta Medica, pp. 115–128; also in E.Spillius (ed.) Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-rosenfeld-1987",
+   "grup": "aktarilan",
+   "yazar": "Rosenfeld",
+   "yil": "1987",
+   "kunye": "Rosenfeld, H. (1987) Impasse and Interpretation. London: Tavistock-Routledge. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-6-1": 1,
+    "k-6-6": 1
+   }
+  },
+  {
+   "id": "kc-sandler-vd-1973",
+   "grup": "aktarilan",
+   "yazar": "Sandler / vd",
+   "yil": "1973",
+   "kunye": "Sandler, Dare ve Holder (1973). Künyesi kaynaklarımızda yok. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-schafer-1997",
+   "grup": "aktarilan",
+   "yazar": "Schafer",
+   "yil": "1997",
+   "kunye": "Schafer, R. (1997) The Contemporary Kleinians of London. Madison, CT: International Universities Press. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-segal-1950",
+   "grup": "aktarilan",
+   "yazar": "Segal",
+   "yil": "1950",
+   "kunye": "Segal, H. (1950) \"Some aspects of the analysis of a schizophrenic\", Int. J. Psycho-Anal. 31:268–278; republished in The Work of Hanna Segal. New York: Jason Aronson, pp. 101–120. Aktaran: Spillius vd. 2011; Klein 1952, s. 53–54, dipnot.",
+   "gectigi_bolumler": {
+    "k-3-20": 1,
+    "k-6-3": 1
+   }
+  },
+  {
+   "id": "kc-segal-1952",
+   "grup": "aktarilan",
+   "yazar": "Segal",
+   "yil": "1952",
+   "kunye": "Segal, H. (1952) \"A psychoanalytical approach to aesthetics\", Int. J. Psycho-Anal. 33: 196–207. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-segal-1957",
+   "grup": "aktarilan",
+   "yazar": "Segal",
+   "yil": "1957",
+   "kunye": "Segal, H. (1957) \"Notes on symbol formation\", Int. J. Psycho-Anal 38:391–397; also in The Work of Hanna Segal. New York: Jason Aronson (1981), pp. 49–65. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-6-7": 1
+   }
+  },
+  {
+   "id": "kc-segal-1964",
+   "grup": "aktarilan",
+   "yazar": "Segal",
+   "yil": "1964",
+   "kunye": "Segal, H. (1964) Introduction to the Work of Melanie Klein. London: Hogarth Press. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-segal-1979a",
+   "grup": "aktarilan",
+   "yazar": "Segal",
+   "yil": "1979a",
+   "kunye": "Segal, H. (1979a) Postcript to \"Notes on symbol formation\", in The Work of Hanna Segal. New York: Jason Aronson (1981), p. 60–65. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-segal-1979b",
+   "grup": "aktarilan",
+   "yazar": "Segal",
+   "yil": "1979b",
+   "kunye": "Segal, H. (1979b) Klein. London: Fontana. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-segal-1987",
+   "grup": "aktarilan",
+   "yazar": "Segal",
+   "yil": "1987",
+   "kunye": "Segal, H. (1987) \"Silence is the real crime\", Int. Rev. Psycho-Anal. 14:3–12. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-segal-1991",
+   "grup": "aktarilan",
+   "yazar": "Segal",
+   "yil": "1991",
+   "kunye": "Segal, H. (1991) Sözlüğün kaynakçalarında bu yıla ait birden çok eser var: \"Phantasy\", in Dream, Phantasy and Art. London: Routledge, pp. 16–30; \"Imagination, play and art\", in Dream, Phantasy and Art. London: Routledge, pp. 101–109; \"On symbolism\", in Psychoanalysis, Literature and War. London: Routledge, pp. 41–48. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-segal-1994",
+   "grup": "aktarilan",
+   "yazar": "Segal",
+   "yil": "1994",
+   "kunye": "Segal, H. (1994) \"Phantasy and reality\", Int. J. Psycho-Anal. 75:395–401. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-3-1": 1
+   }
+  },
+  {
+   "id": "kc-segal-1997",
+   "grup": "aktarilan",
+   "yazar": "Segal",
+   "yil": "1997",
+   "kunye": "Segal, H. (1997) \"On the clinical usefulness of the concept of the death instinct\", in Psychoanalysis, Literature and War. London: Routledge, pp. 17–26 === S356 === Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-3-21": 1
+   }
+  },
+  {
+   "id": "kc-segal-2007",
+   "grup": "aktarilan",
+   "yazar": "Segal",
+   "yil": "2007",
+   "kunye": "Segal, H. (2007) Yesterday, Today and Tomorrow. London: Routledge (2007), pp. 230–234. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-sodre-2004",
+   "grup": "aktarilan",
+   "yazar": "Sodré",
+   "yil": "2004",
+   "kunye": "Sodré, I. (2004), \"Who's who? Notes on pathological identifications\", in E. Hargreaves and A.Varchevker (eds) In Pursuit of Psychic Change: The Betty Joseph Workshop. London: Brunner-Routledge, pp. 53–68. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-3-4": 1
+   }
+  },
+  {
+   "id": "kc-spillius-1993",
+   "grup": "aktarilan",
+   "yazar": "Spillius",
+   "yil": "1993",
+   "kunye": "Spillius, E. (1993) \"Varieties of envious experience\", Int. J. Psycho-Anal. 74: 1199–1212. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-3-9": 1,
+    "k-7-2": 2
+   }
+  },
+  {
+   "id": "kc-spillius-2007",
+   "grup": "aktarilan",
+   "yazar": "Spillius",
+   "yil": "2007",
+   "kunye": "Spillius, E.B. (2007) \"In Melanie Klein's archive\", in Encounters with Melanie Klein: Selected Papers of Elizabeth Spillius P.Roth and R.Rusbridger (eds). London: Routledge, pp. 65–126. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-3-9": 1
+   }
+  },
+  {
+   "id": "kc-steiner-1981",
+   "grup": "aktarilan",
+   "yazar": "Steiner",
+   "yil": "1981",
+   "kunye": "Steiner, J. (1981) \"Perverse relationships between parts of self: A clinical illustration\", Int. J. Psycho-Anal 63:241– 251. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-6-6": 1
+   }
+  },
+  {
+   "id": "kc-steiner-1985",
+   "grup": "aktarilan",
+   "yazar": "Steiner",
+   "yil": "1985",
+   "kunye": "Steiner, R. (1985) \"Some thoughts about tradition and change arising from an examination of the British Psycho-Analytical Society's Controversial Discussions\", Int. Rev. Psycho-Anal. 12:27–71. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-steiner-1987",
+   "grup": "aktarilan",
+   "yazar": "Steiner",
+   "yil": "1987",
+   "kunye": "Steiner, J. (1987) \"The interplay between pathological organisations and the paranoid-schizoid and depressive positions\", Int. J. Psycho-Anal. 68:69–80. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-6-6": 1
+   }
+  },
+  {
+   "id": "kc-steiner-1992",
+   "grup": "aktarilan",
+   "yazar": "Steiner",
+   "yil": "1992",
+   "kunye": "Steiner (1992). Künyesi kaynaklarımızda yok. Aktaran: Spillius vd. 2011 (yayımlanmamış).",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-steiner-1993",
+   "grup": "aktarilan",
+   "yazar": "Steiner",
+   "yil": "1993",
+   "kunye": "Steiner, J. (1993) Psychic Retreats: Pathological Organizations in Psychotic, Neurotic and Borderline Patients. London: Routledge. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-6-6": 1
+   }
+  },
+  {
+   "id": "kc-steiner-2008",
+   "grup": "aktarilan",
+   "yazar": "Steiner",
+   "yil": "2008",
+   "kunye": "Steiner, J. (2008) \"A personal review of Rosenfeld's contribution to clinical psychoanalysis\", in Rosenfeld in Retrospect: Some Essays on his Clinical Influence. London: Routledge, pp. 58–84. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-6-3": 1
+   }
+  },
+  {
+   "id": "kc-stokes-1963",
+   "grup": "aktarilan",
+   "yazar": "Stokes",
+   "yil": "1963",
+   "kunye": "Stokes, A. (1963) Painting and the Inner World. London: Tavistock. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-strachey-1930",
+   "grup": "aktarilan",
+   "yazar": "Strachey",
+   "yil": "1930",
+   "kunye": "Strachey (1930). Künyesi kaynaklarımızda yok. Aktaran: Klein 1931, s. 259.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-sutherland-1963",
+   "grup": "aktarilan",
+   "yazar": "Sutherland",
+   "yil": "1963",
+   "kunye": "Sutherland, J.D. (1963) \"Object relations theory and the conceptual model of psychoanalysis\", Br. J. Med. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-7-4": 1
+   }
+  },
+  {
+   "id": "kc-winnicott-1945",
+   "grup": "aktarilan",
+   "yazar": "Winnicott",
+   "yil": "1945",
+   "kunye": "Winnicott, D.W. (1945) \"Primitive emotional development\", Int. J. Psycho-Anal. 26: 137–142. Aktaran: Klein 1946/1952, s. 4, 6.",
+   "gectigi_bolumler": {}
+  },
+  {
+   "id": "kc-winnicott-1960",
+   "grup": "aktarilan",
+   "yazar": "Winnicott",
+   "yil": "1960",
+   "kunye": "Winnicott, D.W. (1960) \"The theory of the infant-parent relationship\", Int. J. Psycho-Anal. 41: 585–595. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-7-3": 1
+   }
+  },
+  {
+   "id": "kc-zetzel-1958",
+   "grup": "aktarilan",
+   "yazar": "Zetzel",
+   "yil": "1958",
+   "kunye": "Zetzel, E. (1958) \"Review of Klein's Envy and Gratitude\", Psychoanal. Q. 27: 409–412. Aktaran: Spillius vd. 2011.",
+   "gectigi_bolumler": {
+    "k-7-2": 2
+   }
+  }
+ ],
+ "atiflar": [
+  {
+   "bolum": "b-1",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "b-1",
+   "kaynak": "",
+   "sayfa": "",
+   "tur": "kontrol"
+  },
+  {
+   "bolum": "b-1",
+   "kaynak": "kc-klein-1946",
+   "sayfa": "102",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "b-1",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "b-1",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "b-1",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "23",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-1",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-1",
+   "kaynak": "kc-grosskurth-1986",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-1",
+   "kaynak": "kc-frank-2009",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-1-1",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-1-1",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-1-1",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-1-1",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-1-2",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-1-2",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-1-2",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-1-2",
+   "kaynak": "kc-peters-1985",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-1-2",
+   "kaynak": "kc-klein-1932",
+   "sayfa": "10",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-1-2",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-1-3",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-1-3",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-1-3",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-1-3",
+   "kaynak": "kc-klein-1932",
+   "sayfa": "11",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-1-3",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-1-3",
+   "kaynak": "kc-klein-1932",
+   "sayfa": "11",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-1-4",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-1-4",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-1-4",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-1-4",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-1-4",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-1-4",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-1-4",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-1-4",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-1-4",
+   "kaynak": "kc-klein-1932",
+   "sayfa": "11",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-1-4",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-1-4",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-1-4",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-1-5",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-1-5",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-1-5",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-1-5",
+   "kaynak": "",
+   "sayfa": "",
+   "tur": "kontrol"
+  },
+  {
+   "bolum": "k-1-5",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-1-6",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-1-6",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-1-6",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-1-6",
+   "kaynak": "kc-gammill-1989",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-1-6",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-2-1",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-2-1",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-2-1",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-2-1",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-2-1",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-2-1",
+   "kaynak": "kc-klein-1927",
+   "sayfa": "153",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-1",
+   "kaynak": "kc-klein-1932",
+   "sayfa": "62",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-1",
+   "kaynak": "kc-klein-1945",
+   "sayfa": "368",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-1",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-2-1",
+   "kaynak": "kc-klein-1955",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-2-1",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-2-1",
+   "kaynak": "kc-klein-1932",
+   "sayfa": "11",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-1",
+   "kaynak": "kc-klein-1955",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-2-1",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-2-2",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-2-2",
+   "kaynak": "kc-klein-1932",
+   "sayfa": "40",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-2",
+   "kaynak": "kc-klein-1932",
+   "sayfa": "40",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-2",
+   "kaynak": "kc-klein-1927",
+   "sayfa": "161",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-2",
+   "kaynak": "kc-klein-1927",
+   "sayfa": "161",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-2",
+   "kaynak": "kc-klein-1927",
+   "sayfa": "161",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-2",
+   "kaynak": "kc-klein-1932",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-2",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-2-3",
+   "kaynak": "kc-klein-1926",
+   "sayfa": "146",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-3",
+   "kaynak": "kc-klein-1926",
+   "sayfa": "146",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-3",
+   "kaynak": "kc-klein-1926",
+   "sayfa": "147",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-3",
+   "kaynak": "kc-klein-1926",
+   "sayfa": "147",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-3",
+   "kaynak": "kc-klein-1927",
+   "sayfa": "162",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-3",
+   "kaynak": "kc-klein-1927",
+   "sayfa": "162",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-3",
+   "kaynak": "kc-klein-1927",
+   "sayfa": "162",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-3",
+   "kaynak": "kc-klein-1927",
+   "sayfa": "163",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-3",
+   "kaynak": "kc-klein-1927",
+   "sayfa": "162",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-3",
+   "kaynak": "kc-klein-1927",
+   "sayfa": "162",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-3",
+   "kaynak": "kc-klein-1926",
+   "sayfa": "146",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-3",
+   "kaynak": "kc-klein-1926",
+   "sayfa": "146",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-3",
+   "kaynak": "kc-klein-1927",
+   "sayfa": "158",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-3",
+   "kaynak": "kc-klein-1927",
+   "sayfa": "159",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-3",
+   "kaynak": "kc-klein-1926",
+   "sayfa": "149",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-3",
+   "kaynak": "kc-klein-1927",
+   "sayfa": "182",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-4",
+   "kaynak": "kc-klein-1926",
+   "sayfa": "145",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-4",
+   "kaynak": "kc-klein-1926",
+   "sayfa": "145",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-4",
+   "kaynak": "kc-klein-1926",
+   "sayfa": "145",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-4",
+   "kaynak": "kc-klein-1929",
+   "sayfa": "221",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-4",
+   "kaynak": "kc-klein-1929",
+   "sayfa": "221",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-4",
+   "kaynak": "kc-klein-1929",
+   "sayfa": "224",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-5",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-2-5",
+   "kaynak": "",
+   "sayfa": "",
+   "tur": "kontrol"
+  },
+  {
+   "bolum": "k-2-5",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-2-5",
+   "kaynak": "kc-klein-1927",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-5",
+   "kaynak": "kc-klein-1927",
+   "sayfa": "154",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-5",
+   "kaynak": "kc-klein-1927",
+   "sayfa": "154",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-5",
+   "kaynak": "kc-klein-1927",
+   "sayfa": "158",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-5",
+   "kaynak": "kc-klein-1927",
+   "sayfa": "162",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-5",
+   "kaynak": "kc-klein-1927",
+   "sayfa": "182",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-5",
+   "kaynak": "kc-klein-1927",
+   "sayfa": "179",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-5",
+   "kaynak": "kc-klein-1927",
+   "sayfa": "160",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-5",
+   "kaynak": "kc-klein-1927",
+   "sayfa": "179",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-5",
+   "kaynak": "kc-klein-1927",
+   "sayfa": "182",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-6",
+   "kaynak": "kc-klein-1926",
+   "sayfa": "149",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-6",
+   "kaynak": "kc-klein-1927",
+   "sayfa": "161",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-6",
+   "kaynak": "kc-klein-1927",
+   "sayfa": "153",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-2-6",
+   "kaynak": "kc-klein-1926",
+   "sayfa": "146",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-1",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-1",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-1",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-1",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-1",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-1",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-1",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-1",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-1",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "294",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-1",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "294",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-1",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "294",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-1",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "294",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-1",
+   "kaynak": "kc-isaacs-1948",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-3-1",
+   "kaynak": "kc-king-steiner-1991",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-3-1",
+   "kaynak": "kc-bion-1962",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-3-1",
+   "kaynak": "kc-segal-1994",
+   "sayfa": "6",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-3-1",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "294",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-2",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-2",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-2",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-2",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-2",
+   "kaynak": "",
+   "sayfa": "",
+   "tur": "kontrol"
+  },
+  {
+   "bolum": "k-3-2",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "295",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-2",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "296",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-2",
+   "kaynak": "kc-klein-1946",
+   "sayfa": "100",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-2",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "296",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-2",
+   "kaynak": "kc-klein-1946",
+   "sayfa": "104",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-2",
+   "kaynak": "kc-klein-1946",
+   "sayfa": "101",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-2",
+   "kaynak": "kc-klein-1946",
+   "sayfa": "102",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-2",
+   "kaynak": "kc-klein-1958",
+   "sayfa": "245",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-3-3",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-3",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-3",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-3",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-3",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-3",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-3",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "296",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-3",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "296",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-3",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "296",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-3",
+   "kaynak": "kc-klein-1946",
+   "sayfa": "100",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-3",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "292",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-3",
+   "kaynak": "kc-klein-1946",
+   "sayfa": "100",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-3",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "293",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-3",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "296",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-3",
+   "kaynak": "kc-klein-1946",
+   "sayfa": "99",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-3",
+   "kaynak": "kc-klein-1946",
+   "sayfa": "100",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-3",
+   "kaynak": "kc-klein-1946-1952",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-3",
+   "kaynak": "kc-klein-1946",
+   "sayfa": "99",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-3",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "296",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-4",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-4",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-4",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-4",
+   "kaynak": "kc-klein-1946",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-4",
+   "kaynak": "kc-klein-1946",
+   "sayfa": "102",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-4",
+   "kaynak": "kc-klein-1946",
+   "sayfa": "102",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-4",
+   "kaynak": "kc-klein-1946",
+   "sayfa": "102",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-4",
+   "kaynak": "kc-klein-1946",
+   "sayfa": "102",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-4",
+   "kaynak": "kc-klein-1946",
+   "sayfa": "104",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-4",
+   "kaynak": "kc-klein-1946-1952",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-4",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "295",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-4",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "295",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-4",
+   "kaynak": "kc-rosenfeld-1947",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-3-4",
+   "kaynak": "kc-bion-1959",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-3-4",
+   "kaynak": "kc-bion-1962",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-3-4",
+   "kaynak": "kc-joseph-1987",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-3-4",
+   "kaynak": "kc-sodre-2004",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-3-4",
+   "kaynak": "kc-heimann-1950",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-3-5",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-5",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-5",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-5",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-5",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-5",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "284",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-5",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "290",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-5",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "316",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-5",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "316",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-5",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "297",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-5",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "310",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-5",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "315",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-5",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "304",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-5",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "308",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-5",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "296",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-5",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "297",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-6",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "285",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-6",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "304",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-6",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "297",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-6",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "297",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-6",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "318",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-6",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "318",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-6",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "297",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-7",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "297",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-7",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "298",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-7",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "299",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-7",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "299",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-7",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "319",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-7",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "319",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-7",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "317",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-7",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "309",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-8",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "311",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-8",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "320",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-8",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "320",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-8",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "321",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-8",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "311",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-8",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "314",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-8",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "320",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-8",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "337",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-8",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "337",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-8",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "338",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-8",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "322",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-8",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "322",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-8",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "336",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-8",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "337",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-8",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "337",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-9",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-9",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-9",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-9",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-9",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-9",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "23",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-9",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "17",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-9",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "17",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-9",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "296",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-9",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "25",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-9",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "26",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-9",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "296",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-9",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "26",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-9",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-9",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "64",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-9",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-9",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "297",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-9",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "27",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-9",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "27",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-9",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "64",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-9",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "67",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-9",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "23",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-9",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "23",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-9",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "17",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-9",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "25",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-9",
+   "kaynak": "kc-joffe-1969",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-3-9",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-9",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-9",
+   "kaynak": "kc-spillius-1993",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-3-9",
+   "kaynak": "kc-spillius-2007",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-3-9",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-9",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "23",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-9",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "23",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-9",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "24",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-9",
+   "kaynak": "kc-freud-1908",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-3-9",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-10",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-10",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-10",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-10",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "31",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-10",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "31",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-10",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "297",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-10",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "32",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-10",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "32",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-10",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "32",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-10",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "30",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-10",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "30",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-10",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "30",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-10",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-10",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "32",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-10",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "32",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-10",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "33",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-11",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "23",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-11",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "296",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-11",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "296",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-11",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "296",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-11",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "293",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-11",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "66",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-11",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "66",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-11",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "23",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-11",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "23",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-11",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "296",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-12",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-12",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-12",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-12",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-12",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "312",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-12",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "313",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-12",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "313",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-12",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "313",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-12",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "282",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-12",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "282",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-12",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "284",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-12",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-12",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "320",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-12",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "294",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-12",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "312",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-12",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-12",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "313",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-13",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-13",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-13",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "284",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-13",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "309",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-13",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "284",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-13",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-13",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "291",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-13",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "291",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-13",
+   "kaynak": "kc-abraham-1924",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-3-13",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-13",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "290",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-14",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-14",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "282",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-14",
+   "kaynak": "kc-klein-1946",
+   "sayfa": "99",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-14",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "50",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-14",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "293",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-14",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "293",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-14",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "293",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-14",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "293",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-14",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "293",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-14",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "294",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-14",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "294",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-14",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "282",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-14",
+   "kaynak": "kc-ferenczi-1909",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-3-14",
+   "kaynak": "kc-freud-1915",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-3-14",
+   "kaynak": "kc-freud-1925",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-3-14",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-14",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "293",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-14",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "291",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-15",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-15",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-15",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "48",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-15",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "48",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-15",
+   "kaynak": "kc-klein-1946",
+   "sayfa": "100",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-15",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "292",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-15",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "282",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-15",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "282",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-15",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "289",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-15",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "284",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-15",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "316",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-15",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-15",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-15",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "38",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-15",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "296",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-16",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-16",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-16",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-16",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-16",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-16",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-16",
+   "kaynak": "kc-klein-1933",
+   "sayfa": "267",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-16",
+   "kaynak": "kc-klein-1933",
+   "sayfa": "267",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-16",
+   "kaynak": "kc-klein-1933",
+   "sayfa": "268",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-16",
+   "kaynak": "kc-klein-1933",
+   "sayfa": "267",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-16",
+   "kaynak": "kc-klein-1933",
+   "sayfa": "270",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-16",
+   "kaynak": "kc-klein-1933",
+   "sayfa": "269",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-16",
+   "kaynak": "kc-klein-1933",
+   "sayfa": "270",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-16",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-16",
+   "kaynak": "kc-klein-1933",
+   "sayfa": "270",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-16",
+   "kaynak": "kc-klein-1933",
+   "sayfa": "271",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-16",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-16",
+   "kaynak": "kc-klein-1945",
+   "sayfa": "388",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-16",
+   "kaynak": "kc-klein-1945",
+   "sayfa": "388",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-16",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-16",
+   "kaynak": "kc-klein-1933",
+   "sayfa": "270",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-16",
+   "kaynak": "kc-klein-1933",
+   "sayfa": "275",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-16",
+   "kaynak": "kc-klein-1945",
+   "sayfa": "386",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-16",
+   "kaynak": "kc-klein-1945",
+   "sayfa": "388",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-16",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-17",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-17",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-17",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-17",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-17",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-17",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-17",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-17",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "186",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-17",
+   "kaynak": "kc-klein-1930",
+   "sayfa": "237",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-17",
+   "kaynak": "kc-klein-1930",
+   "sayfa": "237",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-17",
+   "kaynak": "kc-klein-1930",
+   "sayfa": "238",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-17",
+   "kaynak": "kc-klein-1930",
+   "sayfa": "238",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-17",
+   "kaynak": "kc-klein-1930",
+   "sayfa": "241",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-17",
+   "kaynak": "kc-klein-1930",
+   "sayfa": "241",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-17",
+   "kaynak": "kc-klein-1930",
+   "sayfa": "247",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-17",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-17",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "186",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-17",
+   "kaynak": "kc-klein-1930",
+   "sayfa": "237",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-17",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-17",
+   "kaynak": "kc-klein-1930",
+   "sayfa": "237",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-17",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "186",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-17",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "186",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-17",
+   "kaynak": "kc-klein-1930",
+   "sayfa": "238",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-17",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "186",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-klein-1928",
+   "sayfa": "202",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-klein-1945",
+   "sayfa": "378",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-klein-1945",
+   "sayfa": "378",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-klein-1945",
+   "sayfa": "379",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-klein-1945",
+   "sayfa": "379",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-klein-1945",
+   "sayfa": "380",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-klein-1945",
+   "sayfa": "380",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-klein-1945",
+   "sayfa": "378",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-klein-1945",
+   "sayfa": "380",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "111",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-klein-1928",
+   "sayfa": "206",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-klein-1928",
+   "sayfa": "212",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "111",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "111",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-klein-1933",
+   "sayfa": "267",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "111",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-klein-1945",
+   "sayfa": "378",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-klein-1945",
+   "sayfa": "339",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-klein-1945",
+   "sayfa": "360",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-klein-1945",
+   "sayfa": "362",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-klein-1945",
+   "sayfa": "370",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-klein-1945",
+   "sayfa": "377",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-klein-1945",
+   "sayfa": "387",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-klein-1945",
+   "sayfa": "388",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-klein-1945",
+   "sayfa": "388",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-klein-1945",
+   "sayfa": "389",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-klein-1945",
+   "sayfa": "389",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-klein-1945",
+   "sayfa": "389",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-18",
+   "kaynak": "kc-klein-1945",
+   "sayfa": "387",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "54",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "54",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "21",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "306",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "49",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "50",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "50",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "316",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "316",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "308",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "309",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "317",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "314",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "314",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "321",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "306",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "308",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "314",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-klein-1945",
+   "sayfa": "380",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "49",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "56",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "54",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "64",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-klein-1945",
+   "sayfa": "346",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-klein-1945",
+   "sayfa": "376",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-klein-1946-1952",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "308",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "64",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-19",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-20",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-20",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-20",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-20",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-20",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "48",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-20",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "53",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-20",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "53",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-20",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "53",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-20",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "55",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-20",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "55",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-20",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "55",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-20",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "55",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-20",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "53",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-20",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "54",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-20",
+   "kaynak": "kc-segal-1950",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-3-20",
+   "kaynak": "kc-rosenfeld-1952",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-3-20",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "53",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-20",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "54",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-20",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "54",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-20",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "56",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-20",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "56",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-20",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "56",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-20",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "56",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-20",
+   "kaynak": "kc-klein-1946-1952",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-20",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-20",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "48",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-20",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "24",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-20",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "29",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-20",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-20",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "54",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-20",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "55",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-20",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "56",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-20",
+   "kaynak": "kc-heimann-1950",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-3-20",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "",
+   "sayfa": "",
+   "tur": "kontrol"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-klein-1932",
+   "sayfa": "183",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-klein-1946-1952",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-klein-1932",
+   "sayfa": "183",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-klein-1946-1952",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "48",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "304",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "36",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "36",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "304",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-klein-1958",
+   "sayfa": "238",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-klein-1932",
+   "sayfa": "184",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-klein-1932",
+   "sayfa": "184",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-klein-1946-1952",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "23",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "54",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "23",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "305",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "81",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "19",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "305",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "305",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-klein-1932",
+   "sayfa": "183",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-benedek-1931",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-klein-1932",
+   "sayfa": "183",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "302",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-king-steiner-1991",
+   "sayfa": "377",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-klein-1946-1952",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "19",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-moneykyrle-1955",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-kernberg-1969",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-kernberg-1980",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "305",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-feldman-2000",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "305",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-klein-1932",
+   "sayfa": "184",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-klein-1932",
+   "sayfa": "184",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-klein-1946-1952",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-klein-1946-1952",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "306",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-21",
+   "kaynak": "kc-segal-1997",
+   "sayfa": "25",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-3-22",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-22",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-22",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-22",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-22",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-22",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-22",
+   "kaynak": "kc-freud-1916",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-3-22",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-22",
+   "kaynak": "kc-klein-1928",
+   "sayfa": "204",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-22",
+   "kaynak": "kc-klein-1931",
+   "sayfa": "258",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-22",
+   "kaynak": "kc-klein-1928",
+   "sayfa": "204",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-22",
+   "kaynak": "kc-klein-1928",
+   "sayfa": "204",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-22",
+   "kaynak": "kc-klein-1931",
+   "sayfa": "259",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-22",
+   "kaynak": "kc-klein-1931",
+   "sayfa": "259",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-22",
+   "kaynak": "kc-klein-1928",
+   "sayfa": "204",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-22",
+   "kaynak": "kc-klein-1928",
+   "sayfa": "204",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-22",
+   "kaynak": "kc-klein-1931",
+   "sayfa": "259",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-22",
+   "kaynak": "kc-klein-1931",
+   "sayfa": "258",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-22",
+   "kaynak": "kc-klein-1931",
+   "sayfa": "260",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-22",
+   "kaynak": "kc-klein-1931",
+   "sayfa": "260",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-22",
+   "kaynak": "kc-klein-1930",
+   "sayfa": "238",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-22",
+   "kaynak": "kc-klein-1930",
+   "sayfa": "245",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-22",
+   "kaynak": "kc-klein-1930",
+   "sayfa": "250",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-22",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "333",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-22",
+   "kaynak": "kc-klein-1928",
+   "sayfa": "204",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-22",
+   "kaynak": "kc-klein-1930",
+   "sayfa": "238",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-22",
+   "kaynak": "kc-klein-1931",
+   "sayfa": "258",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-22",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "333",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-22",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "334",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-22",
+   "kaynak": "kc-klein-1931",
+   "sayfa": "254",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-22",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "333",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-22",
+   "kaynak": "kc-klein-1931",
+   "sayfa": "254",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-22",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "334",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-freud-1921",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-klein-1946-1952",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-klein-1946-1952",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-klein-1946-1952",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-klein-1946-1952",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-klein-1946-1952",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "38",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "39",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "66",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-klein-1946-1952",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "373",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "297",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "453",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-klein-1932",
+   "sayfa": "172",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "453",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "297",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "316",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-klein-1946-1952",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "373",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "38",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-britton-2003",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "374",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "23",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "41",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "38",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "373",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-klein-1946-1952",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-23",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "298",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "",
+   "sayfa": "",
+   "tur": "kontrol"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-klein-1946-1952",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-klein-1946-1952",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-klein-1946-1952",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-klein-1946-1952",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "36",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "37",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "37",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "38",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "390",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-klein-1946-1952",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "390",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-klein-1963",
+   "sayfa": "301",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "74",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "75",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "69",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "29",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "56",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "76",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "390",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "306",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-klein-1946-1952",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "56",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "390",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-klein-1955",
+   "sayfa": "144",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "37",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "390",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "60",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "37",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-klein-1946-1952",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "60",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-24",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "38",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-25",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-25",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-25",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-25",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-25",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-25",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-3-25",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-25",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "296",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-25",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "296",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-25",
+   "kaynak": "kc-klein-1948",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-25",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "473",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-25",
+   "kaynak": "kc-klein-1949",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-25",
+   "kaynak": "kc-klein-1928",
+   "sayfa": "202",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-25",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "299",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-25",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "315",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-25",
+   "kaynak": "kc-klein-1946-1952",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-25",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "473",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-25",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "473",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-25",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "473",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-25",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "296",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-25",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "473",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-25",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "296",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-25",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "299",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-25",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "473",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-3-25",
+   "kaynak": "kc-klein-1930",
+   "sayfa": "250",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-25",
+   "kaynak": "kc-klein-1928",
+   "sayfa": "202",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-3-25",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "308",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-4",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-4",
+   "kaynak": "kc-klein-1948",
+   "sayfa": "391",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-4",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-4-2",
+   "kaynak": "kc-klein-1932",
+   "sayfa": "11",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-4-4",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-4-4",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-4-4",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-4-4",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-4-4",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-4-4",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-4-4",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-4-4",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-4-4",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-4-4",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-4-4",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-4-4",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-4-4",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-4-4",
+   "kaynak": "",
+   "sayfa": "",
+   "tur": "kontrol"
+  },
+  {
+   "bolum": "k-4-4",
+   "kaynak": "kc-klein-1948",
+   "sayfa": "392",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-4-4",
+   "kaynak": "kc-klein-1949",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-4-4",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-4-4",
+   "kaynak": "kc-klein-1948",
+   "sayfa": "391",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-4-4",
+   "kaynak": "kc-klein-1960",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-5",
+   "kaynak": "kc-klein-1932",
+   "sayfa": "10",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-5",
+   "kaynak": "kc-klein-1945",
+   "sayfa": "386",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-5-1",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-5-1",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-5-1",
+   "kaynak": "",
+   "sayfa": "",
+   "tur": "kontrol"
+  },
+  {
+   "bolum": "k-5-1",
+   "kaynak": "kc-klein-1945",
+   "sayfa": "386",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-5-1",
+   "kaynak": "kc-klein-1945",
+   "sayfa": "387",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-5-1",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "48",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-5-1",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "48",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-5-1",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "294",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-5-1",
+   "kaynak": "kc-klein-1959",
+   "sayfa": "295",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-5-1",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "337",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-5-1",
+   "kaynak": "kc-klein-1930",
+   "sayfa": "238",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-5-1",
+   "kaynak": "kc-klein-1945",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-5-1",
+   "kaynak": "kc-klein-1945",
+   "sayfa": "386",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-5-2",
+   "kaynak": "",
+   "sayfa": "",
+   "tur": "kontrol"
+  },
+  {
+   "bolum": "k-5-2",
+   "kaynak": "kc-klein-1927",
+   "sayfa": "182",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-5-2",
+   "kaynak": "kc-klein-1927",
+   "sayfa": "182",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-5-2",
+   "kaynak": "kc-klein-1927",
+   "sayfa": "183",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-5-2",
+   "kaynak": "kc-klein-1927",
+   "sayfa": "182",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-5-2",
+   "kaynak": "kc-klein-1927",
+   "sayfa": "184",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-5-2",
+   "kaynak": "kc-klein-1927",
+   "sayfa": "182",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-5-3",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-5-3",
+   "kaynak": "kc-klein-1932",
+   "sayfa": "10",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-5-3",
+   "kaynak": "kc-klein-1945",
+   "sayfa": "386",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-5-3",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-5-3",
+   "kaynak": "kc-klein-1927",
+   "sayfa": "184",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-5-3",
+   "kaynak": "kc-klein-1945",
+   "sayfa": "368",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-6",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-6",
+   "kaynak": "",
+   "sayfa": "",
+   "tur": "kontrol"
+  },
+  {
+   "bolum": "k-6",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-6",
+   "kaynak": "kc-feldman-2007",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-6-1",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-6-1",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-6-1",
+   "kaynak": "kc-heimann-1942",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-6-1",
+   "kaynak": "kc-freud-1912",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-6-1",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "226",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-6-1",
+   "kaynak": "kc-moneykyrle-1956",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-6-1",
+   "kaynak": "kc-pick-1985",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-6-1",
+   "kaynak": "kc-rosenfeld-1987",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-6-1",
+   "kaynak": "kc-king-1983",
+   "sayfa": "6",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-6-1",
+   "kaynak": "kc-king-1983",
+   "sayfa": "7",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-6-2",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-6-2",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-6-3",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-6-3",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-6-3",
+   "kaynak": "kc-segal-1950",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-6-3",
+   "kaynak": "kc-bion-1956",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-6-3",
+   "kaynak": "kc-klein-1957",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-6-3",
+   "kaynak": "kc-steiner-2008",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-6-4",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-6-4",
+   "kaynak": "",
+   "sayfa": "",
+   "tur": "kontrol"
+  },
+  {
+   "bolum": "k-6-4",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-6-4",
+   "kaynak": "kc-bion-1961",
+   "sayfa": "8",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-6-4",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-6-4",
+   "kaynak": "kc-klein-1946",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-6-4",
+   "kaynak": "kc-bion-1961",
+   "sayfa": "149",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-6-5",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-6-5",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-6-5",
+   "kaynak": "kc-klein-1952",
+   "sayfa": "55",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-6-6",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-6-6",
+   "kaynak": "",
+   "sayfa": "",
+   "tur": "kontrol"
+  },
+  {
+   "bolum": "k-6-6",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-6-6",
+   "kaynak": "kc-steiner-1981",
+   "sayfa": "242",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-6-6",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "208",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-6-6",
+   "kaynak": "kc-steiner-1987",
+   "sayfa": "70",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-6-6",
+   "kaynak": "kc-rosenfeld-1965",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-6-6",
+   "kaynak": "kc-rosenfeld-1987",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-6-6",
+   "kaynak": "kc-steiner-1993",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-6-7",
+   "kaynak": "kc-heimann-1950",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-6-7",
+   "kaynak": "kc-klein-1930",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-6-7",
+   "kaynak": "kc-klein-1930",
+   "sayfa": "237",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-6-7",
+   "kaynak": "kc-segal-1957",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-7",
+   "kaynak": "",
+   "sayfa": "",
+   "tur": "kontrol"
+  },
+  {
+   "bolum": "k-7",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-7",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-7-1",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-7-1",
+   "kaynak": "kc-freud-1911",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-7-1",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-7-1",
+   "kaynak": "kc-king-steiner-1991",
+   "sayfa": "424",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-7-1",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "23",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-7-2",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-7-2",
+   "kaynak": "kc-spillius-1993",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-7-2",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-7-2",
+   "kaynak": "kc-joffe-1969",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-7-2",
+   "kaynak": "kc-zetzel-1958",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-7-2",
+   "kaynak": "kc-zetzel-1958",
+   "sayfa": "411",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-7-2",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "183",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-7-2",
+   "kaynak": "kc-guntrip-1961",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-7-2",
+   "kaynak": "kc-guntrip-1961",
+   "sayfa": "344",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-7-2",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "182",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-7-2",
+   "kaynak": "kc-spillius-1993",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-7-3",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-7-3",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-7-3",
+   "kaynak": "kc-jones-1935",
+   "sayfa": "273",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-7-3",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "339",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-7-3",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-7-3",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "306",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-7-3",
+   "kaynak": "kc-klein-1940",
+   "sayfa": "313",
+   "tur": "birincil"
+  },
+  {
+   "bolum": "k-7-3",
+   "kaynak": "kc-winnicott-1960",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-7-3",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "251",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-7-4",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-7-4",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-7-4",
+   "kaynak": "kc-fairbairn-1949",
+   "sayfa": "154",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-7-4",
+   "kaynak": "kc-sutherland-1963",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-7-4",
+   "kaynak": "kc-kernberg-1980",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-7-5",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "sozlukten"
+  },
+  {
+   "bolum": "k-7-5",
+   "kaynak": "kc-spillius-vd-2011",
+   "sayfa": "",
+   "tur": "ikincil"
+  },
+  {
+   "bolum": "k-7-5",
+   "kaynak": "kc-hartmann-1939",
+   "sayfa": "",
+   "tur": "aktarilan"
+  },
+  {
+   "bolum": "k-7-6",
+   "kaynak": "kc-klein-1935",
+   "sayfa": "306",
+   "tur": "birincil"
+  }
+ ]
+}

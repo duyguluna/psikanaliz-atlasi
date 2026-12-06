@@ -1,6 +1,6 @@
 # Data dictionary — Atlas of the History of Psychoanalysis (English CSV set)
 
-Version 0.10.0-preview. These files are an English rendering of `data/atlas.json` (UTF-8 with BOM for Excel). Ids are identical to the Turkish files in `data/export/`, so the two sets can be joined. List fields are separated by ` ; `. Licence: CC BY 4.0. Meaning and limits: `site/yontem.en.html`.
+Version 0.10.1-preview. These files are an English rendering of `data/atlas.json` (UTF-8 with BOM for Excel). Ids are identical to the Turkish files in `data/export/`, so the two sets can be joined. List fields are separated by ` ; `. Licence: CC BY 4.0. Meaning and limits: `site/yontem.en.html`.
 
 ## Common fields
 | field | meaning |

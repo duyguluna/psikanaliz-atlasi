@@ -121,11 +121,11 @@
 <li><b>Selection bias.</b> The post-2000 section consists of selected persons and institutions; the post-2000 rise in the “Years” chart is a result of this selection, not a real increase.</li>
 <li><b>Missing information.</b> The birth year of <span id="eksikDogum">a number of people</span> is unknown; a number of persons have not yet been connected by any link (names for which the sources give no relationship). The absence of a connection does not mean “no relationship”.</li>
 <li><b>Geographical scope.</b> The atlas gives weight to the main centres of psychoanalysis (Vienna, Berlin, Budapest, London, Paris, New York, Buenos Aires) and, by deliberate choice, to Türkiye. The history of psychoanalysis in countries such as Italy, Japan, Russia, Scandinavia, Israel, Canada, Australia and India appears only in a limited way, through persons connected with these centres; for example, Edoardo Weiss, Cesare Musatti, Heisaku Kosawa, Moshe Wulff, Ivan Ermakov and Théodore Flournoy are not in the atlas. A region that looks empty on the map does not mean that there was no psychoanalysis there.</li>
-<li><b>What is left out of the atlas.</b> Inventories of member or candidate names were not taken in as persons; names for which no source could be found, or which appear only peripherally (dangling links), were not taken in.</li>
+<li><b>What is left out of the atlas.</b> Inventories of member or candidate names were not taken in as persons; names for which no source could be found, or which appear only peripherally (dangling links), were not taken in. Some contemporary analysts in Türkiye are likewise not yet in the atlas because sufficient sources could not be found; the list will be expanded through expert review.</li>
 <li><b>Not yet done.</b> A reading by subject experts (especially of the Türkiye section, living persons and school assignments) has not been carried out. The sample audit above is not independent.</li>
 <li><b>School and “active” years.</b> The assignment of schools and the school-flow chart involve interpretation; in the chart a person is counted as active from their first link until death (or, where there is no death year, until 85 years after birth). This is an estimate.</li>
 <li><b>Second source.</b> For most core persons, major societies and main events, a second secondary source besides IDP/Gale/psychoanalytikerinnen.de (mostly Wikipedia) has also been checked; since Wikipedia often rests on the same sources, however, this does not amount to full independence. Page-level verification against a primary source has not been done even for the core.</li>
-<li>The interface is in Turkish only.</li>
+<li><b>Links resting on Wikipedia alone.</b> <span id="yvBag">A number of</span> links rest on Wikipedia alone; they could not be verified against a non-Wikipedia source. These links are published, carry the “Wikipedia only” tag on their cards, and their confidence is at most “medium”.</li>
 </ul>
 
 <h2>Living persons</h2>
@@ -133,6 +133,7 @@
 
 <h2 id="gunluk">Version and change log</h2>
 <ul>
+<li><b>0.10.1-preview (2026-12-06).</b> 1.0 preparation, package 1: the rewritten 'The women of psychoanalysis' section on the home page; the draft Bion→Ferro link was taken out of the published atlas (the record remains in the data); links without a known year now read 'year unknown', people without a contribution summary show 'No contribution summary has been written yet.'; a note on missing analysts in the Türkiye view; Known limits now gives the number of links resting on Wikipedia alone, and the outdated 'The interface is in Turkish only' item was removed.</li>
 <li><b>0.10.0-preview (2026-12-06).</b> Klein in-depth guide 3.0: multi-page structure (rehber/klein/): a nine-chapter guide, a separate card for each concept (key passages with page numbers and confidence labels), 43 works, 30 cases, terms, bibliography and method pages; English at rehber/klein/en/; JSON/CSV data; old rehber-klein.html links redirect to the new pages.</li>
 <li><b>0.9.22-preview (2026-12-06).</b> Klein in-depth guide 2.0: English version (rehber-klein.en.html) and an English index of guides (rehberler.en.html); in the English interface guide links now open the English page; in 3.4 the 1952 revised wording of the 1946 example was added.</li>
 <li><b>0.9.21-preview (2026-12-06).</b> Klein deep guide page performance: off-screen sections are not rendered (content-visibility), blocking time 2.5 s → 0; page 730 → 565 KB; concept map shown as a list on mobile</li>
@@ -207,6 +208,7 @@ fetch('../data/atlas.ozet.json').then(r => r.ok ? r : fetch('../data/atlas.json'
     g += `<tr><td>${AD[t]}</td><td class="n">${c(x => n(x) === 1)}</td><td class="n">${c(x => n(x) === 2)}</td><td class="n">${c(x => n(x) >= 3)}</td><td class="n">${c(yv)}</td><td class="n">${c(x => (x.kaynakTurleri || []).some(k => ['birincil', 'kitap', 'akademik', 'ansiklopedi'].includes(k)))}</td></tr>`; });
   document.getElementById('kaynakDag').innerHTML = g + '</table>';
   const top = T.reduce((a, t) => a + d[t].length, 0); document.getElementById('yalnizVik').textContent = `${yvT} / ${top} records`;
+  document.getElementById('yvBag').textContent = `${d.baglantilar.filter(yv).length} / ${d.baglantilar.length}`;   // 1.0 K2
   const yok = d.kisiler.filter(k => !k.dogum).length; document.getElementById('eksikDogum').textContent = `${yok} people`;
   if (m.atif_en || m.atif) document.getElementById('atif').textContent = m.atif_en || m.atif;
   const nk = d.kisiler.filter(k => k.katki).length; document.getElementById('nKatki').textContent = `${nk} persons`;

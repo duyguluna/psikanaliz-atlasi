@@ -147,13 +147,17 @@
     const eras = [[1880, 1914, '1880–1914'], [1914, 1933, '1914–1933'], [1933, 1945, '1933–1945'], [1945, 1970, '1945–1970'], [1970, 2001, '1970–2000'], [2001, 2027, '2000–2026']];
     const eraN = eras.map(([a, b]) => D.kisiler.filter(k => DV.first[k.id] != null && DV.first[k.id] >= a && DV.first[k.id] < b).length);
     const labels = []; ST.bands.slice().sort((a, b) => b.th - a.th).forEach(b => { if (b.th < 15) return; const fx = b.bi / NY * 100, fy = (b.top[b.bi][1] + b.bot[b.bi][1]) / 2 / ST.H * 100; if (labels.every(l => Math.abs(l.fx - fx) > 15 || Math.abs(l.fy - fy) > 11)) labels.push({fx: Math.min(Math.max(fx, 9), 91), fy, n: b.n}); });
-    // Psikanalizin kadınları: yalnız atlas kayıtlarından (cinsiyet: Wikidata ya da kaynaktaki zamir; addan tahmin yok)
-    const KW = D.kisiler.filter(k => k.cinsiyet === 'kadin'), kBil = D.kisiler.filter(k => k.cinsiyet).length;
+    // Psikanalizin kadınları (metin K14, 2026-12-06): yalnız atlas kayıtlarından; giriş cümleleri kişi/olay kayıtlarının özetlerine dayanır
+    // (hilferding, spielrein, hug-hellmuth, e-1927-londra-cocuk-analizi, e-bps-uc-grup-1946). Cinsiyet: Wikidata, psychoanalytikerinnen.de ya da zamir; addan tahmin yok.
+    const kEn = LANG === 'en', KW = D.kisiler.filter(k => k.cinsiyet === 'kadin'), kBil = D.kisiler.filter(k => k.cinsiyet).length, kBos = D.kisiler.length - kBil;
+    const kBosTr = D.kisiler.filter(k => !k.cinsiyet && (k.merkezler || []).some(m => /stanbul|Ankara|zmir|Türkiye/.test(m.sehir || ''))).length;
+    const kPay = (a, b) => { const g = D.kisiler.filter(k => k.cinsiyet && yr(k.dogum) >= a && yr(k.dogum) < b); return g.length ? Math.round(g.filter(k => k.cinsiyet === 'kadin').length / g.length * 100) : 0; };
+    const kP0 = Math.round(KW.length / kBil * 100), kP1 = kPay(1850, 1900), kP2 = kPay(1900, 1951), kSabit = Math.abs(kP1 - kP2) <= 5;
+    const kA = id => `<a data-k="${id}" href="?v=ego&k=${id}">${esc(byId[id].ad)}</a>`;
     const kDec = []; for (let d = 1850; d <= 1950; d += 10) { const g = D.kisiler.filter(k => k.cinsiyet && Math.floor((yr(k.dogum) || 0) / 10) * 10 === d); kDec.push([d, g.filter(k => k.cinsiyet === 'kadin').length, g.length]); }
     const kMax = Math.max(...kDec.map(x => x[2]), 1);
-    const kAkt = D.baglantilar.filter(b => ['analiz', 'hocalik', 'supervizyon'].includes(b.tur)), kAktW = kAkt.filter(b => (byId[b.kaynak] || {}).cinsiyet === 'kadin').length;
     const kKur = {}; D.baglantilar.forEach(b => { if (b.tur === 'kurucu' && (byId[b.kaynak] || {}).cinsiyet === 'kadin' && byId[b.hedef]) { const r = kKur[b.hedef] ||= {id: b.hedef, y: yr(b.baslangic) || yr(byId[b.hedef].kurulus) || 9999, w: []}; r.w.push(b.kaynak); } });
-    const kKurL = Object.values(kKur).sort((a, b) => a.y - b.y).slice(0, 9);
+    const kKurN = Object.keys(kKur).length, kKurL = Object.values(kKur).sort((a, b) => a.y - b.y).slice(0, 9);
     const kTop = KW.slice().sort((a, b) => (DEG[b.id] || 0) - (DEG[a.id] || 0)).slice(0, 14);
     root.innerHTML = `<div class="hm-wrap">
       <section class="hm-hero">
@@ -199,14 +203,24 @@
       </section>
 
       <section class="hm-sec">
-        <div class="hm-h rv"><span>Psikanalizin kadınları</span><h2>Atlasta ${KW.length} kadın</h2><p>Cinsiyeti kaynaktan belirlenebilen ${kBil} kişi içindeki payları: <b>%${Math.round(KW.length / kBil * 100)}</b>. Analiz, hocalık ve süpervizyon bağları: toplam ${kAkt.length}, aktaran tarafın kadın olduğu: ${kAktW}. Sayılar atlasın seçimini yansıtır, alanın gerçek dağılımını değil.</p></div>
+        <div class="hm-h rv"><span>${kEn ? 'The women of psychoanalysis' : 'Psikanalizin kadınları'}</span><h2>${kEn ? 'Founders, theorists, pioneers' : 'Kurucular, kuramcılar, öncüler'}</h2>
+          <p class="kd-in" style="margin-bottom:12px">${kEn
+            ? `Women have been part of psychoanalysis since its first generation. In 1910 ${kA('hilferding')} became the first woman member of the Vienna Psychoanalytic Society; ${kA('spielrein')}’s best-known paper is regarded as a forerunner of Freud’s concept of the death drive. Child analysis is largely the work of women: ${kA('hug-hellmuth')} is considered the first child analyst, and the debate between ${kA('klein')} and ${kA('anna-freud')}, which began at the 1927 symposium on child analysis in London, ended in 1946 with three separate training groups in the British Psychoanalytical Society.`
+            : `Kadınlar psikanalizde ilk kuşaktan beri var. ${kA('hilferding')} 1910'da Viyana Psikanaliz Cemiyeti'nin ilk kadın üyesi oldu; ${kA('spielrein')}'in en bilinen makalesi, Freud'un ölüm dürtüsü kavramının habercisi sayılır. Çocuk analizi büyük ölçüde kadınların eseridir: ${kA('hug-hellmuth')} ilk çocuk analisti kabul edilir; ${kA('klein')} ile ${kA('anna-freud')} arasında 1927'de Londra'daki çocuk analizi sempozyumunda başlayan tartışma, 1946'da İngiliz Psikanaliz Derneği'nde üç ayrı eğitim grubunun kurulmasıyla sonuçlandı.`}</p>
+          <p>${kEn
+            ? `There are <b>${KW.length} women</b> in the atlas: ${kP0}% of the ${kBil} people whose gender is stated in sources. ${kSabit ? 'The share hardly changes across generations' : 'The share changes across generations'}: ${kP1}% of those born before 1900, ${kP2}% of those born 1900–1950.`
+            : `Atlasta <b>${KW.length} kadın</b> var; cinsiyeti kaynaklarda belirtilen ${kBil} kişi içinde payları yüzde ${kP0}. ${kSabit ? 'Bu pay kuşaklar boyunca pek değişmez' : 'Bu pay kuşaktan kuşağa değişir'}: 1900'den önce doğanlarda yüzde ${kP1}, 1900–1950 arasında doğanlarda yüzde ${kP2}.`}</p></div>
         <div class="hm-kd rv">
-          <div class="kd-ch"><div class="kd-t">Doğum onyılına göre kadınlar ve erkekler</div><div class="kd-bars">${kDec.map(([d, w, n]) => `<div title="${d}: ${w} / ${n}"><u style="height:${(n / kMax * 100).toFixed(1)}%"><i style="height:${n ? (w / n * 100).toFixed(1) : 0}%"></i></u><span>${d % 50 ? '' : d}</span></div>`).join('')}</div><div class="kd-lg"><span><i class="w"></i>kadın</span><span><i></i>erkek</span></div></div>
-          <div class="kd-kur"><div class="kd-t">Kurucusu olduğu ilk kurumlar</div>${kKurL.map(r => `<div class="kd-r"><b>${r.y < 9999 ? r.y : ''}</b><span>${esc(byId[r.id].ad)}<em>${r.w.map(i => `<a data-k="${esc(i)}" href="?v=ego&k=${esc(i)}">${esc(byId[i].ad)}</a>`).join(', ')}</em></span></div>`).join('')}</div>
+          <div class="kd-ch"><div class="kd-t">${kEn ? 'Women and men by decade of birth' : 'Doğum onyılına göre kadınlar ve erkekler'}</div><div class="kd-bars">${kDec.map(([d, w, n]) => `<div title="${d}: ${w} / ${n}"><u style="height:${(n / kMax * 100).toFixed(1)}%"><i style="height:${n ? (w / n * 100).toFixed(1) : 0}%"></i></u><span>${d % 50 ? '' : d}</span></div>`).join('')}</div><div class="kd-lg"><span><i class="w"></i>${kEn ? 'women' : 'kadın'}</span><span><i></i>${kEn ? 'men' : 'erkek'}</span></div>
+            <p class="kd-oku">${kEn ? 'Each column is a decade of birth: its height shows how many people in the atlas were born in that decade, the coloured part shows the women. Hover over a column for the figures.' : 'Her sütun bir doğum onyılıdır: sütunun boyu atlasta o onyılda doğan kişi sayısını, renkli kısmı kadınları gösterir. Sayılar için sütunun üzerine gelin.'}</p></div>
+          <div class="kd-kur"><div class="kd-t">${kEn ? 'The earliest institutions with women among their founders' : 'Kurucuları arasında kadın olan ilk kurumlar'}</div><p class="kd-oku" style="margin:0 0 6px">${kEn ? `Women are among the founders of ${kKurN} institutions in the atlas; these are the ${kKurL.length} earliest, with the year of founding and the women founders.` : `Kadınlar atlastaki ${kKurN} kurumun kurucuları arasında. Burada en erken kurulan ${kKurL.length} kurum, kuruluş yılı ve kurucu kadınlarla birlikte yer alıyor.`}</p>${kKurL.map(r => `<div class="kd-r"><b>${r.y < 9999 ? r.y : ''}</b><span>${esc((kEn && byId[r.id].ad_en) || byId[r.id].ad)}<em>${r.w.map(i => `<a data-k="${esc(i)}" href="?v=ego&k=${esc(i)}">${esc(byId[i].ad)}</a>`).join(', ')}</em></span></div>`).join('')}</div>
         </div>
-        <div class="kd-top rv"><div class="kd-t">Atlasta en çok bağı olan kadınlar</div><div>${kTop.map(k => `<a data-k="${esc(k.id)}" href="?v=ego&k=${esc(k.id)}"><i style="background:${eCol(EKOL[k.id])}"></i>${esc(k.ad)}<em>${life(k)}</em></a>`).join('')}</div>
-        <button type="button" class="kd-all">Tüm kadınları kişi ağında listele <i>→</i></button></div>
-        <p class="hm-note rv">Cinsiyet, kişinin Vikipedi maddesine bağlı Wikidata kaydından ya da kaynaktaki zamirlerden alınır; addan tahmin yapılmaz. ${D.kisiler.length - kBil} kişinin cinsiyeti boş. Grafik, doğum yılı kayıtlı kişileri gösterir.</p>
+        <div class="kd-top rv"><div class="kd-t">${kEn ? 'The women with the most ties in the atlas' : 'Atlasta en çok bağı olan kadınlar'}</div><div>${kTop.map(k => `<a data-k="${esc(k.id)}" href="?v=ego&k=${esc(k.id)}"><i style="background:${eCol(EKOL[k.id])}"></i>${esc(k.ad)}<em>${life(k)}</em></a>`).join('')}</div>
+        <p class="kd-oku">${kEn ? 'Ranked by the number of ties the atlas records for each person; this is not a ranking of importance.' : 'Sıra, atlasın her kişi için kaydettiği bağ sayısına göredir; bir önem sıralaması değildir.'}</p>
+        <button type="button" class="kd-all">${kEn ? 'List all women in the person network' : 'Tüm kadınları kişi ağında listele'} <i>→</i></button></div>
+        <p class="hm-note rv">${kEn
+          ? `The figures reflect the atlas’s selection, not the actual make-up of the field: the atlas concentrates on the main centres and on people whose relationships are recorded in sources, so women who are rarely mentioned in sources may be missing here. Gender is taken from Wikidata, from <a href="https://www.psychoanalytikerinnen.de/" target="_blank" rel="noopener">psychoanalytikerinnen.de</a> (a biographical dictionary of women psychoanalysts) or from the pronouns in a source text; it is never guessed from the name. Gender is blank for ${kBos} people${kBosTr * 2 > kBos ? ', most of them Turkish records, because Turkish has no gendered pronouns' : ''}. The chart shows only people with a recorded year of birth.`
+          : `Sayılar alanın gerçek dağılımını değil, atlasın seçimini yansıtır: atlas ana merkezlere ve ilişkileri kaynaklarda kayıtlı kişilere ağırlık verir; kaynaklarda az anılan kadınlar burada eksik kalmış olabilir. Cinsiyet; Wikidata kaydından, kadın psikanalistlerin biyografi sözlüğü <a href="https://www.psychoanalytikerinnen.de/" target="_blank" rel="noopener">psychoanalytikerinnen.de</a>'den ya da kaynak metindeki zamirlerden alınır; addan tahmin yapılmaz. ${kBos} kişinin cinsiyeti boş${kBosTr * 2 > kBos ? '; bunların çoğu Türkiye kayıtlarıdır, çünkü Türkçe kaynaklar cinsiyeti zamirle belli etmez' : ''}. Grafik yalnız doğum yılı kayıtlı kişileri gösterir.`}</p>
       </section>
 
       <section class="hm-sec">
@@ -227,7 +241,7 @@
     const go = v => window.view(v), open = id => { if (window.openDaire) window.openDaire(id); else go('daire'); };
     root.querySelectorAll('.hm-foot a[data-v], .hm-view[data-v]').forEach(a => a.onclick = e => { e.preventDefault(); go(a.dataset.v); });   // href tarayıcılar için (inceleme C10), tıklama yerinde açar
     root.querySelectorAll('.hm-cp').forEach(b => b.onclick = () => { const t0 = b.textContent; (navigator.clipboard ? navigator.clipboard.writeText(b.dataset.t) : Promise.reject()).then(() => { b.textContent = 'Kopyalandı ✓'; }, () => { b.textContent = 'Kopyalanamadı'; }).finally(() => setTimeout(() => { b.textContent = t0; }, 1800)); });
-    root.querySelectorAll('.hm-kd [data-k], .kd-top [data-k]').forEach(a => a.onclick = e => { e.preventDefault(); go('ego'); if (window.egoGo) window.egoGo(a.dataset.k); });
+    root.querySelectorAll('.kd-in [data-k], .hm-kd [data-k], .kd-top [data-k]').forEach(a => a.onclick = e => { e.preventDefault(); go('ego'); if (window.egoGo) window.egoGo(a.dataset.k); });
     root.querySelector('.kd-all').onclick = () => { go('ego'); if (window.egoFilter) window.egoFilter('__kadin'); };
     root.querySelectorAll('.hm-route').forEach(b => b.onclick = () => { go('ego'); if (window.egoPathAB) window.egoPathAB(b.dataset.a, b.dataset.b); });
     fetch('anlatilar.json').then(r => r.json()).then(N => {   // rehberli anlatılar (scripts/anlatilar_yap.py)

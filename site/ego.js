@@ -94,14 +94,14 @@
       const mx = (x1 + x2) / 2, dash = r.stil === 'dashed' ? ' stroke-dasharray="5 4"' : '';
       edges += `<path class="ed" d="M${x1},${y1} C${mx},${y1} ${mx},${y2} ${x2},${y2}" stroke="${r.renk}" stroke-width="${r.w + .4}"${dash} marker-end="url(#ar-${e.b.tur})"/>`;
       const yr = e.yrs.map(t => t.replace(/(\d{4})–\d{2}(\d{2})/g, '$1–$2')).join(', ');
-      const lbl = (side === 'L' ? LEFT : RIGHT)[e.b.tur] + (yr ? ' · ' + yr : '') + (e.b.guven === 'tartismali' ? ' (tartışmalı)' : '');
+      const lbl = (side === 'L' ? LEFT : RIGHT)[e.b.tur] + ' · ' + (yr || 'yıl bilinmiyor') + (e.b.guven === 'tartismali' ? ' (tartışmalı)' : '');
       nodes += pill(px, y, PW, e.o, lbl, '', e.b);
     });
     place(left, 'L'); place(right, 'R');
     const cap = (x, t, n) => `<text class="col" x="${x}" y="12">${t}${n ? ' · ' + n : ''}</text>`;
     lab = cap(XL, 'Kimden geldi', LN.left.length) + cap(XR, 'Kime aktardı', LN.right.length);
     nodes += pill(XC, egoY, CW, k, span(k) + (ekolOf(id) ? '  ·  ' + ekolOf(id) : ''), 'ego');
-    const mobChips = (arr, T, side) => arr.length ? `<div class="eg-grp"><div class="gt">${T} <em>${arr.length}</em></div><div class="eg-chips">` + arr.map(e => { const yr = e.yrs.join(', '); return `<div class="eg-chip" style="--c:${ekolColor(e.o.id)}" onclick="egoGo('${esc(e.o.id)}')"><b>${esc(e.o.ad)}</b><small>${esc((side === 'L' ? LEFT : RIGHT)[e.b.tur] + (yr ? ' · ' + yr : '') + (e.b.guven === 'tartismali' ? ' (tartışmalı)' : ''))}</small></div>`; }).join('') + '</div></div>' : '';
+    const mobChips = (arr, T, side) => arr.length ? `<div class="eg-grp"><div class="gt">${T} <em>${arr.length}</em></div><div class="eg-chips">` + arr.map(e => { const yr = e.yrs.join(', '); return `<div class="eg-chip" style="--c:${ekolColor(e.o.id)}" onclick="egoGo('${esc(e.o.id)}')"><b>${esc(e.o.ad)}</b><small>${esc((side === 'L' ? LEFT : RIGHT)[e.b.tur] + ' · ' + (yr || 'yıl bilinmiyor') + (e.b.guven === 'tartismali' ? ' (tartışmalı)' : ''))}</small></div>`; }).join('') + '</div></div>' : '';
     const mob = `<div class="eg-mob">${mobChips(LN.left, 'Kimden geldi', 'L')}${mobChips(LN.right, 'Kime aktardı', 'R')}</div>`;
     return `<div class="eg-desk"><svg id="egoSvg" viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">${defs}${lab}${edges}${nodes}</svg></div>${LN.left.length > left.length || LN.right.length > right.length ? `<button class="eg-more" onclick="egoAll(1)">+${LN.left.length - left.length + LN.right.length - right.length} kişi daha · tümünü göster</button>` : egoAllId === id && (LN.left.length > 10 || LN.right.length > 10) ? '<button class="eg-more" onclick="egoAll(0)">Daha az göster</button>' : ''}${mob}${(left.length + right.length) ? '' : '<div class="eg-empty">Bu kişi için kayıtlı hoca, analist, öğrenci ya da hasta bağı yok; aşağıdaki yan bağlara bak.</div>'}`;
   }
@@ -126,7 +126,7 @@
       items.sort((a, b) => (yOf(a.b.baslangic) || 9999) - (yOf(b.b.baslangic) || 9999) || a.o.ad.localeCompare(b.o.ad));
       items = mergeSame(items, e => e.o.id);
       return `<div class="eg-grp"><div class="gt" style="--c:${c}"><i></i>${esc(gk)} <em>${items.length}</em></div><div class="eg-chips">` +
-        items.map(({b, o, yrs}) => `<div class="eg-chip" style="--c:${o._t === 'kurum' ? '#999' : ekolColor(o.id)}" onclick="egoGo('${esc(o.id)}')" title="${esc(b.not || '')}"><b>${esc(o.ad)}</b><small>${[yrs.join(', '), b.guven === 'tartismali' ? 'tartışmalı' : ''].filter(Boolean).join(' · ') || '&nbsp;'}</small></div>`).join('') + '</div></div>';
+        items.map(({b, o, yrs}) => `<div class="eg-chip" style="--c:${o._t === 'kurum' ? '#999' : ekolColor(o.id)}" onclick="egoGo('${esc(o.id)}')" title="${esc(b.not || '')}"><b>${esc(o.ad)}</b><small>${[yrs.join(', ') || 'yıl bilinmiyor', b.guven === 'tartismali' ? 'tartışmalı' : ''].filter(Boolean).join(' · ') || '&nbsp;'}</small></div>`).join('') + '</div></div>';
     }).join('');
   }
 

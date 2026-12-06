@@ -574,6 +574,7 @@ function setAllBands(open) { OPEN[ERA] = open ? new Set(bandList()) : new Set();
 
 function setEra(i, first) {
   ERA = i; [, EA, EB] = ERAS[i];
+  { const tn = document.getElementById('trNot'); if (tn) tn.hidden = i !== 6; }   // 1.0 K9
   Y1 = (i >= 5) ? 2026 : 2000;
   if (i === 6 || i === 7) { const kc = [...document.querySelectorAll('#chips .chip')].find(b => b.textContent.trim() === REL.kurum.ad); if (kc && !REL.kurum.on) { kc.click(); setTimeout(() => { const s = document.querySelector('.vopt.rels summary'); if (s) s.querySelector('b').textContent = document.querySelectorAll('#chips .chip.on').length + '/' + document.querySelectorAll('#chips .chip').length; }); } }   // Türkiye görünümünde kurumlar açık açılır
   document.querySelectorAll('.eras button').forEach(x => x.classList.toggle('on', +x.dataset.i === i));
@@ -691,7 +692,8 @@ const _e = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;'
 let _KAV = null;
 const kavId = t => { if (!_KAV && D && D.kavramlar) { _KAV = {}; D.kavramlar.forEach(c => { _KAV[c.ad.toLocaleLowerCase('tr')] = c.id; _KAV[c.ad_en.toLocaleLowerCase('tr')] = c.id; }); } return _KAV && _KAV[String(t).toLocaleLowerCase('tr')]; };
 function katkiHTML(k, kisa) {
-  if (!k || !k.katki) return '';
+  if (!k) return '';
+  if (!k.katki) return k._t === 'kisi' && !kisa ? `<div class="katki"><div class="kt-t">${T('Katkı özeti henüz yazılmadı.')}</div></div>` : '';   // 1.0 K6
   const src = /^https?:/.test(k.katkiKaynak || '') ? `<a href="${_e(k.katkiKaynak)}" target="_blank" rel="noopener noreferrer">${/encyclopedia\.com/.test(k.katkiKaynak) ? 'IDP' : 'kaynak'}</a>` : 'kaydın kaynakları';
   // kavram etiketi → Kavramlar görünümü (kav.js yüklüyse)
   const kv = (k.kavramlar || []).map(c => { const id = kavId(c); return id ? `<a class="kv" href="?v=kav&c=${id}" onclick="if(window.kavGo){kavGo('${id}');return false}">${_e(c)}</a>` : `<span class="kv">${_e(c)}</span>`; }).join('');
@@ -752,7 +754,7 @@ function select(id, fromHist) {
       Object.entries(merged).forEach(([oid, {b, yrs, warn}]) => {
         const o = byId[oid];
         const lbl = {analiz: b.kaynak===id?'analiz etti':'analisti', hocalik: b.kaynak===id?'öğrencisi':'hocası', tedavi: b.kaynak===id?'tedavi etti':'hekimi', kurucu:'kurucu', uyelik:'üye', isbirligi:'işbirliği', kopus:'kopuş', ceviri: b.kaynak===id?'çevirmeni':'çevirdiği yazar', supervizyon: b.kaynak===id?'süpervize etti':'süpervizörü', aile:'aile'}[b.tur] || r.ad.toLowerCase();
-        h += `<div class="row" style="border-left:3px solid ${r.renk};padding-left:8px" onclick="goTo('${o.id}')" title="${(b.not||'').replace(/"/g,'&quot;')}"><span class="nm">${o.ad}</span><span class="sub">${lbl} · ${yrs.join(', ') || '?'}${warn?' ?':''}</span></div>`;
+        h += `<div class="row" style="border-left:3px solid ${r.renk};padding-left:8px" onclick="goTo('${o.id}')" title="${(b.not||'').replace(/"/g,'&quot;')}"><span class="nm">${o.ad}</span><span class="sub">${lbl} · ${yrs.join(', ') || T('yıl bilinmiyor')}${warn?' ?':''}</span></div>`;
       });
     });
   }

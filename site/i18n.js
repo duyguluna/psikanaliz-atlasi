@@ -32,6 +32,8 @@ const EN = {
   'Hekim–hasta ilişkisi (eğitim amacı yok)':'Doctor–patient relationship (no training purpose)',
   'Kurumlar da çizgi olur; üyelik ve kuruculuk dikey bağlantıyla gösterilir':'Institutions are lines too; membership and founding are vertical links',
   'analiz etti':'analysed', 'analisti':'analyst', 'hocası':'teacher of', 'öğrencisi':'student of', 'tedavi etti':'treated', 'hekimi':'physician',
+  'yıl bilinmiyor':'year unknown', 'Türkiye’deki çağdaş analistlerin bir kısmı, haklarında yeterli kaynak bulunamadığı için henüz atlasta yok; liste uzman okumasıyla genişletilecek.':'Some contemporary analysts in Türkiye are not yet in the atlas because sufficient sources could not be found; the list will be expanded through expert review.',
+  'yıl bilinmiyor (tartışmalı)':'year unknown (disputed)', 'yıl bilinmiyor · tartışmalı':'year unknown · disputed', 'Katkı özeti henüz yazılmadı.':'No contribution summary has been written yet.',
   'kurucu':'founder', 'üye':'member', 'işbirliği':'collaboration', 'kopuş':'break', 'IPA çizgisinden ayrılış':'Left the IPA line',
   // ülkeler ve şehirler
   'Fransa':'France', 'Avusturya':'Austria', 'İsviçre':'Switzerland', 'Almanya':'Germany', 'Macaristan':'Hungary', 'İngiltere':'Britain',

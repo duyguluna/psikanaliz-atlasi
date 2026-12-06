@@ -63,6 +63,9 @@
   @media (max-width: 900px) { #zoomCtl { right:14px; bottom:14px; } .card.open ~ #zoomCtl { right:14px; } }
   #bandNav { position:fixed; right:24px; top:calc(var(--ctop,108px) + 44px); z-index:5; display:flex; flex-direction:column; gap:3px; max-height:calc(100vh - var(--ctop,108px) - 70px); overflow:auto; padding:8px; border-radius:14px; background:var(--card); box-shadow:0 2px 16px rgba(0,0,0,.06); transition:right .2s; }
   .card.open ~ #bandNav { right:388px; }
+  .trnot { position:fixed; left:24px; bottom:24px; max-width:380px; z-index:4; padding:9px 13px; border-radius:12px; background:var(--card); box-shadow:0 2px 16px rgba(0,0,0,.08); font-size:12.5px; line-height:1.45; color:var(--text3); }   /* 1.0 K9: yalnız Türkiye görünümü */
+  #chips[style*="none"] ~ .trnot { display:none; }
+  @media (max-width: 900px) { .trnot { left:14px; right:70px; bottom:14px; max-width:none; } }
   #bandNav .bn-t { font:600 10px var(--font); color:var(--muted); text-transform:uppercase; letter-spacing:.6px; padding:0 6px 2px; }
   #bandNav button { font:500 12px var(--font); text-align:left; border:0; background:none; color:var(--muted); padding:4px 8px; border-radius:8px; cursor:pointer; white-space:nowrap; }
   #bandNav button i { font-style:normal; opacity:.6; margin-left:4px; font-size:11px; }
@@ -211,6 +214,7 @@
 <div id="cy"></div>
 <div id="timeline"><div class="tl" id="tlList"></div></div>
 <div class="chips" id="chips"></div>
+<div id="trNot" class="trnot" hidden>Türkiye’deki çağdaş analistlerin bir kısmı, haklarında yeterli kaynak bulunamadığı için henüz atlasta yok; liste uzman okumasıyla genişletilecek.</div>
 <div class="search" id="searchBox"><div class="qrow"><input id="q" type="search" aria-label="Kişi ara" placeholder="Kişi ara…" autocomplete="off" spellcheck="false"><button id="qcopy" title="Bu görünümün bağlantısını kopyala">🔗 Bağlantı</button></div><div id="qres"></div></div>
 <div class="years" id="yearsBar"><b id="yearLabel">2000</b><input type="range" id="year" aria-label="Yıl" min="1880" max="2000" value="2000"><small>yılına kadar</small></div>
 <details class="legend" id="legend">

@@ -727,7 +727,7 @@ function select(id, fromHist) {
   const rels = D.baglantilar.filter(b => b.kaynak===id || b.hedef===id);
   const works = D.metinler.filter(m => m.yazarlar.includes(id));
   const evs = D.olaylar.filter(o => o.katilimcilar.includes(id));
-  let h = histBar() + `<button class="egolink" onclick="openEgo('${id}')">Kişi ağında aç →</button>${k.rehber ? `<a class="egolink rehberlink" href="rehber-${k.rehber}${LANG === 'en' && k.rehber_en ? '.en' : ''}.html">${LANG === 'en' ? (k.rehber_en ? 'In-depth guide →' : 'In-depth guide (Turkish) →') : 'Derin rehber →'}</a>` : ''}<h2>${k.ad}</h2>`;
+  let h = histBar() + `<button class="egolink" onclick="openEgo('${id}')">Kişi ağında aç →</button>${k.rehber ? `<a class="egolink rehberlink" href="${k.rehber_u ? (LANG === 'en' && k.rehber_en ? k.rehber_u.replace(/index\.html$/, 'en/index.html') : k.rehber_u) : `rehber-${k.rehber}${LANG === 'en' && k.rehber_en ? '.en' : ''}.html`}">${LANG === 'en' ? (k.rehber_en ? 'In-depth guide →' : 'In-depth guide (Turkish) →') : 'Derin rehber →'}</a>` : ''}<h2>${k.ad}</h2>`;
   h += k._t==='kisi'
     ? `<div class="life">${fmtTarih((k.dogum||'?').slice(0,10))} – ${fmtTarih((k.olum||'?').slice(0,10))}${k.dogumYeri?' · '+k.dogumYeri:''}${k.olumYeri?' → '+k.olumYeri:''}</div>`
     : `<div class="life">${k.sehir} · ${range(k.kurulus, k.kapanis)}</div>`;
